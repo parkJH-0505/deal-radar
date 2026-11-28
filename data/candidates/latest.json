@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T07:43:33+09:00",
+ "generated_at": "2026-11-29T08:07:43+09:00",
  "counts": {
   "dart": 522,
   "localdata_signals": 0,
@@ -10,7 +10,7 @@
   "backlog_unreviewed": 1721
  },
  "notes": [
-  "DART 증분: 2026-11-24~2026-11-28, 감사보고서 12건",
+  "DART 증분: 2026-11-25~2026-11-28, 감사보고서 8건",
   "DART 후보(설립 5년 이하·첫 외감): 522곳, 감사보고서 신규 파싱 0건",
   "인허가 식품제조가공업 수집 실패: https://apis.data.go.kr/1741000/food_manufacturing_processors/info -> HTTP 504: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서비스 연결실패 에러\",\n      \"returnReasonCode\": \"05\"\n    }\n  }\n}\n",
   "식품안전나라: 최근 180일 품목제조보고 71,614건(이후 일괄), HACCP 첫 지정 0곳 → 다품종·HACCP 신호 995곳",
