@@ -350,6 +350,18 @@
    "hot": false
   },
   {
+   "industry": "물리  화학 및 생물학 연구개발업",
+   "young_firms": 74,
+   "young_headcount": 758,
+   "new_6m": 3,
+   "new_6m_year_ago": 3,
+   "formation_yoy": 0.0,
+   "cohort_growth_12m": 0.149,
+   "momentum": 0.776,
+   "rank": 30,
+   "hot": false
+  },
+  {
    "industry": "커피 가공업",
    "young_firms": 52,
    "young_headcount": 674,
@@ -358,18 +370,6 @@
    "formation_yoy": 0.125,
    "cohort_growth_12m": 0.123,
    "momentum": 0.776,
-   "rank": 30,
-   "hot": false
-  },
-  {
-   "industry": "물리  화학 및 생물학 연구개발업",
-   "young_firms": 75,
-   "young_headcount": 780,
-   "new_6m": 3,
-   "new_6m_year_ago": 3,
-   "formation_yoy": 0.0,
-   "cohort_growth_12m": 0.143,
-   "momentum": 0.768,
    "rank": 31,
    "hot": false
   },
@@ -698,18 +698,6 @@
    "hot": false
   },
   {
-   "industry": "조미료 도매업",
-   "young_firms": 62,
-   "young_headcount": 748,
-   "new_6m": 6,
-   "new_6m_year_ago": 8,
-   "formation_yoy": -0.154,
-   "cohort_growth_12m": 0.145,
-   "momentum": 0.643,
-   "rank": 59,
-   "hot": false
-  },
-  {
    "industry": "기타 인쇄업",
    "young_firms": 43,
    "young_headcount": 448,
@@ -718,6 +706,18 @@
    "formation_yoy": 0.333,
    "cohort_growth_12m": 0.041,
    "momentum": 0.643,
+   "rank": 59,
+   "hot": false
+  },
+  {
+   "industry": "조미료 도매업",
+   "young_firms": 62,
+   "young_headcount": 748,
+   "new_6m": 6,
+   "new_6m_year_ago": 8,
+   "formation_yoy": -0.154,
+   "cohort_growth_12m": 0.145,
+   "momentum": 0.641,
    "rank": 60,
    "hot": false
   },
@@ -1065,7 +1065,7 @@
    "new_6m_year_ago": 9,
    "formation_yoy": -0.214,
    "cohort_growth_12m": 0.144,
-   "momentum": 0.595,
+   "momentum": 0.593,
    "rank": 89,
    "hot": false
   },
@@ -1310,18 +1310,6 @@
    "hot": false
   },
   {
-   "industry": "의료 기기 도매업",
-   "young_firms": 271,
-   "young_headcount": 2343,
-   "new_6m": 13,
-   "new_6m_year_ago": 21,
-   "formation_yoy": -0.308,
-   "cohort_growth_12m": 0.147,
-   "momentum": 0.532,
-   "rank": 110,
-   "hot": false
-  },
-  {
    "industry": "애완용 동물 및 관련용품 소매업",
    "young_firms": 47,
    "young_headcount": 378,
@@ -1330,6 +1318,18 @@
    "formation_yoy": -0.222,
    "cohort_growth_12m": 0.11,
    "momentum": 0.532,
+   "rank": 110,
+   "hot": false
+  },
+  {
+   "industry": "의료 기기 도매업",
+   "young_firms": 271,
+   "young_headcount": 2343,
+   "new_6m": 13,
+   "new_6m_year_ago": 21,
+   "formation_yoy": -0.308,
+   "cohort_growth_12m": 0.147,
+   "momentum": 0.53,
    "rank": 111,
    "hot": false
   },
@@ -1478,18 +1478,6 @@
    "hot": false
   },
   {
-   "industry": "사업 및 무형 재산권 중개업",
-   "young_firms": 57,
-   "young_headcount": 717,
-   "new_6m": 3,
-   "new_6m_year_ago": 7,
-   "formation_yoy": -0.333,
-   "cohort_growth_12m": 0.145,
-   "momentum": 0.516,
-   "rank": 124,
-   "hot": false
-  },
-  {
    "industry": "인테리어 디자인업",
    "young_firms": 86,
    "young_headcount": 725,
@@ -1498,7 +1486,7 @@
    "formation_yoy": -0.25,
    "cohort_growth_12m": 0.108,
    "momentum": 0.516,
-   "rank": 125,
+   "rank": 124,
    "hot": false
   },
   {
@@ -1510,7 +1498,7 @@
    "formation_yoy": 0.167,
    "cohort_growth_12m": 0.017,
    "momentum": 0.516,
-   "rank": 126,
+   "rank": 125,
    "hot": false
   },
   {
@@ -1522,7 +1510,7 @@
    "formation_yoy": -0.3,
    "cohort_growth_12m": 0.118,
    "momentum": 0.516,
-   "rank": 127,
+   "rank": 126,
    "hot": false
   },
   {
@@ -1534,7 +1522,7 @@
    "formation_yoy": 0.5,
    "cohort_growth_12m": -0.045,
    "momentum": 0.516,
-   "rank": 128,
+   "rank": 127,
    "hot": false
   },
   {
@@ -1545,6 +1533,18 @@
    "new_6m_year_ago": 21,
    "formation_yoy": -0.346,
    "cohort_growth_12m": 0.195,
+   "momentum": 0.514,
+   "rank": 128,
+   "hot": false
+  },
+  {
+   "industry": "사업 및 무형 재산권 중개업",
+   "young_firms": 57,
+   "young_headcount": 717,
+   "new_6m": 3,
+   "new_6m_year_ago": 7,
+   "formation_yoy": -0.333,
+   "cohort_growth_12m": 0.145,
    "momentum": 0.514,
    "rank": 129,
    "hot": false
