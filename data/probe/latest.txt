@@ -1,4 +1,4 @@
-probe at 2026-12-02T14:36:57+09:00
+probe at 2026-12-02T14:41:14+09:00
 tabs: ['후보', '관점', '판단 로그']
 후보 header (34):
    1 후보 등록일
@@ -39,3 +39,6 @@ missing vs code: []
 extra vs code: []
 duplicates: []
 rows: 29
+conditional formats 후보: 6 rules ['F', 'E', 'D', 'C', 'B', 'A'] on col index [3]
+conditional formats 관점: 0 rules [] on col index []
+conditional formats 판단 로그: 6 rules ['F', 'E', 'D', 'C', 'B', 'A'] on col index [6]
