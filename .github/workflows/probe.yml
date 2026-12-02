@@ -22,12 +22,13 @@ jobs:
     env:
       TZ: Asia/Seoul
       PYTHONUNBUFFERED: "1"
-      PROBE_MODULE: radar.probe_food   # 바꿔서 다른 실측 실행
+      PROBE_MODULE: radar.probe_sheet   # 바꿔서 다른 실측 실행 (radar.probe_food 등)
       PROBE_ARGS: "I1250 C002 I2829 I0580 I0490"
       DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
       DART_KEY: ${{ secrets.DART_KEY }}
       FOODSAFETY_KEY: ${{ secrets.FOODSAFETY_KEY }}
       FOODSAFETY_KEY_HACCP: ${{ secrets.FOODSAFETY_KEY_HACCP }}
+      GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
