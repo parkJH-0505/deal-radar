@@ -267,6 +267,41 @@ def _migrate_cand(sh, cand) -> list[str]:
     return h
 
 
+# 등급 색 (2026-12-02 사용자 요청): A 진초록 · B 연초록 · C 노랑 · D 주황 · E 연빨강 · F 회색
+GRADE_COLORS = {"A": ((0.42, 0.75, 0.45), (1, 1, 1)), "B": ((0.80, 0.92, 0.80), (0.1, 0.35, 0.15)),
+                "C": ((1.00, 0.93, 0.70), (0.45, 0.35, 0.0)), "D": ((0.99, 0.85, 0.70), (0.55, 0.27, 0.0)),
+                "E": ((0.96, 0.78, 0.78), (0.6, 0.1, 0.1)), "F": ((0.85, 0.85, 0.85), (0.35, 0.35, 0.35))}
+
+
+def _grade_colors(sh, ws, col_name: str = "등급") -> None:
+    """Conditional colours on the grade column. Idempotent: our old rules (TEXT_EQ A–F) are removed
+    first, so re-running init or moving the column never stacks duplicates."""
+    h = ws.row_values(1)
+    if col_name not in h:
+        return
+    meta = sh.fetch_sheet_metadata({"fields": "sheets(properties(sheetId),conditionalFormats)"})
+    rules = next((x.get("conditionalFormats", []) for x in meta["sheets"]
+                  if x["properties"]["sheetId"] == ws.id), [])
+    ours = [i for i, r in enumerate(rules)
+            if (r.get("booleanRule", {}).get("condition", {}).get("type") == "TEXT_EQ"
+                and [v.get("userEnteredValue") for v in r["booleanRule"]["condition"].get("values", [])]
+                in [[g] for g in GRADE_COLORS])]
+    reqs = [{"deleteConditionalFormatRule": {"sheetId": ws.id, "index": i}} for i in sorted(ours, reverse=True)]
+    c = h.index(col_name)
+    for g, (bg, fg) in GRADE_COLORS.items():
+        reqs.append({"addConditionalFormatRule": {"index": 0, "rule": {
+            "ranges": [{"sheetId": ws.id, "startRowIndex": 1, "startColumnIndex": c, "endColumnIndex": c + 1}],
+            "booleanRule": {"condition": {"type": "TEXT_EQ", "values": [{"userEnteredValue": g}]},
+                            "format": {"backgroundColor": dict(zip(("red", "green", "blue"), bg)),
+                                       "textFormat": {"bold": True,
+                                                      "foregroundColor": dict(zip(("red", "green", "blue"), fg))}}}}}})
+    reqs.append({"repeatCell": {"range": {"sheetId": ws.id, "startRowIndex": 1, "startColumnIndex": c,
+                                          "endColumnIndex": c + 1},
+                                "cell": {"userEnteredFormat": {"horizontalAlignment": "CENTER"}},
+                                "fields": "userEnteredFormat.horizontalAlignment"}})
+    sh.batch_update({"requests": reqs})
+
+
 def _compact_rows(sh, ws, nrows: int) -> None:
     """Fixed 21px rows, text clipped and top-aligned (so the first line shows, not the last)."""
     if nrows < 2:
@@ -284,7 +319,7 @@ def init() -> None:
     sh = _open()
     cand = _tab(sh, CAND_TAB, CAND_COLS)
     lens = _tab(sh, LENS_TAB, LENS_COLS)
-    _tab(sh, LOG_TAB, LOG_COLS)
+    log = _tab(sh, LOG_TAB, LOG_COLS)
     # new system columns are inserted physically (cells, dropdowns and formats shift with them)
     h = _migrate_cand(sh, cand)
     for i, c in enumerate(CAND_COLS):
@@ -338,6 +373,8 @@ def init() -> None:
              "첫 판단 20건 중 15건이 이 이유로 탈락", "설립 첫해 대형 매출·한 달 몰린 고용 증가 감점, 판단 탈락 기준"],
             [today, "Claude", "외부 VC 투자를 받은 회사는 제외한다", "최초 요구사항", "판단 탈락 기준"],
         ], value_input_option="RAW")
+    _grade_colors(sh, cand)
+    _grade_colors(sh, log)
     print("init ok:", [w.title for w in sh.worksheets()])
 
 
