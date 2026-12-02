@@ -2,10 +2,14 @@ from radar import sheets as S
 
 
 def test_upsert_preserves_user_columns_and_adds_new_rows():
-    legacy = [c for c in S.CAND_COLS if c not in ("등급", S.REG, S.BRIEF, *S.NOTE_CAND_COLS)]  # older sheet
-    existing = [legacy + ["내 메모(사용자 추가)"],
-                ["dart:1", "딥다이브", "관심", "+수익구조", "광고비 비중 확인", "80", "DART", "5.1",
-                 "", "", "915", "11", "없음 확인", "", "", "", "", "", "2026-11-05", "2026-11-05", "따로 적은 것"]]
+    # a sheet from before 후보 등록일 / 등급 / 요약·개요 / note columns existed, in the old order
+    legacy = [S.KEY, "회사명", "상태", "이유 태그", "내 코멘트", "점수", "소스", "업력(년)", "고용(명)",
+              "고용 12개월(%)", "매출(억, 추정)", "영업이익률(%)", "외부투자", "왜 지금", "반박 검증", "점수 사유",
+              "근거 링크", "홈페이지", "첫 포착", "최근 포착", "내 메모(사용자 추가)"]
+    old = {S.KEY: "dart:1", "회사명": "딥다이브", "상태": "관심", "이유 태그": "+수익구조", "내 코멘트": "광고비 비중 확인",
+           "점수": "80", "소스": "DART", "업력(년)": "5.1", "매출(억, 추정)": "915", "영업이익률(%)": "11",
+           "외부투자": "없음 확인", "첫 포착": "2026-11-05", "최근 포착": "2026-11-05", "내 메모(사용자 추가)": "따로 적은 것"}
+    existing = [legacy, [old.get(c, "") for c in legacy]]
     grid = S.merge_candidates(existing, [
         {S.KEY: "dart:1", "회사명": "딥다이브", "등급": "B", "점수": 84, "상태": "신규", "내 코멘트": "",
          "첫 포착": "2026-11-09", "최근 포착": "2026-11-09"},
@@ -16,7 +20,7 @@ def test_upsert_preserves_user_columns_and_adds_new_rows():
     assert row["상태"] == "관심" and row["내 코멘트"] == "광고비 비중 확인"   # user cols untouched
     assert row["점수"] == "84" and row["첫 포착"] == "2026-11-05"           # system cols refreshed, first-seen kept
     assert row["내 메모(사용자 추가)"] == "따로 적은 것"                      # user's extra column survives
-    assert h.index(S.BRIEF) == h.index("회사명") + 1 and h.index("등급") == h.index(S.BRIEF) + 1 and row["등급"] == "B"
+    assert h.index("등급") == h.index("회사명") + 1 and h.index(S.BRIEF) == h.index("등급") + 1 and row["등급"] == "B"
     assert h.index("사업·제품") == h.index("최근 포착") + 1                 # note columns after the old ones
     new = dict(zip(h, grid[2]))
     assert new["상태"] == "신규" and new["첫 포착"] == "2026-11-09"
@@ -90,3 +94,13 @@ def test_note_fills_candidate_row_with_brief_cell():
     row = dict(zip(grid[0], grid[1]))
     assert row[S.BRIEF].startswith("[한 줄 요약]") and row["상태"] == "관심" and row["노트 상태"] == "완성 2026-11-25"
     assert S.note_path("nps:653860:허그유어스킨").name == "nps_653860_허그유어스킨.json"
+
+
+def test_user_column_order_is_kept():
+    order = list(reversed(S.CAND_COLS))  # whatever order the user drags columns into
+    existing = [order, [("dart:1" if c == S.KEY else "관심" if c == "상태" else "") for c in order]]
+    grid = S.merge_candidates(existing, [{S.KEY: "dart:1", "점수": 80, "등급": "B"},
+                                         {S.KEY: "nps:2:가", "등급": "A", "회사명": "가"}], today="2026-12-02")
+    assert grid[0] == order
+    rows = {r[order.index(S.KEY)]: dict(zip(order, r)) for r in grid[1:]}
+    assert rows["dart:1"]["상태"] == "관심" and rows["dart:1"]["점수"] == "80" and rows["nps:2:가"]["상태"] == "신규"
