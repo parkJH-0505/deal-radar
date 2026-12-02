@@ -16,6 +16,13 @@ def main() -> None:
     print("extra vs code:", [c for c in h if c not in S.CAND_COLS])
     print("duplicates:", sorted({c for c in h if h.count(c) > 1}))
     print("rows:", len(ws.col_values(h.index(S.KEY) + 1)) - 1 if S.KEY in h else "no key column")
+    meta = sh.fetch_sheet_metadata({"fields": "sheets(properties(sheetId,title),conditionalFormats)"})
+    for x in meta["sheets"]:
+        rules = x.get("conditionalFormats", [])
+        vals = [r.get("booleanRule", {}).get("condition", {}).get("values", [{}])[0].get("userEnteredValue")
+                for r in rules]
+        cols = sorted({rg.get("startColumnIndex") for r in rules for rg in r.get("ranges", [])})
+        print(f"conditional formats {x['properties']['title']}: {len(rules)} rules {vals} on col index {cols}")
 
 
 if __name__ == "__main__":
