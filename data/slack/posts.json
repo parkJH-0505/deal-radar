@@ -1,0 +1,11 @@
+{
+ "_설명": "딜 레이더가 #07-deal-sourcing에 올린 회사별 메시지. 아침 판단이 각 스레드의 새 댓글을 읽고(last_read_ts 이후) 반영한다.",
+ "channel": "C0CFDS82HDL",
+ "channel_name": "#07-deal-sourcing",
+ "sheet_gid": 1156616553,
+ "me": "U0B1BQNKUS2",
+ "posts": {
+  "nps:805870:리터니티": {"ts": "1796281896.767779", "grade": "A", "posted": "2026-12-03", "last_read_ts": "1796281896.767779"},
+  "nps:704870:디밀리언dmillionscoltd": {"ts": "1796281897.137479", "grade": "B", "posted": "2026-12-03", "last_read_ts": "1796281897.137479"}
+ }
+}

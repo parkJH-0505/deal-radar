@@ -40,10 +40,11 @@ SUMMARY = "한 줄 요약"     # 노트 필드·판단 로그 열
 BRIEF = "요약·개요"        # 후보 열: [한 줄 요약] + [회사 개요]를 한 칸에
 # 심사 노트: 판단 때 조사한 내용을 회사마다 고정 양식으로 남긴다 (휘발 방지). 각 칸은 '· ' 줄 단위.
 # 원본은 data/notes/<키>.json, 시트에서는 후보 탭 오른쪽 열들로 보인다 (행 높이 21 고정, 클릭해서 읽음).
+SLACK_MEMO = "슬랙 메모"   # 슬랙 스레드 댓글 (누가·언제·무엇), 누적
 NOTE_FIELDS = [SUMMARY, "회사 개요", "사업·제품", "고객·수익 구조", "팀·창업자", "트랙션", "시장·산업",
-               "경쟁·대안", "왜 지금", "좋은 투자인가", "리스크·사전 부검", "컨택 시 확인할 것", "출처"]
+               "경쟁·대안", "왜 지금", "좋은 투자인가", "리스크·사전 부검", "컨택 시 확인할 것", SLACK_MEMO, "출처"]
 NOTE_CAND_COLS = ["사업·제품", "고객·수익 구조", "팀·창업자", "트랙션", "시장·산업", "경쟁·대안",
-                  "좋은 투자인가", "리스크·사전 부검", "컨택 시 확인할 것", "조사일", "노트 상태"]
+                  "좋은 투자인가", "리스크·사전 부검", "컨택 시 확인할 것", SLACK_MEMO, "조사일", "노트 상태"]
 # 열 순서는 사용자가 시트에서 정한 순서를 따른다 (2026-12-02 확인). 동기화는 시트의 실제 헤더 순서를
 # 그대로 쓰고, 새 시스템 열이 생기면 이 목록의 바로 앞 열 다음에 끼워 넣는다.
 CAND_COLS = [REG, KEY, "회사명", "등급", BRIEF, "점수", "왜 지금", *USER_COLS, "소스", "업력(년)", "고용(명)",
@@ -137,6 +138,10 @@ def merge_note(old: dict | None, new: dict) -> dict:
     for k, v in new.items():
         if k == "이력":
             continue
+        if k == SLACK_MEMO and out.get(k) and v:  # 댓글 기록은 덮어쓰지 않고 새 줄만 덧붙인다
+            have = out[k].split("\n")
+            out[k] = "\n".join(have + [ln for ln in str(v).split("\n") if ln and ln not in have])
+            continue
         if v not in (None, "", []):
             out[k] = v
     hist = list((old or {}).get("이력", []))
@@ -215,7 +220,8 @@ def align_rows(header: list[str], records: list[dict]) -> tuple[list[str], list[
 
 def lens_markdown(snap: dict) -> str:
     lines = ["# 내 투자 관점 (구글시트 '관점' 탭에서 가져옴)", ""]
-    for who, title in (("직접", "사용자가 직접 쓴 관점 · 참고 사례 (최우선)"),
+    for who, title in (("직접", "사용자가 직접 쓴 관점 · 참고 사례 · 슬랙 댓글 (최우선)"),
+                       ("팀", "팀원이 슬랙에 남긴 관점 (참고, 사용자 관점과 충돌하면 사용자 우선)"),
                        ("Claude", "Claude가 피드백에서 정리한 관점")):
         rows = [r for r in snap["lens"] if r.get("누가", "").startswith(who)]
         lines += [f"## {title}", ""]

@@ -108,3 +108,16 @@ def test_user_column_order_is_kept():
 
 def test_brief_strips_bullet_from_summary():
     assert S.brief_text({S.SUMMARY: "· 고체탈취제 브랜드 '위프'"}) == "[한 줄 요약] : 고체탈취제 브랜드 '위프'"
+
+
+def test_slack_memo_accumulates():
+    a = S.merge_note(None, {S.KEY: "k", S.SLACK_MEMO: "· 12/04 박준홍: 대표 아는 사람 있음"})
+    b = S.merge_note(a, {S.KEY: "k", S.SLACK_MEMO: "· 12/04 박준홍: 대표 아는 사람 있음\n· 12/05 이한길: 홈쇼핑 비중 확인 필요"})
+    assert b[S.SLACK_MEMO] == "· 12/04 박준홍: 대표 아는 사람 있음\n· 12/05 이한길: 홈쇼핑 비중 확인 필요"
+
+
+def test_lens_markdown_has_team_section():
+    snap = {"lens": [{"날짜": "d", "누가": "팀 · 이한길", "관점": "홈쇼핑 의존 브랜드는 보수적으로"},
+                     {"날짜": "d", "누가": "직접 · 슬랙", "관점": "율무팩 같은 단일 히트는 재구매율부터"}]}
+    md = S.lens_markdown(snap)
+    assert "홈쇼핑 의존 브랜드는 보수적으로" in md and "율무팩 같은 단일 히트는 재구매율부터" in md
