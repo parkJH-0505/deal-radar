@@ -1,8 +1,8 @@
 {
- "dart_last_day": "2026-12-01",
+ "dart_last_day": "2026-12-03",
  "nps_style": "camel",
- "last_run": "2026-12-02",
+ "last_run": "2026-12-04",
  "localdata_synced": {
-  "food_manufacturing_processors": "2026-12-02"
+  "food_manufacturing_processors": "2026-12-04"
  }
 }
