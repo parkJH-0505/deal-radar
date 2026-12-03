@@ -8,7 +8,7 @@ def main() -> None:
     sh = S._open()
     ws = sh.worksheet(S.CAND_TAB)
     h = ws.row_values(1)
-    print("tabs:", [w.title for w in sh.worksheets()])
+    print("tabs:", [(w.title, w.id) for w in sh.worksheets()])
     print("후보 header (%d):" % len(h))
     for i, c in enumerate(h, 1):
         print(f"  {i:2d} {c}")
