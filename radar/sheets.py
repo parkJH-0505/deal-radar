@@ -150,8 +150,9 @@ def merge_note(old: dict | None, new: dict) -> dict:
 def brief_text(note: dict) -> str:
     """후보 탭 '요약·개요' 칸: [한 줄 요약] : …  +  [회사 개요] 줄들."""
     parts = []
-    if note.get(SUMMARY):
-        parts.append(f"[한 줄 요약] : {note[SUMMARY]}")
+    if note.get(SUMMARY):  # 한 줄 요약은 불릿이 아니다 (판단이 '· '를 붙여 쓴 경우 정리)
+        parts.append("[한 줄 요약] : " + " ".join(note[SUMMARY].replace("·", "", 1).split()
+                                               if note[SUMMARY].lstrip().startswith("·") else note[SUMMARY].split()))
     if note.get("회사 개요"):
         parts.append(f"[회사 개요]\n{note['회사 개요']}")
     return "\n\n".join(parts)

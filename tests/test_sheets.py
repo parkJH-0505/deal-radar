@@ -104,3 +104,7 @@ def test_user_column_order_is_kept():
     assert grid[0] == order
     rows = {r[order.index(S.KEY)]: dict(zip(order, r)) for r in grid[1:]}
     assert rows["dart:1"]["상태"] == "관심" and rows["dart:1"]["점수"] == "80" and rows["nps:2:가"]["상태"] == "신규"
+
+
+def test_brief_strips_bullet_from_summary():
+    assert S.brief_text({S.SUMMARY: "· 고체탈취제 브랜드 '위프'"}) == "[한 줄 요약] : 고체탈취제 브랜드 '위프'"
