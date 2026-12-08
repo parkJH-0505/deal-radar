@@ -63,13 +63,13 @@
   },
   {
    "industry": "그 외 기타 분류 안된 교육기관",
-   "young_firms": 47,
-   "young_headcount": 599,
+   "young_firms": 46,
+   "young_headcount": 567,
    "new_6m": 6,
    "new_6m_year_ago": 1,
    "formation_yoy": 0.833,
-   "cohort_growth_12m": 0.171,
-   "momentum": 0.944,
+   "cohort_growth_12m": 0.185,
+   "momentum": 0.948,
    "rank": 6,
    "hot": true
   },
@@ -87,8 +87,8 @@
   },
   {
    "industry": "컴퓨터 시스템 통합 자문 및 구축 서비스업",
-   "young_firms": 363,
-   "young_headcount": 5310,
+   "young_firms": 362,
+   "young_headcount": 5297,
    "new_6m": 22,
    "new_6m_year_ago": 11,
    "formation_yoy": 0.688,
@@ -225,7 +225,7 @@
    "new_6m_year_ago": 16,
    "formation_yoy": 0.143,
    "cohort_growth_12m": 0.181,
-   "momentum": 0.828,
+   "momentum": 0.826,
    "rank": 19,
    "hot": false
   },
@@ -314,18 +314,6 @@
    "hot": false
   },
   {
-   "industry": "떡류 제조업",
-   "young_firms": 47,
-   "young_headcount": 535,
-   "new_6m": 3,
-   "new_6m_year_ago": 3,
-   "formation_yoy": 0.0,
-   "cohort_growth_12m": 0.181,
-   "momentum": 0.786,
-   "rank": 27,
-   "hot": false
-  },
-  {
    "industry": "일반 서적 출판업",
    "young_firms": 54,
    "young_headcount": 566,
@@ -333,6 +321,18 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.5,
    "cohort_growth_12m": 0.084,
+   "momentum": 0.784,
+   "rank": 27,
+   "hot": false
+  },
+  {
+   "industry": "떡류 제조업",
+   "young_firms": 47,
+   "young_headcount": 535,
+   "new_6m": 3,
+   "new_6m_year_ago": 3,
+   "formation_yoy": 0.0,
+   "cohort_growth_12m": 0.181,
    "momentum": 0.784,
    "rank": 28,
    "hot": false
@@ -681,7 +681,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.286,
    "cohort_growth_12m": 0.058,
-   "momentum": 0.654,
+   "momentum": 0.652,
    "rank": 57,
    "hot": false
   },
@@ -842,18 +842,6 @@
    "hot": false
   },
   {
-   "industry": "직원 훈련기관",
-   "young_firms": 41,
-   "young_headcount": 726,
-   "new_6m": 1,
-   "new_6m_year_ago": 0,
-   "formation_yoy": 0.2,
-   "cohort_growth_12m": 0.056,
-   "momentum": 0.62,
-   "rank": 71,
-   "hot": false
-  },
-  {
    "industry": "반도체 제조용 기계 제조업",
    "young_firms": 181,
    "young_headcount": 3286,
@@ -862,7 +850,7 @@
    "formation_yoy": -0.278,
    "cohort_growth_12m": 0.373,
    "momentum": 0.618,
-   "rank": 72,
+   "rank": 71,
    "hot": false
   },
   {
@@ -873,6 +861,18 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.286,
    "cohort_growth_12m": 0.041,
+   "momentum": 0.618,
+   "rank": 72,
+   "hot": false
+  },
+  {
+   "industry": "직원 훈련기관",
+   "young_firms": 41,
+   "young_headcount": 726,
+   "new_6m": 1,
+   "new_6m_year_ago": 0,
+   "formation_yoy": 0.2,
+   "cohort_growth_12m": 0.056,
    "momentum": 0.618,
    "rank": 73,
    "hot": false
@@ -1178,18 +1178,6 @@
    "hot": false
   },
   {
-   "industry": "건물 및 토목 엔지니어링 서비스업",
-   "young_firms": 303,
-   "young_headcount": 3073,
-   "new_6m": 15,
-   "new_6m_year_ago": 17,
-   "formation_yoy": -0.091,
-   "cohort_growth_12m": 0.086,
-   "momentum": 0.57,
-   "rank": 99,
-   "hot": false
-  },
-  {
    "industry": "포장용 플라스틱 성형용기 제조업",
    "young_firms": 94,
    "young_headcount": 1564,
@@ -1197,6 +1185,18 @@
    "new_6m_year_ago": 6,
    "formation_yoy": -0.182,
    "cohort_growth_12m": 0.114,
+   "momentum": 0.568,
+   "rank": 99,
+   "hot": false
+  },
+  {
+   "industry": "건물 및 토목 엔지니어링 서비스업",
+   "young_firms": 303,
+   "young_headcount": 3073,
+   "new_6m": 15,
+   "new_6m_year_ago": 17,
+   "formation_yoy": -0.091,
+   "cohort_growth_12m": 0.086,
    "momentum": 0.568,
    "rank": 100,
    "hot": false
@@ -1689,7 +1689,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.2,
    "cohort_growth_12m": 0.086,
-   "momentum": 0.488,
+   "momentum": 0.486,
    "rank": 141,
    "hot": false
   },
@@ -1833,7 +1833,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": -0.143,
    "cohort_growth_12m": 0.058,
-   "momentum": 0.452,
+   "momentum": 0.45,
    "rank": 153,
    "hot": false
   },
@@ -1874,18 +1874,6 @@
    "hot": false
   },
   {
-   "industry": "의학 및 약학 연구개발업",
-   "young_firms": 182,
-   "young_headcount": 2674,
-   "new_6m": 3,
-   "new_6m_year_ago": 6,
-   "formation_yoy": -0.273,
-   "cohort_growth_12m": 0.086,
-   "momentum": 0.444,
-   "rank": 157,
-   "hot": false
-  },
-  {
    "industry": "배전반 및 전기 자동제어반 제조업",
    "young_firms": 233,
    "young_headcount": 2628,
@@ -1894,7 +1882,31 @@
    "formation_yoy": -0.286,
    "cohort_growth_12m": 0.087,
    "momentum": 0.442,
+   "rank": 157,
+   "hot": false
+  },
+  {
+   "industry": "의학 및 약학 연구개발업",
+   "young_firms": 182,
+   "young_headcount": 2674,
+   "new_6m": 3,
+   "new_6m_year_ago": 6,
+   "formation_yoy": -0.273,
+   "cohort_growth_12m": 0.086,
+   "momentum": 0.442,
    "rank": 158,
+   "hot": false
+  },
+  {
+   "industry": "그 외 기타 분류 안된 사업 지원 서비스업",
+   "young_firms": 1482,
+   "young_headcount": 26027,
+   "new_6m": 99,
+   "new_6m_year_ago": 118,
+   "formation_yoy": -0.154,
+   "cohort_growth_12m": 0.059,
+   "momentum": 0.438,
+   "rank": 159,
    "hot": false
   },
   {
@@ -1906,7 +1918,7 @@
    "formation_yoy": -0.143,
    "cohort_growth_12m": 0.049,
    "momentum": 0.432,
-   "rank": 159,
+   "rank": 160,
    "hot": false
   },
   {
@@ -1917,18 +1929,6 @@
    "new_6m_year_ago": 36,
    "formation_yoy": -0.293,
    "cohort_growth_12m": 0.086,
-   "momentum": 0.43,
-   "rank": 160,
-   "hot": false
-  },
-  {
-   "industry": "그 외 기타 분류 안된 사업 지원 서비스업",
-   "young_firms": 1484,
-   "young_headcount": 26506,
-   "new_6m": 99,
-   "new_6m_year_ago": 118,
-   "formation_yoy": -0.154,
-   "cohort_growth_12m": 0.054,
    "momentum": 0.428,
    "rank": 161,
    "hot": false
@@ -2043,8 +2043,8 @@
   },
   {
    "industry": "도시 계획 및 조경 설계 서비스업",
-   "young_firms": 64,
-   "young_headcount": 505,
+   "young_firms": 63,
+   "young_headcount": 500,
    "new_6m": 2,
    "new_6m_year_ago": 5,
    "formation_yoy": -0.3,
@@ -2210,6 +2210,30 @@
    "hot": false
   },
   {
+   "industry": "서양식 음식점업",
+   "young_firms": 369,
+   "young_headcount": 4091,
+   "new_6m": 32,
+   "new_6m_year_ago": 33,
+   "formation_yoy": -0.026,
+   "cohort_growth_12m": 0.007,
+   "momentum": 0.374,
+   "rank": 185,
+   "hot": false
+  },
+  {
+   "industry": "기타 가공식품 도매업",
+   "young_firms": 220,
+   "young_headcount": 2513,
+   "new_6m": 4,
+   "new_6m_year_ago": 9,
+   "formation_yoy": -0.357,
+   "cohort_growth_12m": 0.087,
+   "momentum": 0.37,
+   "rank": 186,
+   "hot": false
+  },
+  {
    "industry": "음ㆍ식료품 및 담배 중개업",
    "young_firms": 80,
    "young_headcount": 852,
@@ -2218,7 +2242,7 @@
    "formation_yoy": -0.273,
    "cohort_growth_12m": 0.06,
    "momentum": 0.37,
-   "rank": 185,
+   "rank": 187,
    "hot": false
   },
   {
@@ -2230,19 +2254,7 @@
    "formation_yoy": 0.0,
    "cohort_growth_12m": -0.043,
    "momentum": 0.37,
-   "rank": 186,
-   "hot": false
-  },
-  {
-   "industry": "서양식 음식점업",
-   "young_firms": 370,
-   "young_headcount": 4096,
-   "new_6m": 32,
-   "new_6m_year_ago": 33,
-   "formation_yoy": -0.026,
-   "cohort_growth_12m": 0.006,
-   "momentum": 0.368,
-   "rank": 187,
+   "rank": 188,
    "hot": false
   },
   {
@@ -2254,7 +2266,7 @@
    "formation_yoy": 0.125,
    "cohort_growth_12m": -0.111,
    "momentum": 0.368,
-   "rank": 188,
+   "rank": 189,
    "hot": false
   },
   {
@@ -2266,7 +2278,7 @@
    "formation_yoy": -0.375,
    "cohort_growth_12m": 0.088,
    "momentum": 0.368,
-   "rank": 189,
+   "rank": 190,
    "hot": false
   },
   {
@@ -2278,7 +2290,7 @@
    "formation_yoy": -0.375,
    "cohort_growth_12m": 0.088,
    "momentum": 0.368,
-   "rank": 190,
+   "rank": 191,
    "hot": false
   },
   {
@@ -2289,18 +2301,6 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.25,
    "cohort_growth_12m": 0.053,
-   "momentum": 0.364,
-   "rank": 191,
-   "hot": false
-  },
-  {
-   "industry": "기타 가공식품 도매업",
-   "young_firms": 221,
-   "young_headcount": 2521,
-   "new_6m": 4,
-   "new_6m_year_ago": 9,
-   "formation_yoy": -0.357,
-   "cohort_growth_12m": 0.086,
    "momentum": 0.364,
    "rank": 192,
    "hot": false
@@ -2379,8 +2379,8 @@
   },
   {
    "industry": "한식 일반 음식점업",
-   "young_firms": 1350,
-   "young_headcount": 12929,
+   "young_firms": 1349,
+   "young_headcount": 12918,
    "new_6m": 140,
    "new_6m_year_ago": 148,
    "formation_yoy": -0.052,
@@ -2553,7 +2553,7 @@
    "new_6m_year_ago": 6,
    "formation_yoy": -0.364,
    "cohort_growth_12m": 0.058,
-   "momentum": 0.28,
+   "momentum": 0.278,
    "rank": 213,
    "hot": false
   },
@@ -2679,12 +2679,12 @@
   },
   {
    "industry": "원목 및 건축관련 목제품 도매업",
-   "young_firms": 63,
-   "young_headcount": 451,
+   "young_firms": 62,
+   "young_headcount": 446,
    "new_6m": 0,
    "new_6m_year_ago": 1,
    "formation_yoy": -0.167,
-   "cohort_growth_12m": -0.02,
+   "cohort_growth_12m": -0.015,
    "momentum": 0.244,
    "rank": 224,
    "hot": false
