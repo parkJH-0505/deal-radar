@@ -470,6 +470,18 @@
    "hot": false
   },
   {
+   "industry": "응용 소프트웨어 개발 및 공급업",
+   "young_firms": 2211,
+   "young_headcount": 27717,
+   "new_6m": 103,
+   "new_6m_year_ago": 100,
+   "formation_yoy": 0.029,
+   "cohort_growth_12m": 0.112,
+   "momentum": 0.716,
+   "rank": 40,
+   "hot": false
+  },
+  {
    "industry": "중고 자동차 판매업",
    "young_firms": 59,
    "young_headcount": 648,
@@ -478,18 +490,6 @@
    "formation_yoy": -0.125,
    "cohort_growth_12m": 0.219,
    "momentum": 0.716,
-   "rank": 40,
-   "hot": false
-  },
-  {
-   "industry": "응용 소프트웨어 개발 및 공급업",
-   "young_firms": 2212,
-   "young_headcount": 27724,
-   "new_6m": 103,
-   "new_6m_year_ago": 100,
-   "formation_yoy": 0.029,
-   "cohort_growth_12m": 0.111,
-   "momentum": 0.714,
    "rank": 41,
    "hot": false
   },
@@ -543,8 +543,8 @@
   },
   {
    "industry": "건축 설계 및 관련 서비스업",
-   "young_firms": 152,
-   "young_headcount": 1623,
+   "young_firms": 151,
+   "young_headcount": 1618,
    "new_6m": 7,
    "new_6m_year_ago": 4,
    "formation_yoy": 0.333,
@@ -1286,18 +1286,6 @@
    "hot": false
   },
   {
-   "industry": "컴퓨터 및 주변장치  소프트웨어 도매업",
-   "young_firms": 166,
-   "young_headcount": 1771,
-   "new_6m": 7,
-   "new_6m_year_ago": 7,
-   "formation_yoy": 0.0,
-   "cohort_growth_12m": 0.044,
-   "momentum": 0.536,
-   "rank": 108,
-   "hot": false
-  },
-  {
    "industry": "생활용 가구 도매업",
    "young_firms": 55,
    "young_headcount": 595,
@@ -1306,7 +1294,7 @@
    "formation_yoy": 0.5,
    "cohort_growth_12m": -0.013,
    "momentum": 0.536,
-   "rank": 109,
+   "rank": 108,
    "hot": false
   },
   {
@@ -1318,6 +1306,18 @@
    "formation_yoy": 0.333,
    "cohort_growth_12m": 0.007,
    "momentum": 0.536,
+   "rank": 109,
+   "hot": false
+  },
+  {
+   "industry": "컴퓨터 및 주변장치  소프트웨어 도매업",
+   "young_firms": 166,
+   "young_headcount": 1771,
+   "new_6m": 7,
+   "new_6m_year_ago": 7,
+   "formation_yoy": 0.0,
+   "cohort_growth_12m": 0.044,
+   "momentum": 0.534,
    "rank": 110,
    "hot": false
   },
@@ -2073,7 +2073,7 @@
    "new_6m_year_ago": 1,
    "formation_yoy": -0.167,
    "cohort_growth_12m": 0.047,
-   "momentum": 0.404,
+   "momentum": 0.402,
    "rank": 173,
    "hot": false
   },
@@ -2534,18 +2534,6 @@
    "hot": false
   },
   {
-   "industry": "합성수지 및 기타 플라스틱 물질 제조업",
-   "young_firms": 93,
-   "young_headcount": 1680,
-   "new_6m": 3,
-   "new_6m_year_ago": 7,
-   "formation_yoy": -0.333,
-   "cohort_growth_12m": 0.046,
-   "momentum": 0.28,
-   "rank": 212,
-   "hot": false
-  },
-  {
    "industry": "곡물 및 유지작물 도매업",
    "young_firms": 72,
    "young_headcount": 675,
@@ -2554,6 +2542,18 @@
    "formation_yoy": -0.3,
    "cohort_growth_12m": 0.031,
    "momentum": 0.28,
+   "rank": 212,
+   "hot": false
+  },
+  {
+   "industry": "합성수지 및 기타 플라스틱 물질 제조업",
+   "young_firms": 93,
+   "young_headcount": 1680,
+   "new_6m": 3,
+   "new_6m_year_ago": 7,
+   "formation_yoy": -0.333,
+   "cohort_growth_12m": 0.046,
+   "momentum": 0.278,
    "rank": 213,
    "hot": false
   },
@@ -2654,6 +2654,18 @@
    "hot": false
   },
   {
+   "industry": "남자용 겉옷 제조업",
+   "young_firms": 50,
+   "young_headcount": 558,
+   "new_6m": 0,
+   "new_6m_year_ago": 3,
+   "formation_yoy": -0.375,
+   "cohort_growth_12m": 0.049,
+   "momentum": 0.254,
+   "rank": 222,
+   "hot": false
+  },
+  {
    "industry": "기관 구내식당업",
    "young_firms": 76,
    "young_headcount": 7534,
@@ -2662,7 +2674,7 @@
    "formation_yoy": -0.2,
    "cohort_growth_12m": 0.001,
    "momentum": 0.25,
-   "rank": 222,
+   "rank": 223,
    "hot": false
   },
   {
@@ -2674,7 +2686,7 @@
    "formation_yoy": -0.319,
    "cohort_growth_12m": 0.031,
    "momentum": 0.244,
-   "rank": 223,
+   "rank": 224,
    "hot": false
   },
   {
@@ -2685,18 +2697,6 @@
    "new_6m_year_ago": 1,
    "formation_yoy": -0.167,
    "cohort_growth_12m": -0.015,
-   "momentum": 0.244,
-   "rank": 224,
-   "hot": false
-  },
-  {
-   "industry": "남자용 겉옷 제조업",
-   "young_firms": 51,
-   "young_headcount": 567,
-   "new_6m": 0,
-   "new_6m_year_ago": 3,
-   "formation_yoy": -0.375,
-   "cohort_growth_12m": 0.044,
    "momentum": 0.244,
    "rank": 225,
    "hot": false
@@ -2769,7 +2769,7 @@
    "new_6m_year_ago": 6,
    "formation_yoy": -0.455,
    "cohort_growth_12m": 0.044,
-   "momentum": 0.224,
+   "momentum": 0.222,
    "rank": 231,
    "hot": false
   },
