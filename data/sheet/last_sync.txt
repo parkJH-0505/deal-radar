@@ -1,3 +1,3 @@
 init ok: ['후보', '관점', '판단 로그']
-push ok: 1 outbox files, 0 candidates, 20 notes saved, 34 후보 rows with notes, 0 lens, 20 log rows
+push ok: 1 outbox files, 0 candidates, 1 notes saved, 34 후보 rows with notes, 0 lens, 1 log rows
 pull ok: 34 rows, 17 lens lines
