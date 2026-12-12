@@ -1,24 +1,24 @@
 {
- "date": "2026-12-12",
- "generated_at": "2026-12-12T17:59:31+09:00",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T07:38:05+09:00",
  "counts": {
-  "dart": 516,
+  "dart": 515,
   "localdata_signals": 0,
-  "scored": 3444,
-  "above_threshold": 2041,
+  "scored": 3313,
+  "above_threshold": 2000,
   "queue": 20,
-  "backlog_unreviewed": 1436
+  "backlog_unreviewed": 1437
  },
  "notes": [
-  "DART 증분: 2026-12-08~2026-12-11, 감사보고서 32건",
-  "DART 후보(설립 5년 이하·첫 외감): 516곳, 감사보고서 신규 파싱 0건",
+  "DART 증분: 2026-12-08~2026-12-12, 감사보고서 32건",
+  "DART 후보(설립 5년 이하·첫 외감): 515곳, 감사보고서 신규 파싱 0건",
   "인허가 식품제조가공업 수집 실패: https://apis.data.go.kr/1741000/food_manufacturing_processors/info -> HTTP 429: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"LIMITED_NUMBER_OF_SERVICE_REQUESTS_EXCEEDS_ERROR\",\n      \"returnAuthMsg\": \"일일 서비스 요청제한 횟수 초과 에러\",\n      \"returnReasonCode\": \"22\"\n    }\n  }\n}\n",
-  "식품안전나라: 최근 180일 품목제조보고 72,680건(이후 일괄), HACCP 첫 지정 0곳 → 다품종·HACCP 신호 1,031곳",
-  "식품안전나라 단독 후보 134곳",
+  "식품안전나라 품목제조보고 수집 실패: http://openapi.foodsafetykorea.go.kr/api/7c81556da0024e99bd85/I1250/json/1/1000/PRMS_DT=20260616 -> ConnectTimeout: HTTPConnectionPool(host='openapi.foodsafetykorea.go.kr', port=80): Max retries exceeded with url: /api/7c81556da0024e99bd85/I1250/json/1/1000/PRMS_DT=20260616 (Caused by ConnectTimeoutError(<HTTPConnection(host='openapi.foodsafetykorea.go.kr', port=80) at 0x76a4b4e0b230>, 'Connection to openapi.foodsafetykorea.go.kr timed out. (connect timeout=120)'))",
+  "식품안전나라 단독 후보 0곳",
   "국민연금 패널 202509~202610 (14개월), 고용 급성장 후보 3032곳 (전문직·돌봄·교습 67곳 제외, 기술 기반 706곳 중 5~9명 소규모 팀 248곳)",
   "법인 전환 감지: 최근 24개월 전환 177곳, 신규 후보 21곳",
   "업종 모멘텀 202610: 상위 15개 업종, 해당 후보 116곳 (1위 낙농품 및 동ㆍ식물성 유지 도매업)",
-  "업종·업력 동료 순위: 26,915곳 비교 가능, 후보 1088곳에 부착",
+  "업종·업력 동료 순위: 26,900곳 비교 가능, 후보 1071곳에 부착",
   "국민연금 조회 0곳 (파라미터 방식: camel)"
  ],
  "queue": [
@@ -318,7 +318,7 @@
     "cohort": {
      "industry": "경영 컨설팅업",
      "band": "2~5년",
-     "peers": 695,
+     "peers": 696,
      "top_pct": 2.0
     }
    },
@@ -332,7 +332,7 @@
     "팀 18명 (얼리 스테이지 규모) (+8)",
     "성장 중 이직 낮음: 12개월 상실 0% (평균 인원 대비) (+6)",
     "고용 가속: 최근 3개월 +80% (직전 3개월 +0%) (+5)",
-    "경영 컨설팅업·업력 2~5년 동료 695곳 중 고용 성장 상위 2% (+6)",
+    "경영 컨설팅업·업력 2~5년 동료 696곳 중 고용 성장 상위 2% (+6)",
     "1인당 고지금액 12개월 +36% (+6)"
    ],
    "change": "new"
@@ -2589,12 +2589,6 @@
    "change": "rejected"
   },
   {
-   "key": "food:20260565425",
-   "name": "(주)서래바이오",
-   "score": 83,
-   "change": "rejected"
-  },
-  {
    "key": "dart:01884904",
    "name": "주식회사 민트로켓",
    "score": 83,
@@ -2945,12 +2939,6 @@
   {
    "key": "nps:479860:가나안산업",
    "name": "주식회사 가나안산업",
-   "score": 80,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20230648302",
-   "name": "어업회사법인 대보 주식회사",
    "score": 80,
    "change": "rejected"
   },
@@ -3621,12 +3609,6 @@
    "change": "rejected"
   },
   {
-   "key": "food:20260930104",
-   "name": "빅마마씨푸드(주)F3",
-   "score": 76,
-   "change": "rejected"
-  },
-  {
    "key": "nps:149870:카본식스코리아",
    "name": "주식회사 카본식스코리아",
    "score": 75,
@@ -3885,12 +3867,6 @@
    "change": "rejected"
   },
   {
-   "key": "food:20250939121",
-   "name": "농업회사법인(주) 콧털삼촌",
-   "score": 74,
-   "change": "rejected"
-  },
-  {
    "key": "nps:116817:바이언스",
    "name": "주식회사 바이언스",
    "score": 74,
@@ -3905,12 +3881,6 @@
   {
    "key": "nps:855860:큐스템qstemcoltd",
    "name": "주식회사 큐스템(Q stem Co. Ltd.)",
-   "score": 74,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20220683473",
-   "name": "주식회사 에이브바이오랩스",
    "score": 74,
    "change": "rejected"
   },
@@ -4791,20 +4761,8 @@
    "change": "rejected"
   },
   {
-   "key": "food:20220241566",
-   "name": "(주)도마소리",
-   "score": 68,
-   "change": "rejected"
-  },
-  {
    "key": "nps:675860:루쿠쿠",
    "name": "루쿠쿠 주식회사",
-   "score": 68,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20240530065",
-   "name": "(주)스포츠바이오텍",
    "score": 68,
    "change": "rejected"
   },
@@ -4833,12 +4791,6 @@
    "change": "rejected"
   },
   {
-   "key": "food:20250233343",
-   "name": "제이비지 에프앤비(JBG F&B)",
-   "score": 68,
-   "change": "rejected"
-  },
-  {
    "key": "nps:320810:아로코",
    "name": "(주) 아로코",
    "score": 68,
@@ -4853,12 +4805,6 @@
   {
    "key": "nps:780880:한국엘에프피",
    "name": "주식회사한국엘에프피",
-   "score": 68,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20250635011",
-   "name": "농업회사법인(주)진샘",
    "score": 68,
    "change": "rejected"
   },
@@ -5949,12 +5895,6 @@
    "change": "new"
   },
   {
-   "key": "food:20250555892",
-   "name": "유진푸드",
-   "score": 64,
-   "change": "rejected"
-  },
-  {
    "key": "dart:01902185",
    "name": "주식회사 다산모바일",
    "score": 64,
@@ -6033,12 +5973,6 @@
    "change": "new"
   },
   {
-   "key": "food:20240635054",
-   "name": "주식회사 비에스바이오",
-   "score": 63,
-   "change": "same"
-  },
-  {
    "key": "nps:513880:그린에이아이",
    "name": "주식회사 그린에이아이",
    "score": 63,
@@ -6073,12 +6007,6 @@
    "name": "주식회사 삼화에프앤디",
    "score": 63,
    "change": "new"
-  },
-  {
-   "key": "food:20250390262",
-   "name": "호텔아이파크(주)성남센터",
-   "score": 63,
-   "change": "rejected"
   },
   {
    "key": "nps:124875:퓨텍futek",
@@ -6199,12 +6127,6 @@
    "name": "주식회사 인사이트365",
    "score": 62,
    "change": "new"
-  },
-  {
-   "key": "food:20240716010",
-   "name": "주식회사 SL푸드원 생태산업단지 3공장",
-   "score": 62,
-   "change": "rejected"
   },
   {
    "key": "dart:01951659",
@@ -7569,12 +7491,6 @@
    "change": "new"
   },
   {
-   "key": "food:20230623401",
-   "name": "(주)내츄럴스푸드 할랄전용공장",
-   "score": 58,
-   "change": "rejected"
-  },
-  {
    "key": "nps:316860:이씨엠바이오랩",
    "name": "주식회사이씨엠바이오랩",
    "score": 58,
@@ -7619,12 +7535,6 @@
   {
    "key": "nps:478860:인베이더스쿨",
    "name": "인베이더스쿨 주식회사",
-   "score": 57,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20240543432",
-   "name": "(주)베이코",
    "score": 57,
    "change": "rejected"
   },
@@ -8179,12 +8089,6 @@
    "name": "에이플라 주식회사",
    "score": 55,
    "change": "new"
-  },
-  {
-   "key": "food:20230894133",
-   "name": "주식회사 마싯즘",
-   "score": 55,
-   "change": "rejected"
   },
   {
    "key": "dart:01962868",
@@ -9369,12 +9273,6 @@
    "change": "new"
   },
   {
-   "key": "food:20250483507",
-   "name": "(주)와이엔비컴퍼니",
-   "score": 53,
-   "change": "rejected"
-  },
-  {
    "key": "nps:816810:그레잇코리아",
    "name": "주식회사 그레잇코리아",
    "score": 53,
@@ -9427,12 +9325,6 @@
    "name": "(주)이수통신건설",
    "score": 53,
    "change": "new"
-  },
-  {
-   "key": "food:20240672181",
-   "name": "(주)씨이에스팜",
-   "score": 53,
-   "change": "rejected"
   },
   {
    "key": "dart:01897573",
@@ -9765,24 +9657,6 @@
    "change": "new"
   },
   {
-   "key": "food:20240580259",
-   "name": "(주)해명씨앤씨",
-   "score": 52,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20240716189",
-   "name": "주식회사 씨위드푸드",
-   "score": 52,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20250742682",
-   "name": "주식회사 해오름식품",
-   "score": 52,
-   "change": "rejected"
-  },
-  {
    "key": "nps:661860:우진메트로양산",
    "name": "주식회사 우진메트로양산",
    "score": 52,
@@ -9877,12 +9751,6 @@
    "name": "주식회사 예주머쉬너리",
    "score": 51,
    "change": "new"
-  },
-  {
-   "key": "food:20260268233",
-   "name": "주식회사 디저트하우스",
-   "score": 51,
-   "change": "rejected"
   },
   {
    "key": "nps:112830:인천광역시영종구청환경공무관",
@@ -10269,6 +10137,12 @@
    "change": "new"
   },
   {
+   "key": "nps:748870:대보",
+   "name": "어업회사법인대보주식회사",
+   "score": 50,
+   "change": "new"
+  },
+  {
    "key": "nps:643870:임페리아푸드",
    "name": "주식회사 임페리아푸드",
    "score": 50,
@@ -10479,82 +10353,16 @@
    "change": "new"
   },
   {
-   "key": "food:20240279514",
-   "name": "주식회사 큐플",
-   "score": 50,
-   "change": "rejected"
-  },
-  {
    "key": "dart:01894594",
    "name": "농업회사법인 한송 주식회사",
    "score": 50,
    "change": "new"
   },
   {
-   "key": "food:20250924014",
-   "name": "농업회사법인(주)별담푸드",
-   "score": 50,
-   "change": "same"
-  },
-  {
    "key": "dart:01949858",
    "name": "주식회사 에이치엠씨",
    "score": 50,
    "change": "new"
-  },
-  {
-   "key": "food:20250121060",
-   "name": "규리(주)",
-   "score": 50,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20250482273",
-   "name": "(주)디어푸드",
-   "score": 50,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20250577120",
-   "name": "주식회사 신비바이오",
-   "score": 50,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20250694341",
-   "name": "주식회사대현에벤에셀",
-   "score": 50,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20250548955",
-   "name": "농업회사법인 주식회사 푸드랩",
-   "score": 50,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20260682065",
-   "name": "용원푸드",
-   "score": 50,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20260486911",
-   "name": "(주)다리와사람들",
-   "score": 50,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20260421837",
-   "name": "(주)바인푸드",
-   "score": 50,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20260721546",
-   "name": "농업회사법인 지에이치내츄럴주식회사",
-   "score": 50,
-   "change": "rejected"
   },
   {
    "key": "nps:135830:용인시청청년정책과청년공공인턴",
@@ -10665,18 +10473,6 @@
    "change": "new"
   },
   {
-   "key": "food:20220495373",
-   "name": "(주)드림찬",
-   "score": 50,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20250565360",
-   "name": "(주)선인",
-   "score": 50,
-   "change": "rejected"
-  },
-  {
    "key": "nps:812880:명인아이엔씨",
    "name": "주식회사명인아이엔씨",
    "score": 49,
@@ -10727,12 +10523,6 @@
   {
    "key": "nps:186810:언커먼아이웨어",
    "name": "주식회사언커먼아이웨어",
-   "score": 49,
-   "change": "new"
-  },
-  {
-   "key": "dart:01925627",
-   "name": "주식회사 플렉스포트 코리아",
    "score": 49,
    "change": "new"
   },
@@ -10983,12 +10773,6 @@
    "change": "new"
   },
   {
-   "key": "food:20220514509",
-   "name": "주식회사 예본바이오",
-   "score": 48,
-   "change": "rejected"
-  },
-  {
    "key": "nps:207815:서호이앤씨",
    "name": "주식회사서호이앤씨",
    "score": 48,
@@ -11037,12 +10821,6 @@
    "change": "new"
   },
   {
-   "key": "food:20250390096",
-   "name": "주식회사 피플리브",
-   "score": 48,
-   "change": "rejected"
-  },
-  {
    "key": "dart:01935095",
    "name": "유한회사 헤일로전자",
    "score": 48,
@@ -11053,18 +10831,6 @@
    "name": "(주)피에이치와이에비뉴",
    "score": 48,
    "change": "new"
-  },
-  {
-   "key": "food:20260552538",
-   "name": "주식회사 뉴트리원",
-   "score": 48,
-   "change": "rejected"
-  },
-  {
-   "key": "food:20260719073",
-   "name": "농업회사법인(주)우리밀에프엔비",
-   "score": 48,
-   "change": "rejected"
   },
   {
    "key": "nps:198810:레이팅랩스ratinglabsinc",
@@ -11349,12 +11115,6 @@
    "change": "new"
   },
   {
-   "key": "food:20250775635",
-   "name": "농업회사법인 주식회사 비에이비",
-   "score": 48,
-   "change": "rejected"
-  },
-  {
    "key": "nps:679810:쑥쑥컴퍼니",
    "name": "주식회사쑥쑥컴퍼니",
    "score": 47,
@@ -11613,12 +11373,6 @@
    "change": "new"
   },
   {
-   "key": "food:20240320424",
-   "name": "농업회사법인주식회사큰울",
-   "score": 46,
-   "change": "rejected"
-  },
-  {
    "key": "nps:360880:스킨엑스skinx",
    "name": "주식회사 스킨엑스(SKINX)",
    "score": 46,
@@ -11639,6 +11393,12 @@
   {
    "key": "nps:478880:소젠티코리아",
    "name": "(주)소젠티코리아",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:612813:빅마마씨푸드f3",
+   "name": "빅마마씨푸드 주식회사-F3",
    "score": 46,
    "change": "new"
   },
@@ -14239,12 +13999,6 @@
    "name": "주식회사 니우스엔",
    "score": 45,
    "change": "new"
-  },
-  {
-   "key": "food:20240607406",
-   "name": "주식회사 웰메이드웰니스",
-   "score": 45,
-   "change": "rejected"
   }
  ]
 }
