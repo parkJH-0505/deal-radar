@@ -96,11 +96,11 @@ def score(c: dict, cfg: dict, today: dt.date) -> tuple[int, list[str]]:
     hc = nps.get("headcount") or 0
     if hc:
         why.append(f"국민연금 가입자 {hc}명")
-        lo = 5 if is_tech(industry_of(c), cfg) else 10  # 기술 팀은 VC 전 5명부터
-        if lo <= hc <= 80:
+        cap = cfg["global"].get("max_headcount") or 80
+        if 5 <= hc <= cap:
             add("early_team_size", f"팀 {hc}명 (얼리 스테이지 규모)")
-        elif hc >= 300:
-            add("late_stage_size", f"가입자 {hc}명: 이미 큰 조직")
+        elif hc > cap:  # 2026-12-13 사용자: 20명 이하만, 그 위는 티켓사이즈 밖
+            add("over_ticket_size", f"가입자 {hc}명: 티켓사이즈(≤{cap}명) 밖")
     up, obs, jump = nps.get("up_months"), nps.get("months_observed"), nps.get("max_jump_share")
     if up is not None and obs and up >= obs - 2 and (jump is None or jump <= 0.5):
         add("steady_growth", f"{obs}개월 중 {up}개월 증가·유지 (꾸준히 쌓인 성장)")

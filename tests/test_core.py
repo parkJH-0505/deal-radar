@@ -90,14 +90,14 @@ def test_seen_index_roundtrip(tmp_path):
 
 def test_growth_and_score():
     series = [{"ym": f"m{i}", "headcount": h} for i, h in
-              enumerate([90, 85, 80, 70, 66, 62, 60, 58, 55, 52, 50, 48, 45])]
-    g = growth_metrics(series, {"monthly_bill": 90 * 400_000})
+              enumerate([18, 17, 16, 14, 13, 12, 12, 12, 11, 10, 10, 10, 9])]
+    g = growth_metrics(series, {"monthly_bill": 18 * 400_000})
     assert g["growth_12m"] == 1.0 and g["bill_per_head"] == 400_000
     c = {"sources": ["dart", "localdata"], "dart_first_audit": "20260331",
          "age_years": age_years("20210610", TODAY), "induty_code": "10799",
          "financials": {"revenue": 31e9, "revenue_prev": 18e9, "op_income": 3.6e9},
          "localdata": [{"kind": "expansion", "industry": "식품제조가공업", "new_sites": 1}],
-         "nps": {"headcount": 90, **g}}
+         "nps": {"headcount": 18, **g}}
     pts, why = score(c, CFG, TODAY)
     assert pts >= 100, (pts, why)
     assert any("처음 감사보고서" in w for w in why)
@@ -158,7 +158,7 @@ def test_early_stage_growth_shape():
     from radar.score import score
     cfg = yaml.safe_load(open("config/theses.yaml", encoding="utf-8"))
     base = {"sources": ["nps"], "age_years": 2.0, "age_basis": "국민연금 적용일(대리지표)"}
-    steady = {"headcount": 24, "growth_12m": 1.4, "up_months": 12, "months_observed": 12,
+    steady = {"headcount": 18, "growth_12m": 1.4, "up_months": 12, "months_observed": 12,
               "max_jump_share": 0.2, "bill_per_head": 450_000}
     lumpy = {"headcount": 60, "growth_12m": 1.4, "up_months": 11, "months_observed": 12,
              "max_jump_share": 0.8}
@@ -171,6 +171,12 @@ def test_early_stage_growth_shape():
     pb, wb = score({"sources": ["dart"], "age_years": 2.5, "age_basis": "설립일(DART)",
                     "financials": {"revenue": 60_000_000_000}}, cfg, TODAY)
     assert any("이미 큰 회사" in r for r in wb)
+    # 2026-12-13 사용자: 국민연금 20명 초과는 티켓사이즈 밖 → 대기열 기준 아래로
+    big = {"headcount": 109, "growth_12m": 2.6, "up_months": 12, "months_observed": 12,
+           "max_jump_share": 0.2}
+    pt, wt = score({**base, "nps": big}, cfg, TODAY)
+    assert any("티켓사이즈" in r for r in wt) and not any("얼리" in r for r in wt)
+    assert pt < cfg["global"]["min_score_to_report"]
 
 
 def test_transplanted_business_penalised():

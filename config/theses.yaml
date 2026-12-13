@@ -3,6 +3,7 @@
 
 global:
   max_company_age_years: 5        # 얼리 스테이지: 업력 5년 이하 (2026-11-05 사용자 피드백)
+  max_headcount: 20               # 2026-12-13 사용자: 국민연금 20명 이하만. 그 위는 티켓사이즈 밖 (네오심플릭스 109명 B→D)
   min_score_to_report: 45         # 이 점수 이상만 후보 파일에 오른다
   max_candidates_per_day: 20      # 판단 단계로 넘기는 최대 후보 수
   grade_resurface: {C: 8, D: 15, E: 25}   # 판단 등급별 재상정 기준(판단 당시 대비 점수 상승). F는 재상정 없음, A·B는 신호 추가·10점↑
@@ -67,7 +68,7 @@ sources:
     store_max_age_years: 6.5       # 저장 대상: 국민연금 적용일 6.5년 이내 법인
     store_min_headcount: 5
     scan:
-      min_headcount: 10            # 얼리 스테이지: 현재 가입자 10명 이상
+      min_headcount: 5             # 2026-12-13: 상한 20명이라 하한을 10→5로 (더 앞단)
       min_growth_12m: 1.0          # 작은 기저에서는 +50%가 흔하므로 12개월 2배 이상
       min_growth_6m: 0.6           # 또는 6개월 +60% 이상
   nps:                             # API는 최신 월만 제공 → 패널에 없는 후보의 현재 인원 보강용
@@ -131,7 +132,8 @@ weights:
   headcount_growth_12m_ge_50pct: 18
   headcount_growth_12m_ge_25pct: 8
   headcount_new_scaleup: 15       # 12개월 전 미가입 → 지금 20명+
-  early_team_size: 8              # 가입자 10~80명
+  early_team_size: 8              # 가입자 5~20명 (global.max_headcount)
+  over_ticket_size: -60           # 가입자 20명 초과 = 티켓사이즈 밖 (2026-12-13 사용자), 사실상 대기열 제외
   steady_growth: 10               # 관측 개월 대부분 증가·유지, 한 달 몰림 50% 이하
   lumpy_growth: -12               # 증가분 60%+가 한 달에 (분할·양수·위탁 전환)
   bill_per_head_high: 6           # 1인당 고지금액 40만원+ (≈월급 440만원+, 상위 15%)
