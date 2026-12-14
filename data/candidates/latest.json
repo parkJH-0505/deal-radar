@@ -1,25 +1,25 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T16:21:36+09:00",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T08:02:55+09:00",
  "counts": {
   "dart": 514,
-  "localdata_signals": 0,
-  "scored": 5582,
-  "above_threshold": 1116,
+  "localdata_signals": 108,
+  "scored": 5597,
+  "above_threshold": 1128,
   "queue": 20,
-  "backlog_unreviewed": 693
+  "backlog_unreviewed": 696
  },
  "notes": [
-  "DART 증분: 2026-12-10~2026-12-13, 감사보고서 15건",
-  "DART 후보(설립 5년 이하·첫 외감): 514곳, 감사보고서 신규 파싱 0건",
-  "인허가 식품제조가공업 수집 실패: https://apis.data.go.kr/1741000/food_manufacturing_processors/info -> HTTP 429: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"LIMITED_NUMBER_OF_SERVICE_REQUESTS_EXCEEDS_ERROR\",\n      \"returnAuthMsg\": \"일일 서비스 요청제한 횟수 초과 에러\",\n      \"returnReasonCode\": \"22\"\n    }\n  }\n}\n",
-  "식품안전나라: 최근 180일 품목제조보고 72,256건(이후 일괄), HACCP 첫 지정 0곳 → 다품종·HACCP 신호 1,022곳",
+  "DART 증분: 2026-12-10~2026-12-14, 감사보고서 17건",
+  "DART 후보(설립 5년 이하·첫 외감): 514곳, 감사보고서 신규 파싱 1건",
+  "인허가 식품제조가공업: 증분(2026-12-06~) 61,131건 → 보유 96,114건, 증설·다거점 신호 108건",
+  "식품안전나라: 최근 180일 품목제조보고 71,811건(이후 일괄), HACCP 첫 지정 0곳 → 다품종·HACCP 신호 1,017곳",
   "식품안전나라 단독 후보 131곳",
   "국민연금 패널 202509~202610 (14개월), 고용 급성장 후보 5440곳 (전문직·돌봄·교습 188곳 제외, 기술 기반 775곳 중 5~9명 소규모 팀 0곳)",
   "법인 전환 감지: 최근 24개월 전환 177곳, 신규 후보 1곳",
-  "업종 모멘텀 202610: 상위 15개 업종, 해당 후보 170곳 (1위 낙농품 및 동ㆍ식물성 유지 도매업)",
-  "업종·업력 동료 순위: 26,868곳 비교 가능, 후보 1176곳에 부착",
-  "국민연금 조회 0곳 (파라미터 방식: camel)"
+  "업종 모멘텀 202610: 상위 15개 업종, 해당 후보 169곳 (1위 낙농품 및 동ㆍ식물성 유지 도매업)",
+  "업종·업력 동료 순위: 26,853곳 비교 가능, 후보 1179곳에 부착",
+  "국민연금 조회 1곳 (파라미터 방식: camel)"
  ],
  "queue": [
   {
@@ -745,219 +745,6 @@
    "change": "new"
   },
   {
-   "key": "nps:611813:채움에이전시",
-   "name": "주식회사 채움에이전시",
-   "name_norm": "채움에이전시",
-   "sources": [
-    "nps"
-   ],
-   "bizno6": "611813",
-   "age_years": 2.2,
-   "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "경기도 오산시 수목원로",
-   "industry": "그 외 기타 분류 안된 사업 지원 서비스업",
-   "induty_code": "749609",
-   "nps": {
-    "ym": "202610",
-    "headcount": 16,
-    "monthly_bill": 4160200,
-    "sites": 1,
-    "adopt": "20241001",
-    "industry": "그 외 기타 분류 안된 사업 지원 서비스업",
-    "series": [
-     {
-      "ym": "202610",
-      "headcount": 16
-     },
-     {
-      "ym": "202609",
-      "headcount": 14
-     },
-     {
-      "ym": "202608",
-      "headcount": 14
-     },
-     {
-      "ym": "202607",
-      "headcount": 13
-     },
-     {
-      "ym": "202606",
-      "headcount": 14
-     },
-     {
-      "ym": "202605",
-      "headcount": 15
-     },
-     {
-      "ym": "202604",
-      "headcount": 15
-     },
-     {
-      "ym": "202603",
-      "headcount": 15
-     },
-     {
-      "ym": "202602",
-      "headcount": 16
-     },
-     {
-      "ym": "202601",
-      "headcount": 10
-     },
-     {
-      "ym": "202512",
-      "headcount": 9
-     },
-     {
-      "ym": "202511",
-      "headcount": 9
-     },
-     {
-      "ym": "202510",
-      "headcount": 7
-     }
-    ],
-    "growth_3m": 0.231,
-    "growth_6m": 0.067,
-    "growth_12m": 1.286,
-    "up_months": 9,
-    "months_observed": 12,
-    "max_jump_share": 0.67,
-    "bill_per_head": 260012,
-    "bill_per_head_change_12m": 0.642,
-    "churn_12m": 0.53,
-    "hires_12m": 16,
-    "churn_months": 12,
-    "growth_3m_prev": -0.133,
-    "accel": false,
-    "cohort": {
-     "industry": "그 외 기타 분류 안된 사업 지원 서비스업",
-     "band": "2~5년",
-     "peers": 684,
-     "top_pct": 3.4
-    }
-   },
-   "nps_key": "611813|채움에이전시",
-   "financials": {},
-   "score": 66,
-   "reasons": [
-    "업력 2.2년(추정) (+16)",
-    "고용 12개월 +129% (+30)",
-    "국민연금 가입자 16명",
-    "팀 16명 (얼리 스테이지 규모) (+8)",
-    "그 외 기타 분류 안된 사업 지원 서비스업·업력 2~5년 동료 684곳 중 고용 성장 상위 3% (+6)",
-    "1인당 고지금액 12개월 +64% (+6)"
-   ],
-   "change": "new"
-  },
-  {
-   "key": "nps:162870:파라마운트스포츠",
-   "name": "주식회사 파라마운트스포츠",
-   "name_norm": "파라마운트스포츠",
-   "sources": [
-    "nps"
-   ],
-   "bizno6": "162870",
-   "age_years": 1.9,
-   "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "세종특별자치시  법원2로",
-   "industry": "그 외 기타 분류 안된 사업 지원 서비스업",
-   "induty_code": "749921",
-   "nps": {
-    "ym": "202610",
-    "headcount": 14,
-    "monthly_bill": 2654140,
-    "sites": 1,
-    "adopt": "20250201",
-    "industry": "그 외 기타 분류 안된 사업 지원 서비스업",
-    "series": [
-     {
-      "ym": "202610",
-      "headcount": 14
-     },
-     {
-      "ym": "202609",
-      "headcount": 14
-     },
-     {
-      "ym": "202608",
-      "headcount": 14
-     },
-     {
-      "ym": "202607",
-      "headcount": 14
-     },
-     {
-      "ym": "202606",
-      "headcount": 14
-     },
-     {
-      "ym": "202605",
-      "headcount": 13
-     },
-     {
-      "ym": "202604",
-      "headcount": 13
-     },
-     {
-      "ym": "202603",
-      "headcount": 13
-     },
-     {
-      "ym": "202602",
-      "headcount": 13
-     },
-     {
-      "ym": "202601",
-      "headcount": 13
-     },
-     {
-      "ym": "202512",
-      "headcount": 13
-     },
-     {
-      "ym": "202511",
-      "headcount": 6
-     },
-     {
-      "ym": "202510",
-      "headcount": 5
-     }
-    ],
-    "growth_3m": 0.0,
-    "growth_6m": 0.077,
-    "growth_12m": 1.8,
-    "up_months": 12,
-    "months_observed": 12,
-    "max_jump_share": 0.78,
-    "bill_per_head": 189581,
-    "bill_per_head_change_12m": 0.019,
-    "churn_12m": 0.31,
-    "hires_12m": 13,
-    "churn_months": 12,
-    "growth_3m_prev": 0.077,
-    "accel": false,
-    "cohort": {
-     "industry": "그 외 기타 분류 안된 사업 지원 서비스업",
-     "band": "2년 이하",
-     "peers": 179,
-     "top_pct": 3.9
-    }
-   },
-   "nps_key": "162870|파라마운트스포츠",
-   "financials": {},
-   "score": 66,
-   "reasons": [
-    "업력 1.9년(추정) (+22)",
-    "고용 12개월 +180% (+30)",
-    "국민연금 가입자 14명",
-    "팀 14명 (얼리 스테이지 규모) (+8)",
-    "그 외 기타 분류 안된 사업 지원 서비스업·업력 2년 이하 동료 179곳 중 고용 성장 상위 4% (+6)"
-   ],
-   "change": "new"
-  },
-  {
    "key": "nps:282860:에스와이플랜트",
    "name": "주식회사 에스와이플랜트",
    "name_norm": "에스와이플랜트",
@@ -1432,7 +1219,7 @@
     "cohort": {
      "industry": "응용 소프트웨어 개발 및 공급업",
      "band": "2~5년",
-     "peers": 1156,
+     "peers": 1154,
      "top_pct": 11.5
     }
    },
@@ -1459,7 +1246,7 @@
     "nps"
    ],
    "bizno6": "323810",
-   "age_years": 1.4,
+   "age_years": 1.5,
    "age_basis": "국민연금 적용일(대리지표)",
    "addr": "서울특별시 강남구 테헤란로",
    "industry": "응용 소프트웨어 개발 및 공급업",
@@ -1513,7 +1300,7 @@
    "financials": {},
    "score": 60,
    "reasons": [
-    "업력 1.4년(추정) (+22)",
+    "업력 1.5년(추정) (+22)",
     "국민연금 가입자 13명",
     "팀 13명 (얼리 스테이지 규모) (+8)",
     "5개월 중 5개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
@@ -1617,6 +1404,215 @@
     "핵심 인력 합류 추정 2026.05 (신규 1인당 고지 84만원) (+6)",
     "1인당 고지금액 46만원 (상위 15% 보수 수준) (+6)",
     "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "loc:스파이서리",
+   "name": "주식회사 스파이서리",
+   "name_norm": "스파이서리",
+   "sources": [
+    "localdata"
+   ],
+   "age_years": 2.2,
+   "age_basis": "첫 인허가일(대리지표)",
+   "addr": "경기도 부천시 오정구 삼작로199번길 65, 4층 (내동)",
+   "localdata": [
+    {
+     "source": "localdata",
+     "kind": "expansion",
+     "name": "주식회사 스파이서리",
+     "name_norm": "스파이서리",
+     "industry": "식품제조가공업",
+     "active_sites": 2,
+     "new_sites": 1,
+     "first_permit": "20241016",
+     "new_permits": [
+      {
+       "date": "20261204",
+       "addr": "경기도 부천시 오정구 삼작로199번길 65, 4층 (내동)",
+       "area_m2": 459.95,
+       "name": "주식회사 스파이서리"
+      }
+     ],
+     "max_new_area_m2": 459.95,
+     "sido": [
+      "경기",
+      "서울"
+     ],
+     "thesis": "food_mfg"
+    }
+   ],
+   "financials": {},
+   "nps": {
+    "ym": "202610",
+    "headcount": 5,
+    "monthly_bill": 2499700,
+    "sites": 1,
+    "adopt": "20240401",
+    "industry": "상품 종합 도매업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 5
+     },
+     {
+      "ym": "202609",
+      "headcount": 5
+     },
+     {
+      "ym": "202608",
+      "headcount": 5
+     },
+     {
+      "ym": "202512",
+      "headcount": 5
+     }
+    ],
+    "growth_3m_from_zero": true,
+    "growth_6m_from_zero": true,
+    "growth_12m_from_zero": true,
+    "bill_per_head": 499940
+   },
+   "nps_key": "156860|스파이서리",
+   "score": 60,
+   "reasons": [
+    "업력 2.2년(추정) (+16)",
+    "식품제조가공업 신규 인허가 1건 (기존 사업장 보유, 증설) (+30)",
+    "국민연금 가입자 5명",
+    "팀 5명 (얼리 스테이지 규모) (+8)",
+    "1인당 고지금액 50만원 (상위 15% 보수 수준) (+6)"
+   ],
+   "prev_grade": "C",
+   "prev_judged": "2026-12-07",
+   "change": "changed"
+  },
+  {
+   "key": "loc:라메르판지비앤알",
+   "name": "라메르판지 비앤알",
+   "name_norm": "라메르판지비앤알",
+   "sources": [
+    "localdata"
+   ],
+   "age_years": 4.4,
+   "age_basis": "첫 인허가일(대리지표)",
+   "addr": "경기도 성남시 중원구 사기막골로105번길 27, 중앙인더스피아3 지하 1층 B122, B123, B124호 (상대원동)",
+   "localdata": [
+    {
+     "source": "localdata",
+     "kind": "expansion",
+     "name": "라메르판지 비앤알",
+     "name_norm": "라메르판지비앤알",
+     "industry": "식품제조가공업",
+     "active_sites": 2,
+     "new_sites": 1,
+     "first_permit": "20220727",
+     "new_permits": [
+      {
+       "date": "20261209",
+       "addr": "경기도 성남시 중원구 사기막골로105번길 27, 중앙인더스피아3 지하 1층 B122, B123, B124호 (상대원동)",
+       "area_m2": 464.13,
+       "name": "(주)라메르판지비앤알 성남지점"
+      }
+     ],
+     "max_new_area_m2": 464.13,
+     "sido": [
+      "경기",
+      "울산"
+     ],
+     "thesis": "food_mfg"
+    }
+   ],
+   "financials": {},
+   "nps": {
+    "ym": "202610",
+    "headcount": 11,
+    "monthly_bill": 2921520,
+    "sites": 1,
+    "adopt": "20220701",
+    "industry": "빵류 제조업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 11
+     },
+     {
+      "ym": "202609",
+      "headcount": 10
+     },
+     {
+      "ym": "202608",
+      "headcount": 11
+     },
+     {
+      "ym": "202607",
+      "headcount": 11
+     },
+     {
+      "ym": "202606",
+      "headcount": 10
+     },
+     {
+      "ym": "202605",
+      "headcount": 10
+     },
+     {
+      "ym": "202604",
+      "headcount": 11
+     },
+     {
+      "ym": "202603",
+      "headcount": 11
+     },
+     {
+      "ym": "202602",
+      "headcount": 11
+     },
+     {
+      "ym": "202601",
+      "headcount": 11
+     },
+     {
+      "ym": "202512",
+      "headcount": 11
+     },
+     {
+      "ym": "202511",
+      "headcount": 11
+     },
+     {
+      "ym": "202510",
+      "headcount": 11
+     }
+    ],
+    "growth_3m": 0.0,
+    "growth_6m": 0.0,
+    "growth_12m": 0.0,
+    "up_months": 10,
+    "months_observed": 12,
+    "bill_per_head": 265593,
+    "bill_per_head_change_12m": 0.159,
+    "churn_12m": 0.56,
+    "hires_12m": 5,
+    "churn_months": 12,
+    "growth_3m_prev": 0.0,
+    "accel": false,
+    "cohort": {
+     "industry": "빵류 제조업",
+     "band": "2~5년",
+     "peers": 62,
+     "top_pct": 61.3
+    }
+   },
+   "nps_key": "451860|라메르판지비앤알",
+   "score": 60,
+   "reasons": [
+    "업력 4.4년(추정) (+6)",
+    "식품제조가공업 신규 인허가 1건 (기존 사업장 보유, 증설) (+30)",
+    "국민연금 가입자 11명",
+    "팀 11명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 10개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "1인당 고지금액 12개월 +16% (+6)"
    ],
    "change": "new"
   },
@@ -2175,6 +2171,12 @@
    "change": "rejected"
   },
   {
+   "key": "dart:02034074",
+   "name": "버켄스탁코리아 유한회사",
+   "score": 88,
+   "change": "new"
+  },
+  {
    "key": "nps:667810:금화",
    "name": "주식회사 금화",
    "score": 88,
@@ -2351,6 +2353,12 @@
   {
    "key": "nps:794810:클린에이아이",
    "name": "클린에이아이 주식회사",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01904031",
+   "name": "해오름 농업회사법인(주)",
    "score": 84,
    "change": "rejected"
   },
@@ -3099,6 +3107,18 @@
    "change": "rejected"
   },
   {
+   "key": "loc:핫시즈너가공3",
+   "name": "핫시즈너 가공(3)",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "loc:프레시원",
+   "name": "농업회사법인 주식회사 프레시원",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
    "key": "food:20260930104",
    "name": "빅마마씨푸드(주)F3",
    "score": 76,
@@ -3839,6 +3859,12 @@
   {
    "key": "nps:836880:에이치오피",
    "name": "주식회사 에이치오피",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "loc:더에이치컴퍼니",
+   "name": "주식회사 더에이치컴퍼니",
    "score": 70,
    "change": "rejected"
   },
@@ -5301,6 +5327,24 @@
    "change": "new"
   },
   {
+   "key": "loc:스파이서리",
+   "name": "주식회사 스파이서리",
+   "score": 60,
+   "change": "changed"
+  },
+  {
+   "key": "loc:라메르판지비앤알",
+   "name": "라메르판지 비앤알",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "loc:산스파운드리",
+   "name": "산스파운드리",
+   "score": 60,
+   "change": "rejected"
+  },
+  {
    "key": "food:20250742682",
    "name": "주식회사 해오름식품",
    "score": 60,
@@ -6451,6 +6495,12 @@
    "name": "주식회사현성솔루션",
    "score": 52,
    "change": "new"
+  },
+  {
+   "key": "loc:조선에프앤비",
+   "name": "조선에프앤비",
+   "score": 52,
+   "change": "rejected"
   },
   {
    "key": "nps:626870:리얼코치",
@@ -7717,6 +7767,24 @@
    "name": "주식회사 에스아이씨엔티",
    "score": 46,
    "change": "new"
+  },
+  {
+   "key": "loc:해든푸드",
+   "name": "해든푸드",
+   "score": 46,
+   "change": "rejected"
+  },
+  {
+   "key": "loc:제철한입",
+   "name": "제철한입",
+   "score": 46,
+   "change": "rejected"
+  },
+  {
+   "key": "loc:거기가",
+   "name": "거기가",
+   "score": 46,
+   "change": "rejected"
   },
   {
    "key": "nps:109880:카동차로그",

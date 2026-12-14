@@ -219,13 +219,13 @@
   },
   {
    "industry": "그 외 기타 분류 안된 사업 지원 서비스업(기타임가공",
-   "young_firms": 129,
-   "young_headcount": 2752,
+   "young_firms": 128,
+   "young_headcount": 2722,
    "new_6m": 19,
    "new_6m_year_ago": 12,
    "formation_yoy": 0.412,
-   "cohort_growth_12m": 0.103,
-   "momentum": 0.821,
+   "cohort_growth_12m": 0.106,
+   "momentum": 0.829,
    "rank": 19,
    "hot": false
   },
@@ -459,8 +459,8 @@
   },
   {
    "industry": "응용 소프트웨어 개발 및 공급업",
-   "young_firms": 2211,
-   "young_headcount": 27717,
+   "young_firms": 2209,
+   "young_headcount": 27697,
    "new_6m": 103,
    "new_6m_year_ago": 100,
    "formation_yoy": 0.029,
@@ -758,6 +758,18 @@
    "hot": false
   },
   {
+   "industry": "그 외 기타 달리 분류되지 않은 개인 서비스업",
+   "young_firms": 156,
+   "young_headcount": 1679,
+   "new_6m": 8,
+   "new_6m_year_ago": 10,
+   "formation_yoy": -0.133,
+   "cohort_growth_12m": 0.121,
+   "momentum": 0.629,
+   "rank": 64,
+   "hot": false
+  },
+  {
    "industry": "레미콘 제조업",
    "young_firms": 66,
    "young_headcount": 780,
@@ -765,8 +777,8 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.333,
    "cohort_growth_12m": 0.036,
-   "momentum": 0.631,
-   "rank": 64,
+   "momentum": 0.629,
+   "rank": 65,
    "hot": false
   },
   {
@@ -777,19 +789,7 @@
    "new_6m_year_ago": 96,
    "formation_yoy": -0.089,
    "cohort_growth_12m": 0.105,
-   "momentum": 0.629,
-   "rank": 65,
-   "hot": false
-  },
-  {
-   "industry": "그 외 기타 달리 분류되지 않은 개인 서비스업",
-   "young_firms": 156,
-   "young_headcount": 1679,
-   "new_6m": 8,
-   "new_6m_year_ago": 10,
-   "formation_yoy": -0.133,
-   "cohort_growth_12m": 0.121,
-   "momentum": 0.629,
+   "momentum": 0.627,
    "rank": 66,
    "hot": false
   },
@@ -866,6 +866,18 @@
    "hot": false
   },
   {
+   "industry": "컴퓨터 프로그래밍 서비스업",
+   "young_firms": 210,
+   "young_headcount": 2266,
+   "new_6m": 8,
+   "new_6m_year_ago": 5,
+   "formation_yoy": 0.3,
+   "cohort_growth_12m": 0.04,
+   "momentum": 0.616,
+   "rank": 73,
+   "hot": false
+  },
+  {
    "industry": "자동차 신품 타이어 및 튜브 판매업",
    "young_firms": 41,
    "young_headcount": 446,
@@ -874,7 +886,7 @@
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.074,
    "momentum": 0.616,
-   "rank": 73,
+   "rank": 74,
    "hot": false
   },
   {
@@ -886,7 +898,7 @@
    "formation_yoy": 0.6,
    "cohort_growth_12m": 0.014,
    "momentum": 0.614,
-   "rank": 74,
+   "rank": 75,
    "hot": false
   },
   {
@@ -897,32 +909,8 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.125,
    "cohort_growth_12m": 0.105,
-   "momentum": 0.614,
-   "rank": 75,
-   "hot": false
-  },
-  {
-   "industry": "전자상거래 소매 중개업",
-   "young_firms": 122,
-   "young_headcount": 1277,
-   "new_6m": 2,
-   "new_6m_year_ago": 3,
-   "formation_yoy": -0.125,
-   "cohort_growth_12m": 0.104,
-   "momentum": 0.61,
+   "momentum": 0.612,
    "rank": 76,
-   "hot": false
-  },
-  {
-   "industry": "그 외 기타 전기장비 제조업",
-   "young_firms": 55,
-   "young_headcount": 539,
-   "new_6m": 2,
-   "new_6m_year_ago": 3,
-   "formation_yoy": -0.125,
-   "cohort_growth_12m": 0.104,
-   "momentum": 0.61,
-   "rank": 77,
    "hot": false
   },
   {
@@ -934,19 +922,19 @@
    "formation_yoy": 0.4,
    "cohort_growth_12m": 0.026,
    "momentum": 0.61,
-   "rank": 78,
+   "rank": 77,
    "hot": false
   },
   {
-   "industry": "컴퓨터 프로그래밍 서비스업",
-   "young_firms": 211,
-   "young_headcount": 2272,
-   "new_6m": 8,
-   "new_6m_year_ago": 5,
-   "formation_yoy": 0.3,
-   "cohort_growth_12m": 0.035,
+   "industry": "전자상거래 소매 중개업",
+   "young_firms": 122,
+   "young_headcount": 1277,
+   "new_6m": 2,
+   "new_6m_year_ago": 3,
+   "formation_yoy": -0.125,
+   "cohort_growth_12m": 0.104,
    "momentum": 0.608,
-   "rank": 79,
+   "rank": 78,
    "hot": false
   },
   {
@@ -958,19 +946,19 @@
    "formation_yoy": -0.182,
    "cohort_growth_12m": 0.133,
    "momentum": 0.608,
-   "rank": 80,
+   "rank": 79,
    "hot": false
   },
   {
-   "industry": "장례식장 및 장의관련 서비스업",
-   "young_firms": 43,
-   "young_headcount": 346,
-   "new_6m": 4,
-   "new_6m_year_ago": 2,
-   "formation_yoy": 0.286,
-   "cohort_growth_12m": 0.035,
-   "momentum": 0.606,
-   "rank": 81,
+   "industry": "그 외 기타 전기장비 제조업",
+   "young_firms": 55,
+   "young_headcount": 539,
+   "new_6m": 2,
+   "new_6m_year_ago": 3,
+   "formation_yoy": -0.125,
+   "cohort_growth_12m": 0.104,
+   "momentum": 0.608,
+   "rank": 80,
    "hot": false
   },
   {
@@ -982,7 +970,7 @@
    "formation_yoy": 0.125,
    "cohort_growth_12m": 0.06,
    "momentum": 0.606,
-   "rank": 82,
+   "rank": 81,
    "hot": false
   },
   {
@@ -993,6 +981,18 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.125,
    "cohort_growth_12m": 0.102,
+   "momentum": 0.604,
+   "rank": 82,
+   "hot": false
+  },
+  {
+   "industry": "장례식장 및 장의관련 서비스업",
+   "young_firms": 43,
+   "young_headcount": 346,
+   "new_6m": 4,
+   "new_6m_year_ago": 2,
+   "formation_yoy": 0.286,
+   "cohort_growth_12m": 0.035,
    "momentum": 0.604,
    "rank": 83,
    "hot": false
@@ -1065,7 +1065,7 @@
    "new_6m_year_ago": 6,
    "formation_yoy": -0.091,
    "cohort_growth_12m": 0.088,
-   "momentum": 0.586,
+   "momentum": 0.584,
    "rank": 89,
    "hot": false
   },
@@ -1185,7 +1185,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": 0.25,
    "cohort_growth_12m": 0.027,
-   "momentum": 0.568,
+   "momentum": 0.57,
    "rank": 99,
    "hot": false
   },
@@ -1233,7 +1233,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": 0.125,
    "cohort_growth_12m": 0.037,
-   "momentum": 0.556,
+   "momentum": 0.554,
    "rank": 103,
    "hot": false
   },
@@ -1310,18 +1310,6 @@
    "hot": false
   },
   {
-   "industry": "통신ㆍ방송장비 및 부품 도매업",
-   "young_firms": 141,
-   "young_headcount": 1436,
-   "new_6m": 10,
-   "new_6m_year_ago": 9,
-   "formation_yoy": 0.071,
-   "cohort_growth_12m": 0.037,
-   "momentum": 0.534,
-   "rank": 110,
-   "hot": false
-  },
-  {
    "industry": "산업용 냉장 및 냉동장비 제조업",
    "young_firms": 79,
    "young_headcount": 861,
@@ -1330,6 +1318,18 @@
    "formation_yoy": -0.125,
    "cohort_growth_12m": 0.076,
    "momentum": 0.534,
+   "rank": 110,
+   "hot": false
+  },
+  {
+   "industry": "통신ㆍ방송장비 및 부품 도매업",
+   "young_firms": 141,
+   "young_headcount": 1436,
+   "new_6m": 10,
+   "new_6m_year_ago": 9,
+   "formation_yoy": 0.071,
+   "cohort_growth_12m": 0.037,
+   "momentum": 0.532,
    "rank": 111,
    "hot": false
   },
@@ -1983,12 +1983,12 @@
   },
   {
    "industry": "공인회계사업",
-   "young_firms": 96,
-   "young_headcount": 1862,
+   "young_firms": 95,
+   "young_headcount": 1854,
    "new_6m": 4,
    "new_6m_year_ago": 8,
    "formation_yoy": -0.308,
-   "cohort_growth_12m": 0.088,
+   "cohort_growth_12m": 0.09,
    "momentum": 0.418,
    "rank": 166,
    "hot": false
@@ -2007,12 +2007,12 @@
   },
   {
    "industry": "비주거용 건물 임대업(점포  자기땅)",
-   "young_firms": 960,
-   "young_headcount": 18538,
+   "young_firms": 957,
+   "young_headcount": 18414,
    "new_6m": 271,
    "new_6m_year_ago": 237,
    "formation_yoy": 0.14,
-   "cohort_growth_12m": -0.023,
+   "cohort_growth_12m": -0.022,
    "momentum": 0.414,
    "rank": 168,
    "hot": false
@@ -2199,13 +2199,13 @@
   },
   {
    "industry": "서양식 음식점업",
-   "young_firms": 369,
-   "young_headcount": 4091,
+   "young_firms": 368,
+   "young_headcount": 4079,
    "new_6m": 32,
    "new_6m_year_ago": 33,
    "formation_yoy": -0.026,
-   "cohort_growth_12m": 0.007,
-   "momentum": 0.373,
+   "cohort_growth_12m": 0.006,
+   "momentum": 0.371,
    "rank": 184,
    "hot": false
   },
@@ -2246,6 +2246,18 @@
    "hot": false
   },
   {
+   "industry": "육류 기타 가공 및 저장 처리업(가금류 제외)",
+   "young_firms": 65,
+   "young_headcount": 684,
+   "new_6m": 4,
+   "new_6m_year_ago": 4,
+   "formation_yoy": 0.0,
+   "cohort_growth_12m": -0.043,
+   "momentum": 0.369,
+   "rank": 188,
+   "hot": false
+  },
+  {
    "industry": "기타 기술 및 직업 훈련학원",
    "young_firms": 80,
    "young_headcount": 783,
@@ -2253,8 +2265,8 @@
    "new_6m_year_ago": 11,
    "formation_yoy": -0.375,
    "cohort_growth_12m": 0.088,
-   "momentum": 0.369,
-   "rank": 188,
+   "momentum": 0.367,
+   "rank": 189,
    "hot": false
   },
   {
@@ -2265,19 +2277,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.375,
    "cohort_growth_12m": 0.088,
-   "momentum": 0.369,
-   "rank": 189,
-   "hot": false
-  },
-  {
-   "industry": "육류 기타 가공 및 저장 처리업(가금류 제외)",
-   "young_firms": 65,
-   "young_headcount": 684,
-   "new_6m": 4,
-   "new_6m_year_ago": 4,
-   "formation_yoy": 0.0,
-   "cohort_growth_12m": -0.043,
-   "momentum": 0.369,
+   "momentum": 0.367,
    "rank": 190,
    "hot": false
   },
@@ -2307,8 +2307,8 @@
   },
   {
    "industry": "전기용품 및 조명장치 소매업",
-   "young_firms": 61,
-   "young_headcount": 446,
+   "young_firms": 60,
+   "young_headcount": 439,
    "new_6m": 3,
    "new_6m_year_ago": 5,
    "formation_yoy": -0.2,
@@ -2367,12 +2367,12 @@
   },
   {
    "industry": "한식 일반 음식점업",
-   "young_firms": 1348,
-   "young_headcount": 12908,
+   "young_firms": 1347,
+   "young_headcount": 12903,
    "new_6m": 140,
    "new_6m_year_ago": 148,
    "formation_yoy": -0.052,
-   "cohort_growth_12m": -0.004,
+   "cohort_growth_12m": -0.003,
    "momentum": 0.343,
    "rank": 198,
    "hot": false
@@ -2415,13 +2415,13 @@
   },
   {
    "industry": "외국어학원",
-   "young_firms": 130,
-   "young_headcount": 1687,
+   "young_firms": 129,
+   "young_headcount": 1673,
    "new_6m": 6,
    "new_6m_year_ago": 9,
    "formation_yoy": -0.214,
-   "cohort_growth_12m": 0.028,
-   "momentum": 0.319,
+   "cohort_growth_12m": 0.027,
+   "momentum": 0.317,
    "rank": 202,
    "hot": false
   },
@@ -2486,6 +2486,18 @@
    "hot": false
   },
   {
+   "industry": "기타 기술 시험  검사 및 분석업",
+   "young_firms": 97,
+   "young_headcount": 1052,
+   "new_6m": 1,
+   "new_6m_year_ago": 3,
+   "formation_yoy": -0.25,
+   "cohort_growth_12m": 0.027,
+   "momentum": 0.299,
+   "rank": 208,
+   "hot": false
+  },
+  {
    "industry": "육류 포장육 및 냉동육 가공업(가금류 제외)",
    "young_firms": 165,
    "young_headcount": 1653,
@@ -2494,18 +2506,6 @@
    "formation_yoy": -0.421,
    "cohort_growth_12m": 0.07,
    "momentum": 0.299,
-   "rank": 208,
-   "hot": false
-  },
-  {
-   "industry": "기타 기술 시험  검사 및 분석업",
-   "young_firms": 97,
-   "young_headcount": 1052,
-   "new_6m": 1,
-   "new_6m_year_ago": 3,
-   "formation_yoy": -0.25,
-   "cohort_growth_12m": 0.027,
-   "momentum": 0.297,
    "rank": 209,
    "hot": false
   },
@@ -2907,8 +2907,8 @@
   },
   {
    "industry": "전시  컨벤션 및 행사 대행업",
-   "young_firms": 286,
-   "young_headcount": 2925,
+   "young_firms": 285,
+   "young_headcount": 2920,
    "new_6m": 12,
    "new_6m_year_ago": 21,
    "formation_yoy": -0.346,
