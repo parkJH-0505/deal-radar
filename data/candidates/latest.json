@@ -1,24 +1,24 @@
 {
- "date": "2026-12-16",
- "generated_at": "2026-12-16T17:31:43+09:00",
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T07:48:17+09:00",
  "counts": {
   "dart": 514,
-  "localdata_signals": 0,
-  "scored": 5584,
-  "above_threshold": 1117,
+  "localdata_signals": 105,
+  "scored": 5595,
+  "above_threshold": 1125,
   "queue": 20,
-  "backlog_unreviewed": 656
+  "backlog_unreviewed": 654
  },
  "notes": [
-  "DART 증분: 2026-12-12~2026-12-15, 감사보고서 6건",
+  "DART 증분: 2026-12-12~2026-12-16, 감사보고서 7건",
   "DART 후보(설립 5년 이하·첫 외감): 514곳, 감사보고서 신규 파싱 0건",
-  "인허가 식품제조가공업 수집 실패: https://apis.data.go.kr/1741000/food_manufacturing_processors/info -> HTTP 429: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"LIMITED_NUMBER_OF_SERVICE_REQUESTS_EXCEEDS_ERROR\",\n      \"returnAuthMsg\": \"일일 서비스 요청제한 횟수 초과 에러\",\n      \"returnReasonCode\": \"22\"\n    }\n  }\n}\n",
-  "식품안전나라: 최근 180일 품목제조보고 72,190건(이후 일괄), HACCP 첫 지정 0곳 → 다품종·HACCP 신호 1,021곳",
-  "식품안전나라 단독 후보 134곳",
-  "국민연금 패널 202509~202610 (14개월), 고용 급성장 후보 5439곳 (전문직·돌봄·교습 188곳 제외, 기술 기반 775곳 중 5~9명 소규모 팀 0곳)",
+  "인허가 식품제조가공업: 증분(2026-12-13~) 61,169건 → 보유 96,131건, 증설·다거점 신호 105건",
+  "식품안전나라: 최근 180일 품목제조보고 71,742건(이후 일괄), HACCP 첫 지정 0곳 → 다품종·HACCP 신호 1,014곳",
+  "식품안전나라 단독 후보 133곳",
+  "국민연금 패널 202509~202610 (14개월), 고용 급성장 후보 5437곳 (전문직·돌봄·교습 188곳 제외, 기술 기반 774곳 중 5~9명 소규모 팀 0곳)",
   "법인 전환 감지: 최근 24개월 전환 177곳, 신규 후보 1곳",
   "업종 모멘텀 202610: 상위 15개 업종, 해당 후보 169곳 (1위 낙농품 및 동ㆍ식물성 유지 도매업)",
-  "업종·업력 동료 순위: 26,830곳 비교 가능, 후보 1175곳에 부착",
+  "업종·업력 동료 순위: 26,778곳 비교 가능, 후보 1175곳에 부착",
   "국민연금 조회 0곳 (파라미터 방식: camel)"
  ],
  "queue": [
@@ -125,6 +125,114 @@
     "고용 가속: 최근 3개월 +44% (직전 3개월 +29%) (+5)",
     "비주거용 건물 개발 및 공급업·업력 2~5년 동료 48곳 중 고용 성장 상위 2% (+6)",
     "1인당 고지금액 12개월 +22% (+6)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:608880:온정돈까스",
+   "name": "주식회사 온정돈까스",
+   "name_norm": "온정돈까스",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "608880",
+   "age_years": 1.4,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "경기도 부천시 원미구 길주로",
+   "industry": "경영 컨설팅업",
+   "induty_code": "741400",
+   "nps": {
+    "ym": "202610",
+    "headcount": 13,
+    "monthly_bill": 2802080,
+    "sites": 1,
+    "adopt": "20250801",
+    "industry": "경영 컨설팅업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 13
+     },
+     {
+      "ym": "202609",
+      "headcount": 13
+     },
+     {
+      "ym": "202608",
+      "headcount": 8
+     },
+     {
+      "ym": "202607",
+      "headcount": 6
+     },
+     {
+      "ym": "202606",
+      "headcount": 6
+     },
+     {
+      "ym": "202605",
+      "headcount": 6
+     },
+     {
+      "ym": "202604",
+      "headcount": 6
+     },
+     {
+      "ym": "202603",
+      "headcount": 6
+     },
+     {
+      "ym": "202602",
+      "headcount": 11
+     },
+     {
+      "ym": "202601",
+      "headcount": 12
+     },
+     {
+      "ym": "202512",
+      "headcount": 15
+     },
+     {
+      "ym": "202511",
+      "headcount": 8
+     },
+     {
+      "ym": "202510",
+      "headcount": 5
+     }
+    ],
+    "growth_3m": 1.167,
+    "growth_6m": 1.167,
+    "growth_12m": 1.6,
+    "up_months": 9,
+    "months_observed": 12,
+    "max_jump_share": 0.88,
+    "bill_per_head": 215545,
+    "bill_per_head_change_12m": -0.231,
+    "churn_12m": 1.53,
+    "hires_12m": 19,
+    "churn_months": 12,
+    "growth_3m_prev": 0.0,
+    "accel": true,
+    "cohort": {
+     "industry": "경영 컨설팅업",
+     "band": "2년 이하",
+     "peers": 142,
+     "top_pct": 4.9
+    }
+   },
+   "nps_key": "608880|온정돈까스",
+   "financials": {},
+   "score": 66,
+   "reasons": [
+    "업력 1.4년(추정) (+22)",
+    "고용 12개월 +160% (+30)",
+    "국민연금 가입자 13명",
+    "팀 13명 (얼리 스테이지 규모) (+8)",
+    "이직 높음: 12개월 상실 153% (평균 인원 대비, 회전문 의심) (-5)",
+    "고용 가속: 최근 3개월 +117% (직전 3개월 +0%) (+5)",
+    "경영 컨설팅업·업력 2년 이하 동료 142곳 중 고용 성장 상위 5% (+6)"
    ],
    "change": "new"
   },
@@ -650,7 +758,7 @@
     "nps"
    ],
    "bizno6": "587860",
-   "age_years": 4.2,
+   "age_years": 4.3,
    "age_basis": "국민연금 적용일(대리지표)",
    "addr": "충청남도 아산시 둔포면 윤보선로248번길",
    "industry": "배전반 및 전기 자동제어반 제조업",
@@ -740,7 +848,7 @@
    "financials": {},
    "score": 66,
    "reasons": [
-    "업력 4.2년(추정) (+6)",
+    "업력 4.3년(추정) (+6)",
     "고용 12개월 +117% (+30)",
     "국민연금 가입자 13명",
     "팀 13명 (얼리 스테이지 규모) (+8)",
@@ -1066,112 +1174,6 @@
    "change": "new"
   },
   {
-   "key": "nps:236810:플랜비",
-   "name": "주식회사플랜비",
-   "name_norm": "플랜비",
-   "sources": [
-    "nps"
-   ],
-   "bizno6": "236810",
-   "age_years": 4.4,
-   "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "경기도 하남시 조정대로",
-   "industry": "문구용품  회화용품  사무용품 도매업",
-   "induty_code": "513430",
-   "nps": {
-    "ym": "202610",
-    "headcount": 12,
-    "monthly_bill": 4107140,
-    "sites": 1,
-    "adopt": "20220801",
-    "industry": "문구용품  회화용품  사무용품 도매업",
-    "series": [
-     {
-      "ym": "202610",
-      "headcount": 12
-     },
-     {
-      "ym": "202609",
-      "headcount": 12
-     },
-     {
-      "ym": "202608",
-      "headcount": 10
-     },
-     {
-      "ym": "202607",
-      "headcount": 10
-     },
-     {
-      "ym": "202606",
-      "headcount": 10
-     },
-     {
-      "ym": "202605",
-      "headcount": 9
-     },
-     {
-      "ym": "202604",
-      "headcount": 8
-     },
-     {
-      "ym": "202603",
-      "headcount": 8
-     },
-     {
-      "ym": "202602",
-      "headcount": 8
-     },
-     {
-      "ym": "202601",
-      "headcount": 5
-     },
-     {
-      "ym": "202512",
-      "headcount": 5
-     },
-     {
-      "ym": "202511",
-      "headcount": 5
-     },
-     {
-      "ym": "202510",
-      "headcount": 5
-     }
-    ],
-    "growth_3m": 0.2,
-    "growth_6m": 0.5,
-    "growth_12m": 1.4,
-    "up_months": 12,
-    "months_observed": 12,
-    "max_jump_share": 0.43,
-    "bill_per_head": 342262,
-    "bill_per_head_change_12m": 0.098,
-    "churn_12m": 0.0,
-    "hires_12m": 7,
-    "churn_months": 12,
-    "key_hire": {
-     "ym": "202609",
-     "implied_bill": 596120
-    },
-    "growth_3m_prev": 0.25,
-    "accel": false
-   },
-   "nps_key": "236810|플랜비",
-   "financials": {},
-   "score": 66,
-   "reasons": [
-    "업력 4.4년(추정) (+6)",
-    "고용 12개월 +140% (+30)",
-    "국민연금 가입자 12명",
-    "팀 12명 (얼리 스테이지 규모) (+8)",
-    "12개월 중 12개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "성장 중 이직 낮음: 12개월 상실 0% (평균 인원 대비) (+6)",
-    "핵심 인력 합류 추정 2026.09 (신규 1인당 고지 60만원) (+6)"
-   ],
-   "change": "new"
-  },
-  {
    "key": "nps:576860:이콘테스트",
    "name": "(주)이콘테스트",
    "name_norm": "이콘테스트",
@@ -1261,8 +1263,8 @@
     "cohort": {
      "industry": "반도체 제조용 기계 제조업",
      "band": "2~5년",
-     "peers": 96,
-     "top_pct": 6.2
+     "peers": 95,
+     "top_pct": 6.3
     }
    },
    "nps_key": "576860|이콘테스트",
@@ -1586,8 +1588,8 @@
     "cohort": {
      "industry": "응용 소프트웨어 개발 및 공급업",
      "band": "2년 이하",
-     "peers": 183,
-     "top_pct": 27.9
+     "peers": 182,
+     "top_pct": 28.0
     }
    },
    "nps_key": "384810|아카이버스",
@@ -1694,8 +1696,8 @@
     "cohort": {
      "industry": "응용 소프트웨어 개발 및 공급업",
      "band": "2년 이하",
-     "peers": 183,
-     "top_pct": 41.0
+     "peers": 182,
+     "top_pct": 41.2
     }
    },
    "nps_key": "102814|라운드식스스튜디오",
@@ -2000,7 +2002,7 @@
     "name": "주식회사 지니바이오",
     "name_norm": "지니바이오",
     "license_year": "2025",
-    "new_items": 16,
+    "new_items": 15,
     "item_types": 5,
     "types": [
      "고형차",
@@ -2010,7 +2012,7 @@
      "캔디류"
     ],
     "client_brands": [],
-    "first_new": "20260619",
+    "first_new": "20260626",
     "last_new": "20261124",
     "sku_burst": true,
     "haccp_new": null,
@@ -2041,7 +2043,7 @@
     "업력 1.5년(추정) (+22)",
     "국민연금 가입자 5명",
     "팀 5명 (얼리 스테이지 규모) (+8)",
-    "최근 6개월 신규 품목 16개·유형 5종 (다품종) (+12)",
+    "최근 6개월 신규 품목 15개·유형 5종 (다품종) (+12)",
     "테제 업종: 식품 제조 (다품종 소량 OEM 포함) (+8)"
    ],
    "change": "new"
@@ -2433,6 +2435,12 @@
    "change": "rejected"
   },
   {
+   "key": "dart:01904031",
+   "name": "해오름 농업회사법인(주)",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
    "key": "nps:294860:보우닝",
    "name": "주식회사 보우닝",
    "score": 83,
@@ -2609,12 +2617,6 @@
   {
    "key": "nps:695870:다산테크",
    "name": "유한회사 다산테크",
-   "score": 82,
-   "change": "rejected"
-  },
-  {
-   "key": "nps:803810:백양에프앤비",
-   "name": "주식회사 백양에프앤비",
    "score": 82,
    "change": "rejected"
   },
@@ -2913,12 +2915,6 @@
    "change": "rejected"
   },
   {
-   "key": "nps:630870:윤토투어",
-   "name": "윤토투어 주식회사",
-   "score": 77,
-   "change": "rejected"
-  },
-  {
    "key": "nps:311870:제이티소프트",
    "name": "주식회사 제이티소프트",
    "score": 77,
@@ -3153,6 +3149,12 @@
    "change": "rejected"
   },
   {
+   "key": "nps:803810:백양에프앤비",
+   "name": "주식회사 백양에프앤비",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
    "key": "nps:819810:리모인터내셔널",
    "name": "주식회사 리모인터내셔널",
    "score": 76,
@@ -3173,6 +3175,18 @@
   {
    "key": "nps:780880:한국엘에프피",
    "name": "주식회사한국엘에프피",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "loc:핫시즈너가공3",
+   "name": "핫시즈너 가공(3)",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "loc:프레시원",
+   "name": "농업회사법인 주식회사 프레시원",
    "score": 76,
    "change": "rejected"
   },
@@ -3681,12 +3695,6 @@
    "change": "rejected"
   },
   {
-   "key": "nps:207816:비에스씨",
-   "name": "주식회사비에스씨",
-   "score": 71,
-   "change": "rejected"
-  },
-  {
    "key": "nps:253880:에스와이파트너",
    "name": "(주)에스와이파트너",
    "score": 71,
@@ -3707,6 +3715,12 @@
   {
    "key": "nps:315870:코이스토리",
    "name": "주식회사코이스토리",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:630870:윤토투어",
+   "name": "윤토투어 주식회사",
    "score": 71,
    "change": "rejected"
   },
@@ -3917,6 +3931,12 @@
   {
    "key": "nps:836880:에이치오피",
    "name": "주식회사 에이치오피",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "loc:더에이치컴퍼니",
+   "name": "주식회사 더에이치컴퍼니",
    "score": 70,
    "change": "rejected"
   },
@@ -4181,6 +4201,12 @@
   {
    "key": "nps:376810:중산에이치엠",
    "name": "중산에이치엠주식회사",
+   "score": 66,
+   "change": "new"
+  },
+  {
+   "key": "nps:608880:온정돈까스",
+   "name": "주식회사 온정돈까스",
    "score": 66,
    "change": "new"
   },
@@ -4471,6 +4497,12 @@
    "name": "주식회사 에이코퍼레이션",
    "score": 65,
    "change": "new"
+  },
+  {
+   "key": "nps:207816:비에스씨",
+   "name": "주식회사비에스씨",
+   "score": 65,
+   "change": "rejected"
   },
   {
    "key": "nps:883880:플러피팔레트",
@@ -5187,12 +5219,6 @@
    "change": "new"
   },
   {
-   "key": "nps:608880:온정돈까스",
-   "name": "주식회사 온정돈까스",
-   "score": 60,
-   "change": "new"
-  },
-  {
    "key": "nps:790870:금빛이엔지",
    "name": "주식회사금빛이엔지",
    "score": 60,
@@ -5377,6 +5403,18 @@
    "name": "주식회사 명성이앤티",
    "score": 60,
    "change": "new"
+  },
+  {
+   "key": "loc:스파이서리",
+   "name": "주식회사 스파이서리",
+   "score": 60,
+   "change": "rejected"
+  },
+  {
+   "key": "loc:라메르판지비앤알",
+   "name": "라메르판지 비앤알",
+   "score": 60,
+   "change": "rejected"
   },
   {
    "key": "food:20250742682",
@@ -6531,6 +6569,12 @@
    "change": "new"
   },
   {
+   "key": "loc:조선에프앤비",
+   "name": "조선에프앤비",
+   "score": 52,
+   "change": "rejected"
+  },
+  {
    "key": "nps:626870:리얼코치",
    "name": "주식회사 리얼코치",
    "score": 52,
@@ -6659,12 +6703,6 @@
   {
    "key": "nps:723810:타이니펀게임즈tinyfungamescoltd",
    "name": "주식회사 타이니펀게임즈(Tiny Fun Games Co.Ltd)",
-   "score": 51,
-   "change": "new"
-  },
-  {
-   "key": "nps:288880:비오비테크놀러지bobtechnologycoltd",
-   "name": "주식회사비오비테크놀러지(BOBTechnologyCo. Ltd.)",
    "score": 51,
    "change": "new"
   },
@@ -6833,12 +6871,6 @@
   {
    "key": "nps:803870:영성창호",
    "name": "주식회사영성창호",
-   "score": 50,
-   "change": "new"
-  },
-  {
-   "key": "nps:861870:오복산업",
-   "name": "주식회사오복산업",
    "score": 50,
    "change": "new"
   },
@@ -7795,6 +7827,24 @@
    "name": "주식회사 에스아이씨엔티",
    "score": 46,
    "change": "new"
+  },
+  {
+   "key": "loc:해든푸드",
+   "name": "해든푸드",
+   "score": 46,
+   "change": "rejected"
+  },
+  {
+   "key": "loc:제철한입",
+   "name": "제철한입",
+   "score": 46,
+   "change": "rejected"
+  },
+  {
+   "key": "loc:거기가",
+   "name": "거기가",
+   "score": 46,
+   "change": "rejected"
   },
   {
    "key": "nps:109880:카동차로그",

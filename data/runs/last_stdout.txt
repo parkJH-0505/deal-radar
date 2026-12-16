@@ -1,9 +1,11 @@
-[dart] 2026-12-12~2026-12-15: 6 audit reports (index=46046)
-[dart] first-time auditees since 20251111: 4151
-[localdata:food_manufacturing_processors] totalCount=61145
-[foodsafety] I1250 PRMS_DT=20260619: 72,196 / 72,196 rows
-[foodsafety] I0580 -: 26,202 / 26,202 rows
-[foodsafety] I0580 26,202 rows → first-ever HACCP since 20260619: 0 sites
-[nps-monthly] scan 202610: 5627 growth candidates
+[dart] 2026-12-12~2026-12-16: 7 audit reports (index=46046)
+[dart] first-time auditees since 20251112: 4151
+[localdata:food_manufacturing_processors] totalCount=61169
+[localdata:food_manufacturing_processors] fetched 61169 rows in 612 page(s)
+[localdata] 식품제조가공업: 105 expansion-type signals
+[foodsafety] I1250 PRMS_DT=20260620: 71,748 / 71,748 rows
+[foodsafety] I0580 -: 26,205 / 26,205 rows
+[foodsafety] I0580 26,205 rows → first-ever HACCP since 20260620: 0 sites
+[nps-monthly] scan 202610: 5625 growth candidates
 [nps-monthly] scan 202610: 4564 growth candidates
-[done] queue=20 above=1117 in 1603s
+[done] queue=20 above=1125 in 1420s

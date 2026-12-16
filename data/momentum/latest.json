@@ -21,7 +21,7 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.5,
    "cohort_growth_12m": 0.274,
-   "momentum": 0.966,
+   "momentum": 0.965,
    "rank": 2,
    "hot": true
   },
@@ -33,7 +33,7 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.5,
    "cohort_growth_12m": 0.271,
-   "momentum": 0.964,
+   "momentum": 0.963,
    "rank": 3,
    "hot": true
   },
@@ -129,7 +129,7 @@
    "new_6m_year_ago": 0,
    "formation_yoy": 0.4,
    "cohort_growth_12m": 0.157,
-   "momentum": 0.903,
+   "momentum": 0.902,
    "rank": 11,
    "hot": true
   },
@@ -141,7 +141,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.429,
    "cohort_growth_12m": 0.127,
-   "momentum": 0.885,
+   "momentum": 0.884,
    "rank": 12,
    "hot": true
   },
@@ -177,7 +177,7 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.5,
    "cohort_growth_12m": 0.107,
-   "momentum": 0.854,
+   "momentum": 0.852,
    "rank": 15,
    "hot": true
   },
@@ -189,7 +189,7 @@
    "new_6m_year_ago": 8,
    "formation_yoy": 0.385,
    "cohort_growth_12m": 0.116,
-   "momentum": 0.842,
+   "momentum": 0.839,
    "rank": 16,
    "hot": false
   },
@@ -201,7 +201,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.571,
    "cohort_growth_12m": 0.097,
-   "momentum": 0.838,
+   "momentum": 0.837,
    "rank": 17,
    "hot": false
   },
@@ -213,7 +213,7 @@
    "new_6m_year_ago": 16,
    "formation_yoy": 0.143,
    "cohort_growth_12m": 0.181,
-   "momentum": 0.83,
+   "momentum": 0.829,
    "rank": 18,
    "hot": false
   },
@@ -225,7 +225,7 @@
    "new_6m_year_ago": 12,
    "formation_yoy": 0.412,
    "cohort_growth_12m": 0.106,
-   "momentum": 0.828,
+   "momentum": 0.825,
    "rank": 19,
    "hot": false
   },
@@ -237,7 +237,7 @@
    "new_6m_year_ago": 7,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.281,
-   "momentum": 0.82,
+   "momentum": 0.819,
    "rank": 20,
    "hot": false
   },
@@ -249,7 +249,7 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.167,
    "cohort_growth_12m": 0.135,
-   "momentum": 0.82,
+   "momentum": 0.819,
    "rank": 21,
    "hot": false
   },
@@ -261,7 +261,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.221,
-   "momentum": 0.808,
+   "momentum": 0.807,
    "rank": 22,
    "hot": false
   },
@@ -273,7 +273,7 @@
    "new_6m_year_ago": 0,
    "formation_yoy": 0.4,
    "cohort_growth_12m": 0.096,
-   "momentum": 0.806,
+   "momentum": 0.805,
    "rank": 23,
    "hot": false
   },
@@ -285,7 +285,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.143,
    "cohort_growth_12m": 0.135,
-   "momentum": 0.806,
+   "momentum": 0.805,
    "rank": 24,
    "hot": false
   },
@@ -297,7 +297,7 @@
    "new_6m_year_ago": 8,
    "formation_yoy": 0.154,
    "cohort_growth_12m": 0.13,
-   "momentum": 0.8,
+   "momentum": 0.799,
    "rank": 25,
    "hot": false
   },
@@ -321,7 +321,7 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.5,
    "cohort_growth_12m": 0.084,
-   "momentum": 0.781,
+   "momentum": 0.78,
    "rank": 27,
    "hot": false
   },
@@ -333,7 +333,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": 0.125,
    "cohort_growth_12m": 0.123,
-   "momentum": 0.779,
+   "momentum": 0.778,
    "rank": 28,
    "hot": false
   },
@@ -345,20 +345,8 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.333,
    "cohort_growth_12m": 0.092,
-   "momentum": 0.775,
+   "momentum": 0.774,
    "rank": 29,
-   "hot": false
-  },
-  {
-   "industry": "간판 및 광고물 제조업",
-   "young_firms": 70,
-   "young_headcount": 613,
-   "new_6m": 2,
-   "new_6m_year_ago": 1,
-   "formation_yoy": 0.167,
-   "cohort_growth_12m": 0.112,
-   "momentum": 0.771,
-   "rank": 30,
    "hot": false
   },
   {
@@ -369,7 +357,19 @@
    "new_6m_year_ago": 3,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.149,
-   "momentum": 0.771,
+   "momentum": 0.77,
+   "rank": 30,
+   "hot": false
+  },
+  {
+   "industry": "간판 및 광고물 제조업",
+   "young_firms": 70,
+   "young_headcount": 613,
+   "new_6m": 2,
+   "new_6m_year_ago": 1,
+   "formation_yoy": 0.167,
+   "cohort_growth_12m": 0.112,
+   "momentum": 0.768,
    "rank": 31,
    "hot": false
   },
@@ -381,7 +381,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.135,
-   "momentum": 0.763,
+   "momentum": 0.762,
    "rank": 32,
    "hot": false
   },
@@ -393,7 +393,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": 0.4,
    "cohort_growth_12m": 0.084,
-   "momentum": 0.757,
+   "momentum": 0.756,
    "rank": 33,
    "hot": false
   },
@@ -405,7 +405,7 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.123,
-   "momentum": 0.747,
+   "momentum": 0.746,
    "rank": 34,
    "hot": false
   },
@@ -417,7 +417,7 @@
    "new_6m_year_ago": 7,
    "formation_yoy": -0.083,
    "cohort_growth_12m": 0.23,
-   "momentum": 0.741,
+   "momentum": 0.74,
    "rank": 35,
    "hot": false
   },
@@ -429,7 +429,7 @@
    "new_6m_year_ago": 8,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.118,
-   "momentum": 0.735,
+   "momentum": 0.734,
    "rank": 36,
    "hot": false
   },
@@ -441,7 +441,7 @@
    "new_6m_year_ago": 7,
    "formation_yoy": 0.083,
    "cohort_growth_12m": 0.115,
-   "momentum": 0.735,
+   "momentum": 0.734,
    "rank": 37,
    "hot": false
   },
@@ -453,56 +453,32 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.333,
    "cohort_growth_12m": 0.075,
-   "momentum": 0.727,
+   "momentum": 0.726,
    "rank": 38,
    "hot": false
   },
   {
-   "industry": "응용 소프트웨어 개발 및 공급업",
-   "young_firms": 2208,
-   "young_headcount": 27692,
-   "new_6m": 103,
-   "new_6m_year_ago": 100,
-   "formation_yoy": 0.029,
-   "cohort_growth_12m": 0.112,
-   "momentum": 0.719,
+   "industry": "통관 대리 및 관련서비스업 / 화물 운송 중개  대리",
+   "young_firms": 280,
+   "young_headcount": 3031,
+   "new_6m": 13,
+   "new_6m_year_ago": 13,
+   "formation_yoy": 0.0,
+   "cohort_growth_12m": 0.115,
+   "momentum": 0.722,
    "rank": 39,
    "hot": false
   },
   {
-   "industry": "중고 자동차 판매업",
-   "young_firms": 59,
-   "young_headcount": 648,
-   "new_6m": 2,
-   "new_6m_year_ago": 3,
-   "formation_yoy": -0.125,
-   "cohort_growth_12m": 0.219,
-   "momentum": 0.717,
-   "rank": 40,
-   "hot": false
-  },
-  {
-   "industry": "통관 대리 및 관련서비스업 / 화물 운송 중개  대리",
-   "young_firms": 281,
-   "young_headcount": 3041,
-   "new_6m": 13,
-   "new_6m_year_ago": 13,
-   "formation_yoy": 0.0,
+   "industry": "응용 소프트웨어 개발 및 공급업",
+   "young_firms": 2205,
+   "young_headcount": 27666,
+   "new_6m": 103,
+   "new_6m_year_ago": 100,
+   "formation_yoy": 0.029,
    "cohort_growth_12m": 0.113,
    "momentum": 0.717,
-   "rank": 41,
-   "hot": false
-  },
-  {
-   "industry": "그 외 기타 상품 전문 도매업",
-   "young_firms": 45,
-   "young_headcount": 501,
-   "new_6m": 4,
-   "new_6m_year_ago": 3,
-   "formation_yoy": 0.125,
-   "cohort_growth_12m": 0.096,
-   "momentum": 0.715,
-   "rank": 42,
+   "rank": 40,
    "hot": false
   },
   {
@@ -514,6 +490,30 @@
    "formation_yoy": 0.429,
    "cohort_growth_12m": 0.061,
    "momentum": 0.715,
+   "rank": 41,
+   "hot": false
+  },
+  {
+   "industry": "중고 자동차 판매업",
+   "young_firms": 59,
+   "young_headcount": 648,
+   "new_6m": 2,
+   "new_6m_year_ago": 3,
+   "formation_yoy": -0.125,
+   "cohort_growth_12m": 0.219,
+   "momentum": 0.715,
+   "rank": 42,
+   "hot": false
+  },
+  {
+   "industry": "그 외 기타 상품 전문 도매업",
+   "young_firms": 45,
+   "young_headcount": 501,
+   "new_6m": 4,
+   "new_6m_year_ago": 3,
+   "formation_yoy": 0.125,
+   "cohort_growth_12m": 0.096,
+   "momentum": 0.713,
    "rank": 43,
    "hot": false
   },
@@ -525,7 +525,7 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.109,
-   "momentum": 0.711,
+   "momentum": 0.709,
    "rank": 44,
    "hot": false
   },
@@ -537,7 +537,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.429,
    "cohort_growth_12m": 0.052,
-   "momentum": 0.694,
+   "momentum": 0.693,
    "rank": 45,
    "hot": false
   },
@@ -549,7 +549,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.101,
-   "momentum": 0.69,
+   "momentum": 0.689,
    "rank": 46,
    "hot": false
   },
@@ -561,19 +561,19 @@
    "new_6m_year_ago": 4,
    "formation_yoy": 0.333,
    "cohort_growth_12m": 0.06,
-   "momentum": 0.688,
+   "momentum": 0.687,
    "rank": 47,
    "hot": false
   },
   {
    "industry": "그 외 기타 분류 안된 전문  과학 및 기술 서비스업",
-   "young_firms": 131,
-   "young_headcount": 1665,
+   "young_firms": 130,
+   "young_headcount": 1653,
    "new_6m": 3,
    "new_6m_year_ago": 3,
    "formation_yoy": 0.0,
-   "cohort_growth_12m": 0.097,
-   "momentum": 0.686,
+   "cohort_growth_12m": 0.096,
+   "momentum": 0.681,
    "rank": 48,
    "hot": false
   },
@@ -585,7 +585,7 @@
    "new_6m_year_ago": 12,
    "formation_yoy": -0.176,
    "cohort_growth_12m": 0.315,
-   "momentum": 0.676,
+   "momentum": 0.675,
    "rank": 49,
    "hot": false
   },
@@ -597,7 +597,7 @@
    "new_6m_year_ago": 25,
    "formation_yoy": 0.2,
    "cohort_growth_12m": 0.071,
-   "momentum": 0.67,
+   "momentum": 0.669,
    "rank": 50,
    "hot": false
   },
@@ -609,7 +609,7 @@
    "new_6m_year_ago": 6,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.093,
-   "momentum": 0.67,
+   "momentum": 0.669,
    "rank": 51,
    "hot": false
   },
@@ -621,7 +621,7 @@
    "new_6m_year_ago": 8,
    "formation_yoy": -0.154,
    "cohort_growth_12m": 0.199,
-   "momentum": 0.666,
+   "momentum": 0.665,
    "rank": 52,
    "hot": false
   },
@@ -633,7 +633,7 @@
    "new_6m_year_ago": 7,
    "formation_yoy": 0.25,
    "cohort_growth_12m": 0.062,
-   "momentum": 0.66,
+   "momentum": 0.661,
    "rank": 53,
    "hot": false
   },
@@ -645,7 +645,7 @@
    "new_6m_year_ago": 40,
    "formation_yoy": 0.044,
    "cohort_growth_12m": 0.087,
-   "momentum": 0.66,
+   "momentum": 0.659,
    "rank": 54,
    "hot": false
   },
@@ -657,7 +657,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.125,
    "cohort_growth_12m": 0.123,
-   "momentum": 0.658,
+   "momentum": 0.657,
    "rank": 55,
    "hot": false
   },
@@ -669,7 +669,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.286,
    "cohort_growth_12m": 0.058,
-   "momentum": 0.658,
+   "momentum": 0.657,
    "rank": 56,
    "hot": false
   },
@@ -681,7 +681,7 @@
    "new_6m_year_ago": 8,
    "formation_yoy": -0.077,
    "cohort_growth_12m": 0.115,
-   "momentum": 0.658,
+   "momentum": 0.657,
    "rank": 57,
    "hot": false
   },
@@ -693,7 +693,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.087,
-   "momentum": 0.654,
+   "momentum": 0.652,
    "rank": 58,
    "hot": false
   },
@@ -705,7 +705,7 @@
    "new_6m_year_ago": 8,
    "formation_yoy": -0.154,
    "cohort_growth_12m": 0.165,
-   "momentum": 0.652,
+   "momentum": 0.65,
    "rank": 59,
    "hot": false
   },
@@ -717,7 +717,7 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.333,
    "cohort_growth_12m": 0.041,
-   "momentum": 0.644,
+   "momentum": 0.642,
    "rank": 60,
    "hot": false
   },
@@ -729,7 +729,7 @@
    "new_6m_year_ago": 4,
    "formation_yoy": 0.222,
    "cohort_growth_12m": 0.059,
-   "momentum": 0.638,
+   "momentum": 0.636,
    "rank": 61,
    "hot": false
   },
@@ -741,7 +741,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.143,
    "cohort_growth_12m": 0.066,
-   "momentum": 0.638,
+   "momentum": 0.636,
    "rank": 62,
    "hot": false
   },
@@ -753,7 +753,7 @@
    "new_6m_year_ago": 4,
    "formation_yoy": 1.333,
    "cohort_growth_12m": 0.017,
-   "momentum": 0.634,
+   "momentum": 0.632,
    "rank": 63,
    "hot": false
   },
@@ -765,7 +765,7 @@
    "new_6m_year_ago": 10,
    "formation_yoy": -0.133,
    "cohort_growth_12m": 0.121,
-   "momentum": 0.63,
+   "momentum": 0.628,
    "rank": 64,
    "hot": false
   },
@@ -777,7 +777,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": 0.25,
    "cohort_growth_12m": 0.049,
-   "momentum": 0.63,
+   "momentum": 0.628,
    "rank": 65,
    "hot": false
   },
@@ -789,7 +789,7 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.333,
    "cohort_growth_12m": 0.036,
-   "momentum": 0.63,
+   "momentum": 0.628,
    "rank": 66,
    "hot": false
   },
@@ -801,20 +801,8 @@
    "new_6m_year_ago": 96,
    "formation_yoy": -0.089,
    "cohort_growth_12m": 0.106,
-   "momentum": 0.628,
+   "momentum": 0.624,
    "rank": 67,
-   "hot": false
-  },
-  {
-   "industry": "주형 및 금형 제조업",
-   "young_firms": 181,
-   "young_headcount": 1974,
-   "new_6m": 13,
-   "new_6m_year_ago": 11,
-   "formation_yoy": 0.125,
-   "cohort_growth_12m": 0.063,
-   "momentum": 0.621,
-   "rank": 68,
    "hot": false
   },
   {
@@ -825,7 +813,19 @@
    "new_6m_year_ago": 26,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.076,
-   "momentum": 0.621,
+   "momentum": 0.62,
+   "rank": 68,
+   "hot": false
+  },
+  {
+   "industry": "전자상거래 소매 중개업",
+   "young_firms": 120,
+   "young_headcount": 1243,
+   "new_6m": 2,
+   "new_6m_year_ago": 3,
+   "formation_yoy": -0.125,
+   "cohort_growth_12m": 0.109,
+   "momentum": 0.62,
    "rank": 69,
    "hot": false
   },
@@ -837,19 +837,19 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.286,
    "cohort_growth_12m": 0.041,
-   "momentum": 0.621,
+   "momentum": 0.62,
    "rank": 70,
    "hot": false
   },
   {
    "industry": "반도체 제조용 기계 제조업",
-   "young_firms": 181,
-   "young_headcount": 3286,
+   "young_firms": 180,
+   "young_headcount": 3277,
    "new_6m": 8,
    "new_6m_year_ago": 13,
    "formation_yoy": -0.278,
-   "cohort_growth_12m": 0.373,
-   "momentum": 0.619,
+   "cohort_growth_12m": 0.371,
+   "momentum": 0.618,
    "rank": 71,
    "hot": false
   },
@@ -861,19 +861,19 @@
    "new_6m_year_ago": 5,
    "formation_yoy": 0.3,
    "cohort_growth_12m": 0.04,
-   "momentum": 0.617,
+   "momentum": 0.616,
    "rank": 72,
    "hot": false
   },
   {
-   "industry": "그 외 기타 의료용 기기 제조업",
-   "young_firms": 64,
-   "young_headcount": 1093,
-   "new_6m": 3,
-   "new_6m_year_ago": 0,
-   "formation_yoy": 0.6,
-   "cohort_growth_12m": 0.014,
-   "momentum": 0.615,
+   "industry": "주형 및 금형 제조업",
+   "young_firms": 180,
+   "young_headcount": 1946,
+   "new_6m": 13,
+   "new_6m_year_ago": 11,
+   "formation_yoy": 0.125,
+   "cohort_growth_12m": 0.061,
+   "momentum": 0.614,
    "rank": 73,
    "hot": false
   },
@@ -885,8 +885,20 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.074,
-   "momentum": 0.615,
+   "momentum": 0.614,
    "rank": 74,
+   "hot": false
+  },
+  {
+   "industry": "그 외 기타 의료용 기기 제조업",
+   "young_firms": 64,
+   "young_headcount": 1093,
+   "new_6m": 3,
+   "new_6m_year_ago": 0,
+   "formation_yoy": 0.6,
+   "cohort_growth_12m": 0.014,
+   "momentum": 0.612,
+   "rank": 75,
    "hot": false
   },
   {
@@ -897,8 +909,8 @@
    "new_6m_year_ago": 0,
    "formation_yoy": 0.4,
    "cohort_growth_12m": 0.026,
-   "momentum": 0.611,
-   "rank": 75,
+   "momentum": 0.61,
+   "rank": 76,
    "hot": false
   },
   {
@@ -909,8 +921,8 @@
    "new_6m_year_ago": 3,
    "formation_yoy": 0.125,
    "cohort_growth_12m": 0.06,
-   "momentum": 0.611,
-   "rank": 76,
+   "momentum": 0.61,
+   "rank": 77,
    "hot": false
   },
   {
@@ -921,8 +933,8 @@
    "new_6m_year_ago": 6,
    "formation_yoy": -0.182,
    "cohort_growth_12m": 0.133,
-   "momentum": 0.609,
-   "rank": 77,
+   "momentum": 0.608,
+   "rank": 78,
    "hot": false
   },
   {
@@ -933,32 +945,8 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.125,
    "cohort_growth_12m": 0.105,
-   "momentum": 0.609,
-   "rank": 78,
-   "hot": false
-  },
-  {
-   "industry": "전자상거래 소매 중개업",
-   "young_firms": 121,
-   "young_headcount": 1271,
-   "new_6m": 2,
-   "new_6m_year_ago": 3,
-   "formation_yoy": -0.125,
-   "cohort_growth_12m": 0.104,
-   "momentum": 0.607,
+   "momentum": 0.606,
    "rank": 79,
-   "hot": false
-  },
-  {
-   "industry": "그 외 기타 전기장비 제조업",
-   "young_firms": 55,
-   "young_headcount": 539,
-   "new_6m": 2,
-   "new_6m_year_ago": 3,
-   "formation_yoy": -0.125,
-   "cohort_growth_12m": 0.104,
-   "momentum": 0.607,
-   "rank": 80,
    "hot": false
   },
   {
@@ -969,7 +957,19 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.286,
    "cohort_growth_12m": 0.035,
-   "momentum": 0.605,
+   "momentum": 0.604,
+   "rank": 80,
+   "hot": false
+  },
+  {
+   "industry": "그 외 기타 전기장비 제조업",
+   "young_firms": 55,
+   "young_headcount": 539,
+   "new_6m": 2,
+   "new_6m_year_ago": 3,
+   "formation_yoy": -0.125,
+   "cohort_growth_12m": 0.104,
+   "momentum": 0.604,
    "rank": 81,
    "hot": false
   },
@@ -981,7 +981,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": -0.286,
    "cohort_growth_12m": 0.253,
-   "momentum": 0.603,
+   "momentum": 0.602,
    "rank": 82,
    "hot": false
   },
@@ -993,7 +993,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.125,
    "cohort_growth_12m": 0.102,
-   "momentum": 0.603,
+   "momentum": 0.602,
    "rank": 83,
    "hot": false
   },
@@ -1005,7 +1005,7 @@
    "new_6m_year_ago": 4,
    "formation_yoy": -0.111,
    "cohort_growth_12m": 0.099,
-   "momentum": 0.603,
+   "momentum": 0.602,
    "rank": 84,
    "hot": false
   },
@@ -1017,7 +1017,7 @@
    "new_6m_year_ago": 6,
    "formation_yoy": -0.091,
    "cohort_growth_12m": 0.095,
-   "momentum": 0.601,
+   "momentum": 0.598,
    "rank": 85,
    "hot": false
   },
@@ -1029,20 +1029,8 @@
    "new_6m_year_ago": 9,
    "formation_yoy": -0.214,
    "cohort_growth_12m": 0.143,
-   "momentum": 0.595,
-   "rank": 86,
-   "hot": false
-  },
-  {
-   "industry": "기타 소사장제",
-   "young_firms": 110,
-   "young_headcount": 2711,
-   "new_6m": 5,
-   "new_6m_year_ago": 7,
-   "formation_yoy": -0.167,
-   "cohort_growth_12m": 0.116,
    "momentum": 0.593,
-   "rank": 87,
+   "rank": 86,
    "hot": false
   },
   {
@@ -1053,7 +1041,19 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.333,
    "cohort_growth_12m": 0.025,
-   "momentum": 0.591,
+   "momentum": 0.589,
+   "rank": 87,
+   "hot": false
+  },
+  {
+   "industry": "기타 소사장제",
+   "young_firms": 110,
+   "young_headcount": 2711,
+   "new_6m": 5,
+   "new_6m_year_ago": 7,
+   "formation_yoy": -0.167,
+   "cohort_growth_12m": 0.116,
+   "momentum": 0.589,
    "rank": 88,
    "hot": false
   },
@@ -1065,7 +1065,7 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.333,
    "cohort_growth_12m": 0.022,
-   "momentum": 0.585,
+   "momentum": 0.583,
    "rank": 89,
    "hot": false
   },
@@ -1077,7 +1077,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.429,
    "cohort_growth_12m": 0.011,
-   "momentum": 0.583,
+   "momentum": 0.581,
    "rank": 90,
    "hot": false
   },
@@ -1089,7 +1089,7 @@
    "new_6m_year_ago": 4,
    "formation_yoy": 0.222,
    "cohort_growth_12m": 0.034,
-   "momentum": 0.581,
+   "momentum": 0.579,
    "rank": 91,
    "hot": false
   },
@@ -1101,7 +1101,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.2,
    "cohort_growth_12m": 0.119,
-   "momentum": 0.579,
+   "momentum": 0.577,
    "rank": 92,
    "hot": false
   },
@@ -1113,7 +1113,7 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.333,
    "cohort_growth_12m": 0.02,
-   "momentum": 0.579,
+   "momentum": 0.577,
    "rank": 93,
    "hot": false
   },
@@ -1125,7 +1125,7 @@
    "new_6m_year_ago": 17,
    "formation_yoy": -0.227,
    "cohort_growth_12m": 0.136,
-   "momentum": 0.577,
+   "momentum": 0.575,
    "rank": 94,
    "hot": false
   },
@@ -1137,20 +1137,8 @@
    "new_6m_year_ago": 8,
    "formation_yoy": -0.231,
    "cohort_growth_12m": 0.137,
-   "momentum": 0.577,
+   "momentum": 0.575,
    "rank": 95,
-   "hot": false
-  },
-  {
-   "industry": "포장용 플라스틱 성형용기 제조업",
-   "young_firms": 94,
-   "young_headcount": 1564,
-   "new_6m": 4,
-   "new_6m_year_ago": 6,
-   "formation_yoy": -0.182,
-   "cohort_growth_12m": 0.114,
-   "momentum": 0.571,
-   "rank": 96,
    "hot": false
   },
   {
@@ -1161,7 +1149,19 @@
    "new_6m_year_ago": 3,
    "formation_yoy": 0.25,
    "cohort_growth_12m": 0.027,
-   "momentum": 0.571,
+   "momentum": 0.569,
+   "rank": 96,
+   "hot": false
+  },
+  {
+   "industry": "포장용 플라스틱 성형용기 제조업",
+   "young_firms": 94,
+   "young_headcount": 1564,
+   "new_6m": 4,
+   "new_6m_year_ago": 6,
+   "formation_yoy": -0.182,
+   "cohort_growth_12m": 0.114,
+   "momentum": 0.567,
    "rank": 97,
    "hot": false
   },
@@ -1173,7 +1173,7 @@
    "new_6m_year_ago": 17,
    "formation_yoy": -0.091,
    "cohort_growth_12m": 0.086,
-   "momentum": 0.567,
+   "momentum": 0.565,
    "rank": 98,
    "hot": false
   },
@@ -1185,7 +1185,7 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.167,
    "cohort_growth_12m": 0.033,
-   "momentum": 0.567,
+   "momentum": 0.565,
    "rank": 99,
    "hot": false
   },
@@ -1197,7 +1197,7 @@
    "new_6m_year_ago": 4,
    "formation_yoy": -0.222,
    "cohort_growth_12m": 0.124,
-   "momentum": 0.567,
+   "momentum": 0.565,
    "rank": 100,
    "hot": false
   },
@@ -1209,7 +1209,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.051,
-   "momentum": 0.557,
+   "momentum": 0.555,
    "rank": 101,
    "hot": false
   },
@@ -1221,7 +1221,7 @@
    "new_6m_year_ago": 4,
    "formation_yoy": -0.222,
    "cohort_growth_12m": 0.12,
-   "momentum": 0.557,
+   "momentum": 0.555,
    "rank": 102,
    "hot": false
   },
@@ -1233,7 +1233,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": 0.125,
    "cohort_growth_12m": 0.037,
-   "momentum": 0.557,
+   "momentum": 0.555,
    "rank": 103,
    "hot": false
   },
@@ -1245,7 +1245,7 @@
    "new_6m_year_ago": 10,
    "formation_yoy": -0.333,
    "cohort_growth_12m": 0.21,
-   "momentum": 0.545,
+   "momentum": 0.543,
    "rank": 104,
    "hot": false
   },
@@ -1257,20 +1257,8 @@
    "new_6m_year_ago": 11,
    "formation_yoy": -0.125,
    "cohort_growth_12m": 0.084,
-   "momentum": 0.545,
+   "momentum": 0.543,
    "rank": 105,
-   "hot": false
-  },
-  {
-   "industry": "컴퓨터 및 주변장치  소프트웨어 도매업",
-   "young_firms": 166,
-   "young_headcount": 1771,
-   "new_6m": 7,
-   "new_6m_year_ago": 7,
-   "formation_yoy": 0.0,
-   "cohort_growth_12m": 0.044,
-   "momentum": 0.54,
-   "rank": 106,
    "hot": false
   },
   {
@@ -1281,7 +1269,19 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.333,
    "cohort_growth_12m": 0.007,
-   "momentum": 0.54,
+   "momentum": 0.541,
+   "rank": 106,
+   "hot": false
+  },
+  {
+   "industry": "컴퓨터 및 주변장치  소프트웨어 도매업",
+   "young_firms": 166,
+   "young_headcount": 1771,
+   "new_6m": 7,
+   "new_6m_year_ago": 7,
+   "formation_yoy": 0.0,
+   "cohort_growth_12m": 0.044,
+   "momentum": 0.539,
    "rank": 107,
    "hot": false
   },
@@ -1293,7 +1293,7 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.5,
    "cohort_growth_12m": -0.013,
-   "momentum": 0.536,
+   "momentum": 0.537,
    "rank": 108,
    "hot": false
   },
@@ -1305,7 +1305,7 @@
    "new_6m_year_ago": 9,
    "formation_yoy": 0.071,
    "cohort_growth_12m": 0.037,
-   "momentum": 0.534,
+   "momentum": 0.533,
    "rank": 109,
    "hot": false
   },
@@ -1317,7 +1317,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.125,
    "cohort_growth_12m": 0.076,
-   "momentum": 0.532,
+   "momentum": 0.53,
    "rank": 110,
    "hot": false
   },
@@ -1329,7 +1329,7 @@
    "new_6m_year_ago": 21,
    "formation_yoy": -0.308,
    "cohort_growth_12m": 0.151,
-   "momentum": 0.53,
+   "momentum": 0.528,
    "rank": 111,
    "hot": false
   },
@@ -1341,20 +1341,8 @@
    "new_6m_year_ago": 3,
    "formation_yoy": 0.125,
    "cohort_growth_12m": 0.029,
-   "momentum": 0.53,
+   "momentum": 0.528,
    "rank": 112,
-   "hot": false
-  },
-  {
-   "industry": "건물 및 토목 엔지니어링 서비스업(기술사)",
-   "young_firms": 62,
-   "young_headcount": 564,
-   "new_6m": 5,
-   "new_6m_year_ago": 3,
-   "formation_yoy": 0.25,
-   "cohort_growth_12m": 0.011,
-   "momentum": 0.526,
-   "rank": 113,
    "hot": false
   },
   {
@@ -1366,43 +1354,19 @@
    "formation_yoy": 1.25,
    "cohort_growth_12m": -0.05,
    "momentum": 0.524,
-   "rank": 114,
+   "rank": 113,
    "hot": false
   },
   {
-   "industry": "자동차 중고 부품 및 내장품 판매업",
-   "young_firms": 53,
-   "young_headcount": 601,
-   "new_6m": 2,
-   "new_6m_year_ago": 1,
-   "formation_yoy": 0.167,
-   "cohort_growth_12m": 0.017,
-   "momentum": 0.524,
-   "rank": 115,
-   "hot": false
-  },
-  {
-   "industry": "예식장업",
-   "young_firms": 60,
-   "young_headcount": 1059,
-   "new_6m": 2,
+   "industry": "건물 및 토목 엔지니어링 서비스업(기술사)",
+   "young_firms": 62,
+   "young_headcount": 564,
+   "new_6m": 5,
    "new_6m_year_ago": 3,
-   "formation_yoy": -0.125,
-   "cohort_growth_12m": 0.073,
+   "formation_yoy": 0.25,
+   "cohort_growth_12m": 0.011,
    "momentum": 0.524,
-   "rank": 116,
-   "hot": false
-  },
-  {
-   "industry": "건강 보조식품 소매업",
-   "young_firms": 55,
-   "young_headcount": 592,
-   "new_6m": 1,
-   "new_6m_year_ago": 4,
-   "formation_yoy": -0.333,
-   "cohort_growth_12m": 0.166,
-   "momentum": 0.524,
-   "rank": 117,
+   "rank": 114,
    "hot": false
   },
   {
@@ -1413,6 +1377,42 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.333,
    "cohort_growth_12m": 0.002,
+   "momentum": 0.522,
+   "rank": 115,
+   "hot": false
+  },
+  {
+   "industry": "자동차 중고 부품 및 내장품 판매업",
+   "young_firms": 53,
+   "young_headcount": 601,
+   "new_6m": 2,
+   "new_6m_year_ago": 1,
+   "formation_yoy": 0.167,
+   "cohort_growth_12m": 0.017,
+   "momentum": 0.522,
+   "rank": 116,
+   "hot": false
+  },
+  {
+   "industry": "예식장업",
+   "young_firms": 60,
+   "young_headcount": 1059,
+   "new_6m": 2,
+   "new_6m_year_ago": 3,
+   "formation_yoy": -0.125,
+   "cohort_growth_12m": 0.073,
+   "momentum": 0.522,
+   "rank": 117,
+   "hot": false
+  },
+  {
+   "industry": "건강 보조식품 소매업",
+   "young_firms": 55,
+   "young_headcount": 592,
+   "new_6m": 1,
+   "new_6m_year_ago": 4,
+   "formation_yoy": -0.333,
+   "cohort_growth_12m": 0.166,
    "momentum": 0.522,
    "rank": 118,
    "hot": false
@@ -1425,7 +1425,7 @@
    "new_6m_year_ago": 7,
    "formation_yoy": -0.083,
    "cohort_growth_12m": 0.063,
-   "momentum": 0.52,
+   "momentum": 0.518,
    "rank": 119,
    "hot": false
   },
@@ -1437,32 +1437,8 @@
    "new_6m_year_ago": 17,
    "formation_yoy": -0.182,
    "cohort_growth_12m": 0.092,
-   "momentum": 0.518,
+   "momentum": 0.516,
    "rank": 120,
-   "hot": false
-  },
-  {
-   "industry": "인테리어 디자인업",
-   "young_firms": 85,
-   "young_headcount": 719,
-   "new_6m": 1,
-   "new_6m_year_ago": 3,
-   "formation_yoy": -0.25,
-   "cohort_growth_12m": 0.108,
-   "momentum": 0.516,
-   "rank": 121,
-   "hot": false
-  },
-  {
-   "industry": "과실류 도매업",
-   "young_firms": 73,
-   "young_headcount": 790,
-   "new_6m": 2,
-   "new_6m_year_ago": 5,
-   "formation_yoy": -0.3,
-   "cohort_growth_12m": 0.118,
-   "momentum": 0.516,
-   "rank": 122,
    "hot": false
   },
   {
@@ -1474,43 +1450,7 @@
    "formation_yoy": 0.5,
    "cohort_growth_12m": -0.045,
    "momentum": 0.516,
-   "rank": 123,
-   "hot": false
-  },
-  {
-   "industry": "물질 검사  측정 및 분석 기구 제조업",
-   "young_firms": 43,
-   "young_headcount": 371,
-   "new_6m": 1,
-   "new_6m_year_ago": 2,
-   "formation_yoy": -0.143,
-   "cohort_growth_12m": 0.083,
-   "momentum": 0.514,
-   "rank": 124,
-   "hot": false
-  },
-  {
-   "industry": "그 외 기타 전자 부품 제조업",
-   "young_firms": 266,
-   "young_headcount": 4905,
-   "new_6m": 12,
-   "new_6m_year_ago": 21,
-   "formation_yoy": -0.346,
-   "cohort_growth_12m": 0.195,
-   "momentum": 0.514,
-   "rank": 125,
-   "hot": false
-  },
-  {
-   "industry": "사업 및 무형 재산권 중개업",
-   "young_firms": 55,
-   "young_headcount": 697,
-   "new_6m": 3,
-   "new_6m_year_ago": 7,
-   "formation_yoy": -0.333,
-   "cohort_growth_12m": 0.15,
-   "momentum": 0.514,
-   "rank": 126,
+   "rank": 121,
    "hot": false
   },
   {
@@ -1522,6 +1462,66 @@
    "formation_yoy": -0.5,
    "cohort_growth_12m": 0.526,
    "momentum": 0.514,
+   "rank": 122,
+   "hot": false
+  },
+  {
+   "industry": "과실류 도매업",
+   "young_firms": 73,
+   "young_headcount": 790,
+   "new_6m": 2,
+   "new_6m_year_ago": 5,
+   "formation_yoy": -0.3,
+   "cohort_growth_12m": 0.118,
+   "momentum": 0.514,
+   "rank": 123,
+   "hot": false
+  },
+  {
+   "industry": "물질 검사  측정 및 분석 기구 제조업",
+   "young_firms": 43,
+   "young_headcount": 371,
+   "new_6m": 1,
+   "new_6m_year_ago": 2,
+   "formation_yoy": -0.143,
+   "cohort_growth_12m": 0.083,
+   "momentum": 0.512,
+   "rank": 124,
+   "hot": false
+  },
+  {
+   "industry": "그 외 기타 전자 부품 제조업",
+   "young_firms": 265,
+   "young_headcount": 4890,
+   "new_6m": 12,
+   "new_6m_year_ago": 21,
+   "formation_yoy": -0.346,
+   "cohort_growth_12m": 0.198,
+   "momentum": 0.512,
+   "rank": 125,
+   "hot": false
+  },
+  {
+   "industry": "사업 및 무형 재산권 중개업",
+   "young_firms": 55,
+   "young_headcount": 697,
+   "new_6m": 3,
+   "new_6m_year_ago": 7,
+   "formation_yoy": -0.333,
+   "cohort_growth_12m": 0.15,
+   "momentum": 0.512,
+   "rank": 126,
+   "hot": false
+  },
+  {
+   "industry": "인테리어 디자인업",
+   "young_firms": 85,
+   "young_headcount": 719,
+   "new_6m": 1,
+   "new_6m_year_ago": 3,
+   "formation_yoy": -0.25,
+   "cohort_growth_12m": 0.108,
+   "momentum": 0.512,
    "rank": 127,
    "hot": false
   },
@@ -1533,7 +1533,7 @@
    "new_6m_year_ago": 16,
    "formation_yoy": -0.095,
    "cohort_growth_12m": 0.064,
-   "momentum": 0.512,
+   "momentum": 0.51,
    "rank": 128,
    "hot": false
   },
@@ -1545,7 +1545,7 @@
    "new_6m_year_ago": 4,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.033,
-   "momentum": 0.51,
+   "momentum": 0.508,
    "rank": 129,
    "hot": false
   },
@@ -1562,30 +1562,6 @@
    "hot": false
   },
   {
-   "industry": "기타 과실ㆍ채소 가공 및 저장 처리업",
-   "young_firms": 44,
-   "young_headcount": 505,
-   "new_6m": 1,
-   "new_6m_year_ago": 2,
-   "formation_yoy": -0.143,
-   "cohort_growth_12m": 0.071,
-   "momentum": 0.498,
-   "rank": 131,
-   "hot": false
-  },
-  {
-   "industry": "건축 설계 및 관련 서비스업(건축사)",
-   "young_firms": 203,
-   "young_headcount": 2280,
-   "new_6m": 7,
-   "new_6m_year_ago": 13,
-   "formation_yoy": -0.333,
-   "cohort_growth_12m": 0.131,
-   "momentum": 0.496,
-   "rank": 132,
-   "hot": false
-  },
-  {
    "industry": "제과점업",
    "young_firms": 270,
    "young_headcount": 3502,
@@ -1594,7 +1570,7 @@
    "formation_yoy": 0.167,
    "cohort_growth_12m": 0.009,
    "momentum": 0.496,
-   "rank": 133,
+   "rank": 131,
    "hot": false
   },
   {
@@ -1606,7 +1582,7 @@
    "formation_yoy": 0.571,
    "cohort_growth_12m": -0.084,
    "momentum": 0.496,
-   "rank": 134,
+   "rank": 132,
    "hot": false
   },
   {
@@ -1618,6 +1594,30 @@
    "formation_yoy": 0.25,
    "cohort_growth_12m": 0.003,
    "momentum": 0.496,
+   "rank": 133,
+   "hot": false
+  },
+  {
+   "industry": "기타 과실ㆍ채소 가공 및 저장 처리업",
+   "young_firms": 44,
+   "young_headcount": 505,
+   "new_6m": 1,
+   "new_6m_year_ago": 2,
+   "formation_yoy": -0.143,
+   "cohort_growth_12m": 0.071,
+   "momentum": 0.496,
+   "rank": 134,
+   "hot": false
+  },
+  {
+   "industry": "건축 설계 및 관련 서비스업(건축사)",
+   "young_firms": 203,
+   "young_headcount": 2280,
+   "new_6m": 7,
+   "new_6m_year_ago": 13,
+   "formation_yoy": -0.333,
+   "cohort_growth_12m": 0.131,
+   "momentum": 0.494,
    "rank": 135,
    "hot": false
   },
@@ -1629,7 +1629,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": -0.286,
    "cohort_growth_12m": 0.107,
-   "momentum": 0.496,
+   "momentum": 0.492,
    "rank": 136,
    "hot": false
   },
@@ -1641,7 +1641,7 @@
    "new_6m_year_ago": 4,
    "formation_yoy": 0.111,
    "cohort_growth_12m": 0.021,
-   "momentum": 0.492,
+   "momentum": 0.49,
    "rank": 137,
    "hot": false
   },
@@ -1653,7 +1653,7 @@
    "new_6m_year_ago": 13,
    "formation_yoy": -0.056,
    "cohort_growth_12m": 0.049,
-   "momentum": 0.49,
+   "momentum": 0.488,
    "rank": 138,
    "hot": false
   },
@@ -1665,7 +1665,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.2,
    "cohort_growth_12m": 0.086,
-   "momentum": 0.486,
+   "momentum": 0.484,
    "rank": 139,
    "hot": false
   },
@@ -1689,7 +1689,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.023,
-   "momentum": 0.478,
+   "momentum": 0.476,
    "rank": 141,
    "hot": false
   },
@@ -1707,13 +1707,13 @@
   },
   {
    "industry": "전자상거래 소매업",
-   "young_firms": 1150,
-   "young_headcount": 11819,
+   "young_firms": 1148,
+   "young_headcount": 11803,
    "new_6m": 36,
    "new_6m_year_ago": 56,
    "formation_yoy": -0.328,
-   "cohort_growth_12m": 0.116,
-   "momentum": 0.472,
+   "cohort_growth_12m": 0.117,
+   "momentum": 0.47,
    "rank": 143,
    "hot": false
   },
@@ -1725,7 +1725,7 @@
    "new_6m_year_ago": 21,
    "formation_yoy": -0.192,
    "cohort_growth_12m": 0.083,
-   "momentum": 0.472,
+   "momentum": 0.47,
    "rank": 144,
    "hot": false
   },
@@ -1737,7 +1737,7 @@
    "new_6m_year_ago": 4,
    "formation_yoy": -0.111,
    "cohort_growth_12m": 0.051,
-   "momentum": 0.472,
+   "momentum": 0.47,
    "rank": 145,
    "hot": false
   },
@@ -1749,7 +1749,7 @@
    "new_6m_year_ago": 14,
    "formation_yoy": 0.105,
    "cohort_growth_12m": 0.012,
-   "momentum": 0.468,
+   "momentum": 0.465,
    "rank": 146,
    "hot": false
   },
@@ -1761,7 +1761,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.015,
-   "momentum": 0.462,
+   "momentum": 0.457,
    "rank": 147,
    "hot": false
   },
@@ -1773,7 +1773,7 @@
    "new_6m_year_ago": 55,
    "formation_yoy": -0.3,
    "cohort_growth_12m": 0.095,
-   "momentum": 0.46,
+   "momentum": 0.455,
    "rank": 148,
    "hot": false
   },
@@ -1785,7 +1785,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": -0.143,
    "cohort_growth_12m": 0.058,
-   "momentum": 0.457,
+   "momentum": 0.455,
    "rank": 149,
    "hot": false
   },
@@ -1797,7 +1797,7 @@
    "new_6m_year_ago": 15,
    "formation_yoy": -0.3,
    "cohort_growth_12m": 0.093,
-   "momentum": 0.451,
+   "momentum": 0.449,
    "rank": 150,
    "hot": false
   },
@@ -1809,7 +1809,7 @@
    "new_6m_year_ago": 9,
    "formation_yoy": -0.357,
    "cohort_growth_12m": 0.118,
-   "momentum": 0.451,
+   "momentum": 0.449,
    "rank": 151,
    "hot": false
   },
@@ -1821,7 +1821,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.3,
    "cohort_growth_12m": 0.092,
-   "momentum": 0.447,
+   "momentum": 0.445,
    "rank": 152,
    "hot": false
   },
@@ -1833,7 +1833,7 @@
    "new_6m_year_ago": 10,
    "formation_yoy": -0.2,
    "cohort_growth_12m": 0.069,
-   "momentum": 0.445,
+   "momentum": 0.443,
    "rank": 153,
    "hot": false
   },
@@ -1845,7 +1845,7 @@
    "new_6m_year_ago": 9,
    "formation_yoy": -0.286,
    "cohort_growth_12m": 0.087,
-   "momentum": 0.443,
+   "momentum": 0.441,
    "rank": 154,
    "hot": false
   },
@@ -1857,19 +1857,19 @@
    "new_6m_year_ago": 118,
    "formation_yoy": -0.154,
    "cohort_growth_12m": 0.058,
-   "momentum": 0.441,
+   "momentum": 0.439,
    "rank": 155,
    "hot": false
   },
   {
    "industry": "의학 및 약학 연구개발업",
-   "young_firms": 182,
-   "young_headcount": 2674,
+   "young_firms": 181,
+   "young_headcount": 2656,
    "new_6m": 3,
    "new_6m_year_ago": 6,
    "formation_yoy": -0.273,
    "cohort_growth_12m": 0.086,
-   "momentum": 0.441,
+   "momentum": 0.439,
    "rank": 156,
    "hot": false
   },
@@ -1881,8 +1881,20 @@
    "new_6m_year_ago": 2,
    "formation_yoy": -0.143,
    "cohort_growth_12m": 0.049,
-   "momentum": 0.439,
+   "momentum": 0.437,
    "rank": 157,
+   "hot": false
+  },
+  {
+   "industry": "그 외 기타 플라스틱 제품 제조업",
+   "young_firms": 104,
+   "young_headcount": 1215,
+   "new_6m": 6,
+   "new_6m_year_ago": 11,
+   "formation_yoy": -0.312,
+   "cohort_growth_12m": 0.097,
+   "momentum": 0.431,
+   "rank": 158,
    "hot": false
   },
   {
@@ -1894,18 +1906,6 @@
    "formation_yoy": 0.025,
    "cohort_growth_12m": 0.005,
    "momentum": 0.429,
-   "rank": 158,
-   "hot": false
-  },
-  {
-   "industry": "선박 구성 부분품 제조업",
-   "young_firms": 470,
-   "young_headcount": 12816,
-   "new_6m": 24,
-   "new_6m_year_ago": 36,
-   "formation_yoy": -0.293,
-   "cohort_growth_12m": 0.086,
-   "momentum": 0.427,
    "rank": 159,
    "hot": false
   },
@@ -1922,27 +1922,15 @@
    "hot": false
   },
   {
-   "industry": "수영장 운영업",
-   "young_firms": 50,
-   "young_headcount": 485,
-   "new_6m": 4,
-   "new_6m_year_ago": 5,
-   "formation_yoy": -0.1,
-   "cohort_growth_12m": 0.032,
-   "momentum": 0.421,
+   "industry": "선박 구성 부분품 제조업",
+   "young_firms": 470,
+   "young_headcount": 12816,
+   "new_6m": 24,
+   "new_6m_year_ago": 36,
+   "formation_yoy": -0.293,
+   "cohort_growth_12m": 0.086,
+   "momentum": 0.425,
    "rank": 161,
-   "hot": false
-  },
-  {
-   "industry": "그 외 기타 플라스틱 제품 제조업",
-   "young_firms": 105,
-   "young_headcount": 1234,
-   "new_6m": 6,
-   "new_6m_year_ago": 11,
-   "formation_yoy": -0.312,
-   "cohort_growth_12m": 0.094,
-   "momentum": 0.421,
-   "rank": 162,
    "hot": false
   },
   {
@@ -1954,6 +1942,18 @@
    "formation_yoy": 0.1,
    "cohort_growth_12m": 0.0,
    "momentum": 0.421,
+   "rank": 162,
+   "hot": false
+  },
+  {
+   "industry": "수영장 운영업",
+   "young_firms": 50,
+   "young_headcount": 485,
+   "new_6m": 4,
+   "new_6m_year_ago": 5,
+   "formation_yoy": -0.1,
+   "cohort_growth_12m": 0.032,
+   "momentum": 0.419,
    "rank": 163,
    "hot": false
   },
@@ -1965,7 +1965,7 @@
    "new_6m_year_ago": 9,
    "formation_yoy": -0.214,
    "cohort_growth_12m": 0.064,
-   "momentum": 0.419,
+   "momentum": 0.417,
    "rank": 164,
    "hot": false
   },
@@ -1989,20 +1989,8 @@
    "new_6m_year_ago": 8,
    "formation_yoy": -0.308,
    "cohort_growth_12m": 0.09,
-   "momentum": 0.415,
+   "momentum": 0.413,
    "rank": 166,
-   "hot": false
-  },
-  {
-   "industry": "그 외 기타 정보 서비스업",
-   "young_firms": 49,
-   "young_headcount": 655,
-   "new_6m": 0,
-   "new_6m_year_ago": 1,
-   "formation_yoy": -0.167,
-   "cohort_growth_12m": 0.047,
-   "momentum": 0.409,
-   "rank": 167,
    "hot": false
   },
   {
@@ -2014,6 +2002,18 @@
    "formation_yoy": 0.062,
    "cohort_growth_12m": -0.005,
    "momentum": 0.409,
+   "rank": 167,
+   "hot": false
+  },
+  {
+   "industry": "그 외 기타 정보 서비스업",
+   "young_firms": 49,
+   "young_headcount": 655,
+   "new_6m": 0,
+   "new_6m_year_ago": 1,
+   "formation_yoy": -0.167,
+   "cohort_growth_12m": 0.047,
+   "momentum": 0.407,
    "rank": 168,
    "hot": false
   },
@@ -2025,7 +2025,7 @@
    "new_6m_year_ago": 4,
    "formation_yoy": -0.222,
    "cohort_growth_12m": 0.063,
-   "momentum": 0.407,
+   "momentum": 0.404,
    "rank": 169,
    "hot": false
   },
@@ -2037,19 +2037,19 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.3,
    "cohort_growth_12m": 0.082,
-   "momentum": 0.405,
+   "momentum": 0.402,
    "rank": 170,
    "hot": false
   },
   {
-   "industry": "자동차 종합 수리업",
-   "young_firms": 141,
-   "young_headcount": 1533,
-   "new_6m": 13,
-   "new_6m_year_ago": 14,
-   "formation_yoy": -0.053,
-   "cohort_growth_12m": 0.013,
-   "momentum": 0.395,
+   "industry": "일반 창고업",
+   "young_firms": 174,
+   "young_headcount": 2346,
+   "new_6m": 9,
+   "new_6m_year_ago": 9,
+   "formation_yoy": 0.0,
+   "cohort_growth_12m": -0.011,
+   "momentum": 0.392,
    "rank": 171,
    "hot": false
   },
@@ -2061,20 +2061,8 @@
    "new_6m_year_ago": 4,
    "formation_yoy": -0.333,
    "cohort_growth_12m": 0.087,
-   "momentum": 0.395,
+   "momentum": 0.392,
    "rank": 172,
-   "hot": false
-  },
-  {
-   "industry": "일반 창고업",
-   "young_firms": 174,
-   "young_headcount": 2346,
-   "new_6m": 9,
-   "new_6m_year_ago": 9,
-   "formation_yoy": 0.0,
-   "cohort_growth_12m": -0.011,
-   "momentum": 0.393,
-   "rank": 173,
    "hot": false
   },
   {
@@ -2085,7 +2073,19 @@
    "new_6m_year_ago": 2,
    "formation_yoy": 0.0,
    "cohort_growth_12m": -0.011,
-   "momentum": 0.393,
+   "momentum": 0.392,
+   "rank": 173,
+   "hot": false
+  },
+  {
+   "industry": "자동차 종합 수리업",
+   "young_firms": 141,
+   "young_headcount": 1533,
+   "new_6m": 13,
+   "new_6m_year_ago": 14,
+   "formation_yoy": -0.053,
+   "cohort_growth_12m": 0.013,
+   "momentum": 0.39,
    "rank": 174,
    "hot": false
   },
@@ -2097,7 +2097,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.3,
    "cohort_growth_12m": 0.071,
-   "momentum": 0.393,
+   "momentum": 0.39,
    "rank": 175,
    "hot": false
   },
@@ -2109,32 +2109,8 @@
    "new_6m_year_ago": 22,
    "formation_yoy": 0.0,
    "cohort_growth_12m": -0.014,
-   "momentum": 0.385,
+   "momentum": 0.384,
    "rank": 176,
-   "hot": false
-  },
-  {
-   "industry": "방송 프로그램 제작업",
-   "young_firms": 79,
-   "young_headcount": 1239,
-   "new_6m": 2,
-   "new_6m_year_ago": 5,
-   "formation_yoy": -0.3,
-   "cohort_growth_12m": 0.068,
-   "momentum": 0.381,
-   "rank": 177,
-   "hot": false
-  },
-  {
-   "industry": "기타 가정용 전기 기기 제조업",
-   "young_firms": 58,
-   "young_headcount": 618,
-   "new_6m": 4,
-   "new_6m_year_ago": 6,
-   "formation_yoy": -0.182,
-   "cohort_growth_12m": 0.04,
-   "momentum": 0.381,
-   "rank": 178,
    "hot": false
   },
   {
@@ -2145,20 +2121,32 @@
    "new_6m_year_ago": 1,
    "formation_yoy": 0.0,
    "cohort_growth_12m": -0.025,
-   "momentum": 0.379,
-   "rank": 179,
+   "momentum": 0.378,
+   "rank": 177,
    "hot": false
   },
   {
-   "industry": "음ㆍ식료품 및 담배 중개업",
-   "young_firms": 80,
-   "young_headcount": 852,
-   "new_6m": 3,
+   "industry": "방송 프로그램 제작업",
+   "young_firms": 79,
+   "young_headcount": 1239,
+   "new_6m": 2,
+   "new_6m_year_ago": 5,
+   "formation_yoy": -0.3,
+   "cohort_growth_12m": 0.068,
+   "momentum": 0.378,
+   "rank": 178,
+   "hot": false
+  },
+  {
+   "industry": "기타 가정용 전기 기기 제조업",
+   "young_firms": 58,
+   "young_headcount": 618,
+   "new_6m": 4,
    "new_6m_year_ago": 6,
-   "formation_yoy": -0.273,
-   "cohort_growth_12m": 0.06,
-   "momentum": 0.377,
-   "rank": 180,
+   "formation_yoy": -0.182,
+   "cohort_growth_12m": 0.04,
+   "momentum": 0.378,
+   "rank": 179,
    "hot": false
   },
   {
@@ -2170,19 +2158,19 @@
    "formation_yoy": -0.026,
    "cohort_growth_12m": 0.006,
    "momentum": 0.374,
-   "rank": 181,
+   "rank": 180,
    "hot": false
   },
   {
-   "industry": "기타 목재 가구 제조업",
-   "young_firms": 128,
-   "young_headcount": 1248,
-   "new_6m": 6,
-   "new_6m_year_ago": 13,
-   "formation_yoy": -0.389,
-   "cohort_growth_12m": 0.094,
-   "momentum": 0.372,
-   "rank": 182,
+   "industry": "음ㆍ식료품 및 담배 중개업",
+   "young_firms": 80,
+   "young_headcount": 852,
+   "new_6m": 3,
+   "new_6m_year_ago": 6,
+   "formation_yoy": -0.273,
+   "cohort_growth_12m": 0.06,
+   "momentum": 0.374,
+   "rank": 181,
    "hot": false
   },
   {
@@ -2193,6 +2181,18 @@
    "new_6m_year_ago": 3,
    "formation_yoy": 0.125,
    "cohort_growth_12m": -0.111,
+   "momentum": 0.37,
+   "rank": 182,
+   "hot": false
+  },
+  {
+   "industry": "육류 기타 가공 및 저장 처리업(가금류 제외)",
+   "young_firms": 65,
+   "young_headcount": 684,
+   "new_6m": 4,
+   "new_6m_year_ago": 4,
+   "formation_yoy": 0.0,
+   "cohort_growth_12m": -0.043,
    "momentum": 0.37,
    "rank": 183,
    "hot": false
@@ -2205,19 +2205,19 @@
    "new_6m_year_ago": 9,
    "formation_yoy": -0.357,
    "cohort_growth_12m": 0.087,
-   "momentum": 0.37,
+   "momentum": 0.368,
    "rank": 184,
    "hot": false
   },
   {
-   "industry": "육류 기타 가공 및 저장 처리업(가금류 제외)",
-   "young_firms": 65,
-   "young_headcount": 684,
-   "new_6m": 4,
-   "new_6m_year_ago": 4,
-   "formation_yoy": 0.0,
-   "cohort_growth_12m": -0.043,
-   "momentum": 0.37,
+   "industry": "기타 목재 가구 제조업",
+   "young_firms": 128,
+   "young_headcount": 1248,
+   "new_6m": 6,
+   "new_6m_year_ago": 13,
+   "formation_yoy": -0.389,
+   "cohort_growth_12m": 0.094,
+   "momentum": 0.368,
    "rank": 185,
    "hot": false
   },
@@ -2229,32 +2229,8 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.25,
    "cohort_growth_12m": 0.052,
-   "momentum": 0.368,
+   "momentum": 0.366,
    "rank": 186,
-   "hot": false
-  },
-  {
-   "industry": "기타 기술 및 직업 훈련학원",
-   "young_firms": 80,
-   "young_headcount": 783,
-   "new_6m": 5,
-   "new_6m_year_ago": 11,
-   "formation_yoy": -0.375,
-   "cohort_growth_12m": 0.088,
-   "momentum": 0.364,
-   "rank": 187,
-   "hot": false
-  },
-  {
-   "industry": "일반용 전기 조명장치 제조업",
-   "young_firms": 71,
-   "young_headcount": 577,
-   "new_6m": 0,
-   "new_6m_year_ago": 3,
-   "formation_yoy": -0.375,
-   "cohort_growth_12m": 0.088,
-   "momentum": 0.364,
-   "rank": 188,
    "hot": false
   },
   {
@@ -2265,6 +2241,30 @@
    "new_6m_year_ago": 29,
    "formation_yoy": -0.088,
    "cohort_growth_12m": 0.008,
+   "momentum": 0.362,
+   "rank": 187,
+   "hot": false
+  },
+  {
+   "industry": "기타 기술 및 직업 훈련학원",
+   "young_firms": 80,
+   "young_headcount": 783,
+   "new_6m": 5,
+   "new_6m_year_ago": 11,
+   "formation_yoy": -0.375,
+   "cohort_growth_12m": 0.088,
+   "momentum": 0.362,
+   "rank": 188,
+   "hot": false
+  },
+  {
+   "industry": "일반용 전기 조명장치 제조업",
+   "young_firms": 71,
+   "young_headcount": 577,
+   "new_6m": 0,
+   "new_6m_year_ago": 3,
+   "formation_yoy": -0.375,
+   "cohort_growth_12m": 0.088,
    "momentum": 0.362,
    "rank": 189,
    "hot": false
@@ -2277,7 +2277,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.2,
    "cohort_growth_12m": 0.034,
-   "momentum": 0.358,
+   "momentum": 0.356,
    "rank": 190,
    "hot": false
   },
@@ -2301,7 +2301,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.25,
    "cohort_growth_12m": 0.046,
-   "momentum": 0.35,
+   "momentum": 0.348,
    "rank": 192,
    "hot": false
   },
@@ -2337,7 +2337,7 @@
    "new_6m_year_ago": 148,
    "formation_yoy": -0.052,
    "cohort_growth_12m": -0.003,
-   "momentum": 0.344,
+   "momentum": 0.343,
    "rank": 195,
    "hot": false
   },
@@ -2349,7 +2349,7 @@
    "new_6m_year_ago": 7,
    "formation_yoy": -0.333,
    "cohort_growth_12m": 0.069,
-   "momentum": 0.344,
+   "momentum": 0.341,
    "rank": 196,
    "hot": false
   },
@@ -2361,7 +2361,7 @@
    "new_6m_year_ago": 11,
    "formation_yoy": -0.25,
    "cohort_growth_12m": 0.041,
-   "momentum": 0.342,
+   "momentum": 0.339,
    "rank": 197,
    "hot": false
   },
@@ -2373,7 +2373,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.4,
    "cohort_growth_12m": 0.085,
-   "momentum": 0.332,
+   "momentum": 0.329,
    "rank": 198,
    "hot": false
   },
@@ -2385,7 +2385,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": -0.143,
    "cohort_growth_12m": 0.01,
-   "momentum": 0.332,
+   "momentum": 0.329,
    "rank": 199,
    "hot": false
   },
@@ -2397,20 +2397,8 @@
    "new_6m_year_ago": 9,
    "formation_yoy": -0.214,
    "cohort_growth_12m": 0.027,
-   "momentum": 0.32,
+   "momentum": 0.317,
    "rank": 200,
-   "hot": false
-  },
-  {
-   "industry": "유선 온라인 게임 소프트웨어 개발 및 공급업",
-   "young_firms": 63,
-   "young_headcount": 1524,
-   "new_6m": 3,
-   "new_6m_year_ago": 6,
-   "formation_yoy": -0.273,
-   "cohort_growth_12m": 0.034,
-   "momentum": 0.314,
-   "rank": 201,
    "hot": false
   },
   {
@@ -2421,8 +2409,8 @@
    "new_6m_year_ago": 2,
    "formation_yoy": -0.143,
    "cohort_growth_12m": 0.005,
-   "momentum": 0.314,
-   "rank": 202,
+   "momentum": 0.313,
+   "rank": 201,
    "hot": false
   },
   {
@@ -2433,7 +2421,19 @@
    "new_6m_year_ago": 2,
    "formation_yoy": -0.143,
    "cohort_growth_12m": 0.005,
-   "momentum": 0.314,
+   "momentum": 0.313,
+   "rank": 202,
+   "hot": false
+  },
+  {
+   "industry": "유선 온라인 게임 소프트웨어 개발 및 공급업",
+   "young_firms": 63,
+   "young_headcount": 1524,
+   "new_6m": 3,
+   "new_6m_year_ago": 6,
+   "formation_yoy": -0.273,
+   "cohort_growth_12m": 0.034,
+   "momentum": 0.311,
    "rank": 203,
    "hot": false
   },
@@ -2445,7 +2445,7 @@
    "new_6m_year_ago": 6,
    "formation_yoy": -0.364,
    "cohort_growth_12m": 0.068,
-   "momentum": 0.312,
+   "momentum": 0.309,
    "rank": 204,
    "hot": false
   },
@@ -2457,7 +2457,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.125,
    "cohort_growth_12m": -0.01,
-   "momentum": 0.306,
+   "momentum": 0.305,
    "rank": 205,
    "hot": false
   },
@@ -2469,7 +2469,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.25,
    "cohort_growth_12m": 0.027,
-   "momentum": 0.302,
+   "momentum": 0.299,
    "rank": 206,
    "hot": false
   },
@@ -2481,7 +2481,7 @@
    "new_6m_year_ago": 14,
    "formation_yoy": -0.421,
    "cohort_growth_12m": 0.07,
-   "momentum": 0.298,
+   "momentum": 0.295,
    "rank": 207,
    "hot": false
   },
@@ -2493,8 +2493,20 @@
    "new_6m_year_ago": 48,
    "formation_yoy": -0.038,
    "cohort_growth_12m": -0.057,
-   "momentum": 0.296,
+   "momentum": 0.295,
    "rank": 208,
+   "hot": false
+  },
+  {
+   "industry": "육류 소매업",
+   "young_firms": 110,
+   "young_headcount": 939,
+   "new_6m": 10,
+   "new_6m_year_ago": 14,
+   "formation_yoy": -0.211,
+   "cohort_growth_12m": 0.016,
+   "momentum": 0.287,
+   "rank": 209,
    "hot": false
   },
   {
@@ -2505,8 +2517,8 @@
    "new_6m_year_ago": 6,
    "formation_yoy": -0.364,
    "cohort_growth_12m": 0.058,
-   "momentum": 0.283,
-   "rank": 209,
+   "momentum": 0.28,
+   "rank": 210,
    "hot": false
   },
   {
@@ -2517,8 +2529,8 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.3,
    "cohort_growth_12m": 0.031,
-   "momentum": 0.283,
-   "rank": 210,
+   "momentum": 0.28,
+   "rank": 211,
    "hot": false
   },
   {
@@ -2529,8 +2541,8 @@
    "new_6m_year_ago": 7,
    "formation_yoy": -0.333,
    "cohort_growth_12m": 0.044,
-   "momentum": 0.281,
-   "rank": 211,
+   "momentum": 0.278,
+   "rank": 212,
    "hot": false
   },
   {
@@ -2541,8 +2553,8 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.3,
    "cohort_growth_12m": 0.028,
-   "momentum": 0.277,
-   "rank": 212,
+   "momentum": 0.274,
+   "rank": 213,
    "hot": false
   },
   {
@@ -2553,19 +2565,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.125,
    "cohort_growth_12m": -0.049,
-   "momentum": 0.275,
-   "rank": 213,
-   "hot": false
-  },
-  {
-   "industry": "육류 소매업",
-   "young_firms": 111,
-   "young_headcount": 947,
-   "new_6m": 10,
-   "new_6m_year_ago": 14,
-   "formation_yoy": -0.211,
-   "cohort_growth_12m": 0.01,
-   "momentum": 0.273,
+   "momentum": 0.274,
    "rank": 214,
    "hot": false
   },
@@ -2577,7 +2577,7 @@
    "new_6m_year_ago": 7,
    "formation_yoy": -0.167,
    "cohort_growth_12m": -0.005,
-   "momentum": 0.265,
+   "momentum": 0.264,
    "rank": 215,
    "hot": false
   },
@@ -2589,7 +2589,7 @@
    "new_6m_year_ago": 8,
    "formation_yoy": -0.308,
    "cohort_growth_12m": 0.033,
-   "momentum": 0.265,
+   "momentum": 0.262,
    "rank": 216,
    "hot": false
   },
@@ -2601,7 +2601,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.2,
    "cohort_growth_12m": 0.003,
-   "momentum": 0.261,
+   "momentum": 0.26,
    "rank": 217,
    "hot": false
   },
@@ -2613,7 +2613,7 @@
    "new_6m_year_ago": 2,
    "formation_yoy": -0.143,
    "cohort_growth_12m": -0.035,
-   "momentum": 0.261,
+   "momentum": 0.26,
    "rank": 218,
    "hot": false
   },
@@ -2625,7 +2625,7 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.375,
    "cohort_growth_12m": 0.049,
-   "momentum": 0.259,
+   "momentum": 0.256,
    "rank": 219,
    "hot": false
   },
@@ -2637,20 +2637,8 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.2,
    "cohort_growth_12m": 0.001,
-   "momentum": 0.253,
+   "momentum": 0.252,
    "rank": 220,
-   "hot": false
-  },
-  {
-   "industry": "그 외 자동차용 신품 부품 제조업",
-   "young_firms": 726,
-   "young_headcount": 25444,
-   "new_6m": 44,
-   "new_6m_year_ago": 67,
-   "formation_yoy": -0.319,
-   "cohort_growth_12m": 0.031,
-   "momentum": 0.247,
-   "rank": 221,
    "hot": false
   },
   {
@@ -2661,8 +2649,8 @@
    "new_6m_year_ago": 1,
    "formation_yoy": -0.167,
    "cohort_growth_12m": -0.015,
-   "momentum": 0.247,
-   "rank": 222,
+   "momentum": 0.246,
+   "rank": 221,
    "hot": false
   },
   {
@@ -2673,7 +2661,19 @@
    "new_6m_year_ago": 7,
    "formation_yoy": -0.5,
    "cohort_growth_12m": 0.053,
-   "momentum": 0.245,
+   "momentum": 0.244,
+   "rank": 222,
+   "hot": false
+  },
+  {
+   "industry": "그 외 자동차용 신품 부품 제조업",
+   "young_firms": 724,
+   "young_headcount": 25424,
+   "new_6m": 44,
+   "new_6m_year_ago": 67,
+   "formation_yoy": -0.319,
+   "cohort_growth_12m": 0.03,
+   "momentum": 0.242,
    "rank": 223,
    "hot": false
   },
@@ -2685,32 +2685,8 @@
    "new_6m_year_ago": 1,
    "formation_yoy": -0.167,
    "cohort_growth_12m": -0.046,
-   "momentum": 0.231,
+   "momentum": 0.23,
    "rank": 224,
-   "hot": false
-  },
-  {
-   "industry": "스크린 인쇄업",
-   "young_firms": 49,
-   "young_headcount": 612,
-   "new_6m": 1,
-   "new_6m_year_ago": 4,
-   "formation_yoy": -0.333,
-   "cohort_growth_12m": 0.026,
-   "momentum": 0.229,
-   "rank": 225,
-   "hot": false
-  },
-  {
-   "industry": "시각 디자인업",
-   "young_firms": 125,
-   "young_headcount": 1124,
-   "new_6m": 4,
-   "new_6m_year_ago": 8,
-   "formation_yoy": -0.308,
-   "cohort_growth_12m": 0.021,
-   "momentum": 0.229,
-   "rank": 226,
    "hot": false
   },
   {
@@ -2721,7 +2697,31 @@
    "new_6m_year_ago": 6,
    "formation_yoy": -0.455,
    "cohort_growth_12m": 0.044,
-   "momentum": 0.227,
+   "momentum": 0.226,
+   "rank": 225,
+   "hot": false
+  },
+  {
+   "industry": "스크린 인쇄업",
+   "young_firms": 49,
+   "young_headcount": 612,
+   "new_6m": 1,
+   "new_6m_year_ago": 4,
+   "formation_yoy": -0.333,
+   "cohort_growth_12m": 0.026,
+   "momentum": 0.226,
+   "rank": 226,
+   "hot": false
+  },
+  {
+   "industry": "시각 디자인업",
+   "young_firms": 125,
+   "young_headcount": 1124,
+   "new_6m": 4,
+   "new_6m_year_ago": 8,
+   "formation_yoy": -0.308,
+   "cohort_growth_12m": 0.021,
+   "momentum": 0.226,
    "rank": 227,
    "hot": false
   },
@@ -2733,7 +2733,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.3,
    "cohort_growth_12m": 0.009,
-   "momentum": 0.221,
+   "momentum": 0.22,
    "rank": 228,
    "hot": false
   },
@@ -2745,7 +2745,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.2,
    "cohort_growth_12m": -0.041,
-   "momentum": 0.215,
+   "momentum": 0.213,
    "rank": 229,
    "hot": false
   },
@@ -2757,7 +2757,7 @@
    "new_6m_year_ago": 4,
    "formation_yoy": -0.333,
    "cohort_growth_12m": 0.017,
-   "momentum": 0.209,
+   "momentum": 0.205,
    "rank": 230,
    "hot": false
   },
@@ -2769,7 +2769,7 @@
    "new_6m_year_ago": 6,
    "formation_yoy": -0.364,
    "cohort_growth_12m": 0.024,
-   "momentum": 0.192,
+   "momentum": 0.189,
    "rank": 231,
    "hot": false
   },
@@ -2781,7 +2781,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.3,
    "cohort_growth_12m": 0.0,
-   "momentum": 0.188,
+   "momentum": 0.187,
    "rank": 232,
    "hot": false
   },
@@ -2793,7 +2793,7 @@
    "new_6m_year_ago": 9,
    "formation_yoy": -0.214,
    "cohort_growth_12m": -0.052,
-   "momentum": 0.182,
+   "momentum": 0.181,
    "rank": 233,
    "hot": false
   },
@@ -2805,7 +2805,7 @@
    "new_6m_year_ago": 4,
    "formation_yoy": -0.333,
    "cohort_growth_12m": 0.004,
-   "momentum": 0.162,
+   "momentum": 0.161,
    "rank": 234,
    "hot": false
   },
@@ -2817,7 +2817,7 @@
    "new_6m_year_ago": 8,
    "formation_yoy": -0.538,
    "cohort_growth_12m": 0.026,
-   "momentum": 0.158,
+   "momentum": 0.157,
    "rank": 235,
    "hot": false
   },
@@ -2829,20 +2829,8 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.3,
    "cohort_growth_12m": -0.049,
-   "momentum": 0.146,
-   "rank": 236,
-   "hot": false
-  },
-  {
-   "industry": "골판지 제조업",
-   "young_firms": 40,
-   "young_headcount": 524,
-   "new_6m": 0,
-   "new_6m_year_ago": 4,
-   "formation_yoy": -0.444,
-   "cohort_growth_12m": 0.013,
    "momentum": 0.144,
-   "rank": 237,
+   "rank": 236,
    "hot": false
   },
   {
@@ -2853,8 +2841,8 @@
    "new_6m_year_ago": 7,
    "formation_yoy": -0.5,
    "cohort_growth_12m": 0.014,
-   "momentum": 0.142,
-   "rank": 238,
+   "momentum": 0.138,
+   "rank": 237,
    "hot": false
   },
   {
@@ -2865,8 +2853,8 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.5,
    "cohort_growth_12m": 0.01,
-   "momentum": 0.128,
-   "rank": 239,
+   "momentum": 0.126,
+   "rank": 238,
    "hot": false
   },
   {
@@ -2877,8 +2865,8 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.3,
    "cohort_growth_12m": -0.09,
-   "momentum": 0.123,
-   "rank": 240,
+   "momentum": 0.122,
+   "rank": 239,
    "hot": false
   },
   {
@@ -2889,8 +2877,8 @@
    "new_6m_year_ago": 21,
    "formation_yoy": -0.346,
    "cohort_growth_12m": -0.028,
-   "momentum": 0.097,
-   "rank": 241,
+   "momentum": 0.096,
+   "rank": 240,
    "hot": false
   },
   {
@@ -2901,8 +2889,8 @@
    "new_6m_year_ago": 7,
    "formation_yoy": -0.417,
    "cohort_growth_12m": -0.009,
-   "momentum": 0.091,
-   "rank": 242,
+   "momentum": 0.089,
+   "rank": 241,
    "hot": false
   },
   {
@@ -2914,7 +2902,7 @@
    "formation_yoy": -0.543,
    "cohort_growth_12m": 0.003,
    "momentum": 0.087,
-   "rank": 243,
+   "rank": 242,
    "hot": false
   },
   {
@@ -2925,8 +2913,8 @@
    "new_6m_year_ago": 3,
    "formation_yoy": -0.375,
    "cohort_growth_12m": -0.099,
-   "momentum": 0.047,
-   "rank": 244,
+   "momentum": 0.045,
+   "rank": 243,
    "hot": false
   },
   {
@@ -2937,8 +2925,8 @@
    "new_6m_year_ago": 6,
    "formation_yoy": -0.455,
    "cohort_growth_12m": -0.057,
-   "momentum": 0.038,
-   "rank": 245,
+   "momentum": 0.039,
+   "rank": 244,
    "hot": false
   },
   {
@@ -2949,8 +2937,8 @@
    "new_6m_year_ago": 7,
    "formation_yoy": -0.5,
    "cohort_growth_12m": -0.052,
-   "momentum": 0.038,
-   "rank": 246,
+   "momentum": 0.039,
+   "rank": 245,
    "hot": false
   },
   {
@@ -2961,8 +2949,8 @@
    "new_6m_year_ago": 16,
    "formation_yoy": -0.429,
    "cohort_growth_12m": -0.128,
-   "momentum": 0.026,
-   "rank": 247,
+   "momentum": 0.024,
+   "rank": 246,
    "hot": false
   }
  ]
