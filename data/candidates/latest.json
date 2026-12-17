@@ -1,24 +1,24 @@
 {
- "date": "2026-12-17",
- "generated_at": "2026-12-17T08:50:02+09:00",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T06:41:16+09:00",
  "counts": {
   "dart": 514,
-  "localdata_signals": 0,
-  "scored": 5581,
-  "above_threshold": 1115,
+  "localdata_signals": 105,
+  "scored": 5595,
+  "above_threshold": 1125,
   "queue": 20,
   "backlog_unreviewed": 634
  },
  "notes": [
-  "DART 증분: 2026-12-13~2026-12-16, 감사보고서 7건",
+  "DART 증분: 2026-12-13~2026-12-17, 감사보고서 7건",
   "DART 후보(설립 5년 이하·첫 외감): 514곳, 감사보고서 신규 파싱 0건",
-  "인허가 식품제조가공업 수집 실패: https://apis.data.go.kr/1741000/food_manufacturing_processors/info -> HTTP 429: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"LIMITED_NUMBER_OF_SERVICE_REQUESTS_EXCEEDS_ERROR\",\n      \"returnAuthMsg\": \"일일 서비스 요청제한 횟수 초과 에러\",\n      \"returnReasonCode\": \"22\"\n    }\n  }\n}\n",
-  "식품안전나라: 최근 180일 품목제조보고 71,748건(이후 일괄), HACCP 첫 지정 0곳 → 다품종·HACCP 신호 1,014곳",
+  "인허가 식품제조가공업: 증분(2026-12-14~) 61,186건 → 보유 96,131건, 증설·다거점 신호 105건",
+  "식품안전나라: 최근 180일 품목제조보고 72,252건(이후 일괄), HACCP 첫 지정 0곳 → 다품종·HACCP 신호 1,023곳",
   "식품안전나라 단독 후보 133곳",
   "국민연금 패널 202509~202610 (14개월), 고용 급성장 후보 5437곳 (전문직·돌봄·교습 188곳 제외, 기술 기반 774곳 중 5~9명 소규모 팀 0곳)",
   "법인 전환 감지: 최근 24개월 전환 177곳, 신규 후보 1곳",
   "업종 모멘텀 202610: 상위 15개 업종, 해당 후보 169곳 (1위 낙농품 및 동ㆍ식물성 유지 도매업)",
-  "업종·업력 동료 순위: 26,778곳 비교 가능, 후보 1171곳에 부착",
+  "업종·업력 동료 순위: 26,795곳 비교 가능, 후보 1175곳에 부착",
   "국민연금 조회 0곳 (파라미터 방식: camel)"
  ],
  "queue": [
@@ -1050,7 +1050,7 @@
     "cohort": {
      "industry": "전자상거래 소매업",
      "band": "2~5년",
-     "peers": 606,
+     "peers": 607,
      "top_pct": 4.3
     }
    },
@@ -1062,7 +1062,7 @@
     "고용 12개월 +100% (+30)",
     "국민연금 가입자 12명",
     "팀 12명 (얼리 스테이지 규모) (+8)",
-    "전자상거래 소매업·업력 2~5년 동료 606곳 중 고용 성장 상위 4% (+6)",
+    "전자상거래 소매업·업력 2~5년 동료 607곳 중 고용 성장 상위 4% (+6)",
     "1인당 고지금액 12개월 +11% (+6)"
    ],
    "change": "new"
@@ -1372,7 +1372,7 @@
     "cohort": {
      "industry": "응용 소프트웨어 개발 및 공급업",
      "band": "2~5년",
-     "peers": 1153,
+     "peers": 1150,
      "top_pct": 8.7
     }
    },
@@ -1584,8 +1584,8 @@
     "cohort": {
      "industry": "응용 소프트웨어 개발 및 공급업",
      "band": "2~5년",
-     "peers": 1153,
-     "top_pct": 11.5
+     "peers": 1150,
+     "top_pct": 11.6
     }
    },
    "nps_key": "374810|메타비즈디자인",
@@ -2385,6 +2385,12 @@
    "change": "rejected"
   },
   {
+   "key": "dart:01904031",
+   "name": "해오름 농업회사법인(주)",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
    "key": "nps:294860:보우닝",
    "name": "주식회사 보우닝",
    "score": 83,
@@ -3123,6 +3129,18 @@
    "change": "rejected"
   },
   {
+   "key": "loc:핫시즈너가공3",
+   "name": "핫시즈너 가공(3)",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "loc:프레시원",
+   "name": "농업회사법인 주식회사 프레시원",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
    "key": "food:20260930104",
    "name": "빅마마씨푸드(주)F3",
    "score": 76,
@@ -3419,12 +3437,6 @@
   {
    "key": "nps:795860:김영에프엔비",
    "name": "주식회사김영에프엔비",
-   "score": 72,
-   "change": "rejected"
-  },
-  {
-   "key": "nps:109880:만금이엔지",
-   "name": "주식회사만금이엔지",
    "score": 72,
    "change": "rejected"
   },
@@ -3867,6 +3879,12 @@
    "change": "rejected"
   },
   {
+   "key": "loc:더에이치컴퍼니",
+   "name": "주식회사 더에이치컴퍼니",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
    "key": "nps:569810:팜브릿지",
    "name": "농업회사법인 팜브릿지 주식회사",
    "score": 69,
@@ -4061,6 +4079,12 @@
   {
    "key": "nps:611813:채움에이전시",
    "name": "주식회사 채움에이전시",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:109880:만금이엔지",
+   "name": "주식회사만금이엔지",
    "score": 66,
    "change": "rejected"
   },
@@ -5331,6 +5355,18 @@
    "change": "new"
   },
   {
+   "key": "loc:스파이서리",
+   "name": "주식회사 스파이서리",
+   "score": 60,
+   "change": "rejected"
+  },
+  {
+   "key": "loc:라메르판지비앤알",
+   "name": "라메르판지 비앤알",
+   "score": 60,
+   "change": "rejected"
+  },
+  {
    "key": "food:20250742682",
    "name": "주식회사 해오름식품",
    "score": 60,
@@ -6481,6 +6517,12 @@
    "name": "주식회사현성솔루션",
    "score": 52,
    "change": "new"
+  },
+  {
+   "key": "loc:조선에프앤비",
+   "name": "조선에프앤비",
+   "score": 52,
+   "change": "rejected"
   },
   {
    "key": "nps:626870:리얼코치",
@@ -7735,6 +7777,24 @@
    "name": "주식회사 에스아이씨엔티",
    "score": 46,
    "change": "new"
+  },
+  {
+   "key": "loc:해든푸드",
+   "name": "해든푸드",
+   "score": 46,
+   "change": "rejected"
+  },
+  {
+   "key": "loc:제철한입",
+   "name": "제철한입",
+   "score": 46,
+   "change": "rejected"
+  },
+  {
+   "key": "loc:거기가",
+   "name": "거기가",
+   "score": 46,
+   "change": "rejected"
   },
   {
    "key": "nps:109880:카동차로그",

@@ -189,7 +189,7 @@
    "new_6m_year_ago": 8,
    "formation_yoy": 0.385,
    "cohort_growth_12m": 0.116,
-   "momentum": 0.839,
+   "momentum": 0.841,
    "rank": 16,
    "hot": false
   },
@@ -429,7 +429,7 @@
    "new_6m_year_ago": 8,
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.118,
-   "momentum": 0.734,
+   "momentum": 0.736,
    "rank": 36,
    "hot": false
   },
@@ -471,8 +471,8 @@
   },
   {
    "industry": "응용 소프트웨어 개발 및 공급업",
-   "young_firms": 2205,
-   "young_headcount": 27666,
+   "young_firms": 2201,
+   "young_headcount": 27489,
    "new_6m": 103,
    "new_6m_year_ago": 100,
    "formation_yoy": 0.029,
@@ -1034,18 +1034,6 @@
    "hot": false
   },
   {
-   "industry": "기타 산업용 기계 및 장비 임대업",
-   "young_firms": 47,
-   "young_headcount": 394,
-   "new_6m": 3,
-   "new_6m_year_ago": 1,
-   "formation_yoy": 0.333,
-   "cohort_growth_12m": 0.025,
-   "momentum": 0.589,
-   "rank": 87,
-   "hot": false
-  },
-  {
    "industry": "기타 소사장제",
    "young_firms": 110,
    "young_headcount": 2711,
@@ -1053,6 +1041,18 @@
    "new_6m_year_ago": 7,
    "formation_yoy": -0.167,
    "cohort_growth_12m": 0.116,
+   "momentum": 0.591,
+   "rank": 87,
+   "hot": false
+  },
+  {
+   "industry": "기타 산업용 기계 및 장비 임대업",
+   "young_firms": 47,
+   "young_headcount": 394,
+   "new_6m": 3,
+   "new_6m_year_ago": 1,
+   "formation_yoy": 0.333,
+   "cohort_growth_12m": 0.025,
    "momentum": 0.589,
    "rank": 88,
    "hot": false
@@ -1082,6 +1082,18 @@
    "hot": false
   },
   {
+   "industry": "그 외 기타 특수 목적용 기계 제조업",
+   "young_firms": 75,
+   "young_headcount": 936,
+   "new_6m": 3,
+   "new_6m_year_ago": 5,
+   "formation_yoy": -0.2,
+   "cohort_growth_12m": 0.119,
+   "momentum": 0.579,
+   "rank": 91,
+   "hot": false
+  },
+  {
    "industry": "부동산 중개 및 대리업",
    "young_firms": 76,
    "young_headcount": 572,
@@ -1090,18 +1102,6 @@
    "formation_yoy": 0.222,
    "cohort_growth_12m": 0.034,
    "momentum": 0.579,
-   "rank": 91,
-   "hot": false
-  },
-  {
-   "industry": "그 외 기타 특수 목적용 기계 제조업",
-   "young_firms": 75,
-   "young_headcount": 936,
-   "new_6m": 3,
-   "new_6m_year_ago": 5,
-   "formation_yoy": -0.2,
-   "cohort_growth_12m": 0.119,
-   "momentum": 0.577,
    "rank": 92,
    "hot": false
   },
@@ -1142,6 +1142,18 @@
    "hot": false
   },
   {
+   "industry": "건물 및 토목 엔지니어링 서비스업",
+   "young_firms": 302,
+   "young_headcount": 3061,
+   "new_6m": 15,
+   "new_6m_year_ago": 17,
+   "formation_yoy": -0.091,
+   "cohort_growth_12m": 0.087,
+   "momentum": 0.575,
+   "rank": 96,
+   "hot": false
+  },
+  {
    "industry": "기타 일반 기계 및 장비 수리업",
    "young_firms": 69,
    "young_headcount": 1001,
@@ -1150,7 +1162,7 @@
    "formation_yoy": 0.25,
    "cohort_growth_12m": 0.027,
    "momentum": 0.569,
-   "rank": 96,
+   "rank": 97,
    "hot": false
   },
   {
@@ -1162,18 +1174,6 @@
    "formation_yoy": -0.182,
    "cohort_growth_12m": 0.114,
    "momentum": 0.567,
-   "rank": 97,
-   "hot": false
-  },
-  {
-   "industry": "건물 및 토목 엔지니어링 서비스업",
-   "young_firms": 303,
-   "young_headcount": 3073,
-   "new_6m": 15,
-   "new_6m_year_ago": 17,
-   "formation_yoy": -0.091,
-   "cohort_growth_12m": 0.086,
-   "momentum": 0.565,
    "rank": 98,
    "hot": false
   },
@@ -1214,18 +1214,6 @@
    "hot": false
   },
   {
-   "industry": "그 외 기타 분류 안된 금속 가공제품 제조업",
-   "young_firms": 79,
-   "young_headcount": 844,
-   "new_6m": 2,
-   "new_6m_year_ago": 4,
-   "formation_yoy": -0.222,
-   "cohort_growth_12m": 0.12,
-   "momentum": 0.555,
-   "rank": 102,
-   "hot": false
-  },
-  {
    "industry": "그 외 기타 종합 소매업",
    "young_firms": 41,
    "young_headcount": 456,
@@ -1234,6 +1222,18 @@
    "formation_yoy": 0.125,
    "cohort_growth_12m": 0.037,
    "momentum": 0.555,
+   "rank": 102,
+   "hot": false
+  },
+  {
+   "industry": "그 외 기타 분류 안된 금속 가공제품 제조업",
+   "young_firms": 78,
+   "young_headcount": 829,
+   "new_6m": 2,
+   "new_6m_year_ago": 4,
+   "formation_yoy": -0.222,
+   "cohort_growth_12m": 0.116,
+   "momentum": 0.545,
    "rank": 103,
    "hot": false
   },
@@ -1442,6 +1442,18 @@
    "hot": false
   },
   {
+   "industry": "과실류 도매업",
+   "young_firms": 73,
+   "young_headcount": 790,
+   "new_6m": 2,
+   "new_6m_year_ago": 5,
+   "formation_yoy": -0.3,
+   "cohort_growth_12m": 0.118,
+   "momentum": 0.516,
+   "rank": 121,
+   "hot": false
+  },
+  {
    "industry": "플라스틱 창호 제조업",
    "young_firms": 47,
    "young_headcount": 681,
@@ -1450,7 +1462,7 @@
    "formation_yoy": 0.5,
    "cohort_growth_12m": -0.045,
    "momentum": 0.516,
-   "rank": 121,
+   "rank": 122,
    "hot": false
   },
   {
@@ -1461,18 +1473,6 @@
    "new_6m_year_ago": 7,
    "formation_yoy": -0.5,
    "cohort_growth_12m": 0.526,
-   "momentum": 0.514,
-   "rank": 122,
-   "hot": false
-  },
-  {
-   "industry": "과실류 도매업",
-   "young_firms": 73,
-   "young_headcount": 790,
-   "new_6m": 2,
-   "new_6m_year_ago": 5,
-   "formation_yoy": -0.3,
-   "cohort_growth_12m": 0.118,
    "momentum": 0.514,
    "rank": 123,
    "hot": false
@@ -1563,8 +1563,8 @@
   },
   {
    "industry": "제과점업",
-   "young_firms": 270,
-   "young_headcount": 3502,
+   "young_firms": 269,
+   "young_headcount": 3493,
    "new_6m": 37,
    "new_6m_year_ago": 31,
    "formation_yoy": 0.167,
@@ -1665,7 +1665,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.2,
    "cohort_growth_12m": 0.086,
-   "momentum": 0.484,
+   "momentum": 0.482,
    "rank": 139,
    "hot": false
   },
@@ -1713,7 +1713,7 @@
    "new_6m_year_ago": 56,
    "formation_yoy": -0.328,
    "cohort_growth_12m": 0.117,
-   "momentum": 0.47,
+   "momentum": 0.472,
    "rank": 143,
    "hot": false
   },
@@ -1790,18 +1790,6 @@
    "hot": false
   },
   {
-   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
-   "young_firms": 358,
-   "young_headcount": 3255,
-   "new_6m": 9,
-   "new_6m_year_ago": 15,
-   "formation_yoy": -0.3,
-   "cohort_growth_12m": 0.093,
-   "momentum": 0.449,
-   "rank": 150,
-   "hot": false
-  },
-  {
    "industry": "채소류  서류 및 향신작물류 도매업",
    "young_firms": 115,
    "young_headcount": 1161,
@@ -1809,6 +1797,18 @@
    "new_6m_year_ago": 9,
    "formation_yoy": -0.357,
    "cohort_growth_12m": 0.118,
+   "momentum": 0.451,
+   "rank": 150,
+   "hot": false
+  },
+  {
+   "industry": "전기용 기계ㆍ장비 및 관련 기자재 도매업",
+   "young_firms": 358,
+   "young_headcount": 3255,
+   "new_6m": 9,
+   "new_6m_year_ago": 15,
+   "formation_yoy": -0.3,
+   "cohort_growth_12m": 0.093,
    "momentum": 0.449,
    "rank": 151,
    "hot": false
@@ -1869,7 +1869,7 @@
    "new_6m_year_ago": 6,
    "formation_yoy": -0.273,
    "cohort_growth_12m": 0.086,
-   "momentum": 0.439,
+   "momentum": 0.437,
    "rank": 156,
    "hot": false
   },
@@ -1929,7 +1929,7 @@
    "new_6m_year_ago": 36,
    "formation_yoy": -0.293,
    "cohort_growth_12m": 0.086,
-   "momentum": 0.425,
+   "momentum": 0.423,
    "rank": 161,
    "hot": false
   },
