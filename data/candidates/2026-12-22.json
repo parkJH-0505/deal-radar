@@ -1,0 +1,8452 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T07:35:36+09:00",
+ "counts": {
+  "dart": 509,
+  "localdata_signals": 0,
+  "scored": 5448,
+  "above_threshold": 1066,
+  "queue": 20,
+  "backlog_unreviewed": 542
+ },
+ "notes": [
+  "DART 증분: 2026-12-17~2026-12-21, 감사보고서 13건",
+  "DART 후보(설립 5년 이하·첫 외감): 509곳, 감사보고서 신규 파싱 0건",
+  "인허가 식품제조가공업 수집 실패: https://apis.data.go.kr/1741000/food_manufacturing_processors/info -> ConnectTimeout: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000/food_manufacturing_processors/info?serviceKey=***&pageNo=1&numOfRows=100&returnType=json&cond%5BDAT_UPDT_PNT%3A%3AGTE%5D=2026-12-18 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f9da9f018e0>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
+  "식품안전나라 품목제조보고 수집 실패: http://openapi.foodsafetykorea.go.kr/api/7c81556da0024e99bd85/I1250/json/1/1000/PRMS_DT=20260625 -> ConnectTimeout: HTTPConnectionPool(host='openapi.foodsafetykorea.go.kr', port=80): Max retries exceeded with url: /api/7c81556da0024e99bd85/I1250/json/1/1000/PRMS_DT=20260625 (Caused by ConnectTimeoutError(<HTTPConnection(host='openapi.foodsafetykorea.go.kr', port=80) at 0x7f9db42afbc0>, 'Connection to openapi.foodsafetykorea.go.kr timed out. (connect timeout=120)'))",
+  "식품안전나라 단독 후보 0곳",
+  "국민연금 월간 파일 목록 조회 실패: HTTPSConnectionPool(host='www.data.go.kr', port=443): Max retries exceeded with url: /data/15083277/fileData.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.data.go.kr', port=443) at 0x7f9db42af320>, 'Connection to www.data.go.kr timed out. (connect timeout=60)'))",
+  "국민연금 패널 202509~202610 (14개월), 고용 급성장 후보 5435곳 (전문직·돌봄·교습 188곳 제외, 기술 기반 774곳 중 5~9명 소규모 팀 0곳)",
+  "법인 전환 감지: 최근 24개월 전환 177곳, 신규 후보 1곳",
+  "업종 모멘텀 202610: 상위 15개 업종, 해당 후보 169곳 (1위 낙농품 및 동ㆍ식물성 유지 도매업)",
+  "업종·업력 동료 순위: 26,785곳 비교 가능, 후보 1152곳에 부착",
+  "국민연금 조회 0곳 (파라미터 방식: camel)"
+ ],
+ "queue": [
+  {
+   "key": "nps:844880:굿디자인미술학원",
+   "name": "유한회사 굿디자인미술학원",
+   "name_norm": "굿디자인미술학원",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "844880",
+   "age_years": 2.4,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "전북특별자치도 전주시 완산구 충경로",
+   "industry": "미술학원",
+   "induty_code": "809020",
+   "nps": {
+    "ym": "202610",
+    "headcount": 10,
+    "monthly_bill": 2024580,
+    "sites": 1,
+    "adopt": "20240801",
+    "industry": "미술학원",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 10
+     },
+     {
+      "ym": "202609",
+      "headcount": 10
+     },
+     {
+      "ym": "202608",
+      "headcount": 9
+     },
+     {
+      "ym": "202607",
+      "headcount": 5
+     },
+     {
+      "ym": "202606",
+      "headcount": 5
+     },
+     {
+      "ym": "202605",
+      "headcount": 5
+     },
+     {
+      "ym": "202604",
+      "headcount": 5
+     },
+     {
+      "ym": "202603",
+      "headcount": 5
+     },
+     {
+      "ym": "202602",
+      "headcount": 5
+     },
+     {
+      "ym": "202601",
+      "headcount": 5
+     },
+     {
+      "ym": "202512",
+      "headcount": 5
+     },
+     {
+      "ym": "202511",
+      "headcount": 5
+     },
+     {
+      "ym": "202510",
+      "headcount": 5
+     }
+    ],
+    "growth_3m": 1.0,
+    "growth_6m": 1.0,
+    "growth_12m": 1.0,
+    "up_months": 12,
+    "months_observed": 12,
+    "max_jump_share": 0.8,
+    "bill_per_head": 202458,
+    "bill_per_head_change_12m": -0.334,
+    "churn_12m": 0.0,
+    "hires_12m": 5,
+    "churn_months": 12,
+    "growth_3m_prev": 0.0,
+    "accel": true
+   },
+   "nps_key": "844880|굿디자인미술학원",
+   "financials": {},
+   "score": 65,
+   "reasons": [
+    "업력 2.4년(추정) (+16)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 10명",
+    "팀 10명 (얼리 스테이지 규모) (+8)",
+    "성장 중 이직 낮음: 12개월 상실 0% (평균 인원 대비) (+6)",
+    "고용 가속: 최근 3개월 +100% (직전 3개월 +0%) (+5)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:738810:제이알케이비젼",
+   "name": "(주)제이알케이비젼",
+   "name_norm": "제이알케이비젼",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "738810",
+   "age_years": 2.0,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "경기도 부천시 오정구 석천로",
+   "industry": "상품 종합 도매업",
+   "induty_code": "519111",
+   "nps": {
+    "ym": "202610",
+    "headcount": 12,
+    "monthly_bill": 3649700,
+    "sites": 1,
+    "adopt": "20250101",
+    "industry": "상품 종합 도매업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 12
+     },
+     {
+      "ym": "202609",
+      "headcount": 11
+     },
+     {
+      "ym": "202608",
+      "headcount": 8
+     },
+     {
+      "ym": "202607",
+      "headcount": 7
+     },
+     {
+      "ym": "202606",
+      "headcount": 7
+     },
+     {
+      "ym": "202605",
+      "headcount": 7
+     },
+     {
+      "ym": "202604",
+      "headcount": 7
+     },
+     {
+      "ym": "202603",
+      "headcount": 8
+     },
+     {
+      "ym": "202602",
+      "headcount": 7
+     },
+     {
+      "ym": "202601",
+      "headcount": 8
+     },
+     {
+      "ym": "202512",
+      "headcount": 8
+     },
+     {
+      "ym": "202511",
+      "headcount": 6
+     },
+     {
+      "ym": "202510",
+      "headcount": 7
+     }
+    ],
+    "growth_3m": 0.714,
+    "growth_6m": 0.714,
+    "growth_12m": 0.714,
+    "up_months": 9,
+    "months_observed": 12,
+    "max_jump_share": 0.6,
+    "bill_per_head": 304142,
+    "bill_per_head_change_12m": 0.218,
+    "churn_12m": 0.25,
+    "hires_12m": 8,
+    "churn_months": 12,
+    "growth_3m_prev": 0.0,
+    "accel": true,
+    "cohort": {
+     "industry": "상품 종합 도매업",
+     "band": "2년 이하",
+     "peers": 62,
+     "top_pct": 12.9
+    }
+   },
+   "nps_key": "738810|제이알케이비젼",
+   "financials": {},
+   "score": 65,
+   "reasons": [
+    "업력 2.0년(추정) (+22)",
+    "고용 12개월 +71% (+18)",
+    "국민연금 가입자 12명",
+    "팀 12명 (얼리 스테이지 규모) (+8)",
+    "성장 중 이직 낮음: 12개월 상실 25% (평균 인원 대비) (+6)",
+    "고용 가속: 최근 3개월 +71% (직전 3개월 +0%) (+5)",
+    "1인당 고지금액 12개월 +22% (+6)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "dart:01911457",
+   "name": "한국샤먼텅스텐금속재료 주식회사",
+   "name_norm": "한국샤먼텅스텐금속재료",
+   "sources": [
+    "dart"
+   ],
+   "corp_code": "01911457",
+   "bizno": "6078702488",
+   "est_dt": "20211222",
+   "age_years": 5.0,
+   "age_basis": "설립일(DART)",
+   "induty_code": "24219",
+   "ceo": "FANG QI",
+   "addr": "전북특별자치도 군산시 새만금산단2로 195 (오식도동)",
+   "homepage": "",
+   "dart_first_audit": "20260518",
+   "latest_audit": {
+    "rcept_dt": "20260518",
+    "rcept_no": "20260518000166",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260518000166"
+   },
+   "financials": {
+    "unit": "원",
+    "confidence": "low",
+    "revenue": 49137671896,
+    "revenue_prev": 11346233438,
+    "op_income": 4982893272,
+    "op_income_prev": -886848330,
+    "net_income": 5675947168,
+    "net_income_prev": -714513929,
+    "excerpt": "포 괄 손 익 계 산 서\n | 제 5(당) 기 2025년 01월 01일부터 2025년 12월 31일까지 \n | 제 4(전) 기 2024년 01월 01일부터 2024년 12월 31일까지 \n | 한국샤먼텅스텐금속재료 주식회사 | (단위 : 원) \n | \n | 과 목 | 주석 | 제 5(당) 기 | 제 4(전) 기(감사받지않은 재무제표) \n | I.매출액 | 5,26 | | 49,137,671,896 | | 11,346,233,438 \n | II.매출원가 | 18,26 | | 42,674,955,693 | | 10,859,716,038 \n | III.매출총이익 | | | 6,462,716,203 | | 486,517,400 \n | 판매비와관리비 | 17,18 | | 1,479,822,931 | | 1,373,365,730 \n | IV.영업이익 | | | 4,982,893,272 | | (886,848,330) \n | Ⅵ. 순금융손익 | 19,24 | | 319,120,965 | | 134,560,472 \n | 금융수익 | | 1,463,827,431 | | 425,942,229 | \n | 금융비용 | | 1,144,706,466 | | 291,381,757 | \n | Ⅶ. 기타손익 | 20 | | 277,061,106 | | 37,773,929 \n | 기타수익 | | 466,406,053 | | 39,755,152 | \n | 기타비용 | | 189,344,947 | | 1,981,223 | \n | V.법인세비용차감전순이익 | | | 5,579,075,343 | | (714,513,929) \n | 법인세비용(수익) | 21 | | (96,871,825) | | - \n | VI.당기순이익(손실) | | | 5,675,947,168 | | (714,513,929) \n | VII.기타포괄손익 | | | - | | - \n | VIII.총포괄손익 | | | 5,675,947,168 | | (714,513,929) \n | IX.주당손익 | 22 | | | | \n | 기본및희석주당이익 | | | 4,477 | | (564) \n | \"첨부된 주석은 본 재무제표의 일부입니다\" \n자 본 변 동 표\n | 제 5(당) 기 2025년 01월 01일부터 2025년 12월 31일까지 \n | 제 4(전) 기 2024년 01월 01일부터 2024년 12월 31일까지(감사받지않은 재무제표) \n | 한국샤먼텅스텐금속재료 주식회사 | (단위 : 원) \n | \n | 과 목 | 자본금 | 자본잉여금 | 이익잉여금 | 총 계 \n | 2024.01.01 (전기초) | 6,339,100,000 | 10,332,000,000 | (232,869,155) | 16,438,230,845 \n | 당기순이익(손실) | - | - | (714,513,929) | (714,513,929) \n | 2024.12.31 (전기말) | 6,339,100,000 | 10,332,000,000 | (947,383,084) | 15,723,716,916 \n | 2025.01.01 (당기초) | 6,339,100,"
+   },
+   "nps": {
+    "ym": "202610",
+    "headcount": 15,
+    "monthly_bill": 6103160,
+    "sites": 1,
+    "adopt": "20221201",
+    "industry": "그 외 기타 1차 철강 제조업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 15
+     },
+     {
+      "ym": "202609",
+      "headcount": 16
+     },
+     {
+      "ym": "202608",
+      "headcount": 17
+     },
+     {
+      "ym": "202607",
+      "headcount": 17
+     },
+     {
+      "ym": "202606",
+      "headcount": 17
+     },
+     {
+      "ym": "202605",
+      "headcount": 16
+     },
+     {
+      "ym": "202604",
+      "headcount": 15
+     },
+     {
+      "ym": "202603",
+      "headcount": 16
+     },
+     {
+      "ym": "202602",
+      "headcount": 17
+     },
+     {
+      "ym": "202601",
+      "headcount": 17
+     },
+     {
+      "ym": "202512",
+      "headcount": 18
+     },
+     {
+      "ym": "202511",
+      "headcount": 17
+     },
+     {
+      "ym": "202510",
+      "headcount": 17
+     }
+    ],
+    "growth_3m": -0.118,
+    "growth_6m": 0.0,
+    "growth_12m": -0.118,
+    "up_months": 7,
+    "months_observed": 12,
+    "bill_per_head": 406877,
+    "bill_per_head_change_12m": 0.306,
+    "churn_12m": 0.48,
+    "hires_12m": 7,
+    "churn_months": 12,
+    "growth_3m_prev": 0.133,
+    "accel": false,
+    "cohort": {
+     "industry": "그 외 기타 1차 철강 제조업",
+     "band": "2~5년",
+     "peers": 75,
+     "top_pct": 76.0
+    }
+   },
+   "nps_key": "607870|한국샤먼텅스텐금속재료",
+   "score": 65,
+   "reasons": [
+    "2026년 처음 감사보고서 제출 (+12)",
+    "업력 5.0년 (+6)",
+    "매출 491억(추정)",
+    "매출 성장 333% (+15)",
+    "영업이익률 10% (+12)",
+    "국민연금 가입자 15명",
+    "팀 15명 (얼리 스테이지 규모) (+8)",
+    "1인당 고지금액 41만원 (상위 15% 보수 수준) (+6)",
+    "1인당 고지금액 12개월 +31% (+6)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:432860:야자수",
+   "name": "주식회사 야자수",
+   "name_norm": "야자수",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "432860",
+   "age_years": 2.2,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "경기도 수원시 영통구 대학로",
+   "industry": "기타 주점업",
+   "induty_code": "552209",
+   "nps": {
+    "ym": "202610",
+    "headcount": 19,
+    "monthly_bill": 5499980,
+    "sites": 1,
+    "adopt": "20241002",
+    "industry": "기타 주점업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 19
+     },
+     {
+      "ym": "202609",
+      "headcount": 19
+     },
+     {
+      "ym": "202608",
+      "headcount": 18
+     },
+     {
+      "ym": "202607",
+      "headcount": 18
+     },
+     {
+      "ym": "202606",
+      "headcount": 15
+     },
+     {
+      "ym": "202605",
+      "headcount": 15
+     },
+     {
+      "ym": "202604",
+      "headcount": 15
+     },
+     {
+      "ym": "202603",
+      "headcount": 13
+     },
+     {
+      "ym": "202602",
+      "headcount": 10
+     },
+     {
+      "ym": "202601",
+      "headcount": 9
+     },
+     {
+      "ym": "202512",
+      "headcount": 8
+     },
+     {
+      "ym": "202511",
+      "headcount": 8
+     },
+     {
+      "ym": "202510",
+      "headcount": 7
+     }
+    ],
+    "growth_3m": 0.056,
+    "growth_6m": 0.267,
+    "growth_12m": 1.714,
+    "up_months": 12,
+    "months_observed": 12,
+    "max_jump_share": 0.25,
+    "bill_per_head": 289473,
+    "bill_per_head_change_12m": -0.246,
+    "churn_12m": 0.57,
+    "hires_12m": 20,
+    "churn_months": 12,
+    "growth_3m_prev": 0.2,
+    "accel": false
+   },
+   "nps_key": "432860|야자수",
+   "financials": {},
+   "score": 64,
+   "reasons": [
+    "업력 2.2년(추정) (+16)",
+    "고용 12개월 +171% (+30)",
+    "국민연금 가입자 19명",
+    "팀 19명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 12개월 증가·유지 (꾸준히 쌓인 성장) (+10)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:180810:유안",
+   "name": "주식회사 유안",
+   "name_norm": "유안",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "180810",
+   "age_years": 2.4,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "경상남도 거제시 사등면 성포로",
+   "industry": "그 외 기타 분류 안된 사업 지원 서비스업",
+   "induty_code": "749603",
+   "nps": {
+    "ym": "202610",
+    "headcount": 12,
+    "monthly_bill": 2655120,
+    "sites": 1,
+    "adopt": "20240712",
+    "industry": "그 외 기타 분류 안된 사업 지원 서비스업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 12
+     },
+     {
+      "ym": "202609",
+      "headcount": 12
+     },
+     {
+      "ym": "202608",
+      "headcount": 12
+     },
+     {
+      "ym": "202607",
+      "headcount": 10
+     },
+     {
+      "ym": "202606",
+      "headcount": 7
+     },
+     {
+      "ym": "202605",
+      "headcount": 7
+     },
+     {
+      "ym": "202604",
+      "headcount": 7
+     },
+     {
+      "ym": "202603",
+      "headcount": 8
+     },
+     {
+      "ym": "202602",
+      "headcount": 8
+     },
+     {
+      "ym": "202601",
+      "headcount": 9
+     },
+     {
+      "ym": "202512",
+      "headcount": 8
+     },
+     {
+      "ym": "202511",
+      "headcount": 6
+     },
+     {
+      "ym": "202510",
+      "headcount": 6
+     }
+    ],
+    "growth_3m": 0.2,
+    "growth_6m": 0.714,
+    "growth_12m": 1.0,
+    "up_months": 10,
+    "months_observed": 12,
+    "max_jump_share": 0.5,
+    "bill_per_head": 221260,
+    "bill_per_head_change_12m": 0.076,
+    "churn_12m": 0.34,
+    "hires_12m": 8,
+    "churn_months": 12,
+    "growth_3m_prev": 0.429,
+    "accel": false,
+    "cohort": {
+     "industry": "그 외 기타 분류 안된 사업 지원 서비스업",
+     "band": "2~5년",
+     "peers": 686,
+     "top_pct": 5.8
+    }
+   },
+   "nps_key": "180810|유안",
+   "financials": {},
+   "score": 64,
+   "reasons": [
+    "업력 2.4년(추정) (+16)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 12명",
+    "팀 12명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 10개월 증가·유지 (꾸준히 쌓인 성장) (+10)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:243810:브리즈서울",
+   "name": "주식회사 브리즈서울",
+   "name_norm": "브리즈서울",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "243810",
+   "age_years": 2.6,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "서울특별시 용산구 이태원로55가길",
+   "industry": "남녀용 겉옷 및 셔츠 도매업",
+   "induty_code": "513121",
+   "nps": {
+    "ym": "202610",
+    "headcount": 12,
+    "monthly_bill": 3249260,
+    "sites": 1,
+    "adopt": "20240529",
+    "industry": "남녀용 겉옷 및 셔츠 도매업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 12
+     },
+     {
+      "ym": "202609",
+      "headcount": 10
+     },
+     {
+      "ym": "202608",
+      "headcount": 8
+     },
+     {
+      "ym": "202607",
+      "headcount": 9
+     },
+     {
+      "ym": "202606",
+      "headcount": 9
+     },
+     {
+      "ym": "202605",
+      "headcount": 9
+     },
+     {
+      "ym": "202604",
+      "headcount": 7
+     },
+     {
+      "ym": "202603",
+      "headcount": 7
+     },
+     {
+      "ym": "202602",
+      "headcount": 5
+     },
+     {
+      "ym": "202601",
+      "headcount": 5
+     },
+     {
+      "ym": "202512",
+      "headcount": 5
+     },
+     {
+      "ym": "202511",
+      "headcount": 6
+     },
+     {
+      "ym": "202510",
+      "headcount": 6
+     }
+    ],
+    "growth_3m": 0.333,
+    "growth_6m": 0.714,
+    "growth_12m": 1.0,
+    "up_months": 10,
+    "months_observed": 12,
+    "max_jump_share": 0.33,
+    "bill_per_head": 270772,
+    "bill_per_head_change_12m": -0.008,
+    "churn_12m": 0.78,
+    "hires_12m": 12,
+    "churn_months": 12,
+    "growth_3m_prev": 0.286,
+    "accel": false,
+    "cohort": {
+     "industry": "남녀용 겉옷 및 셔츠 도매업",
+     "band": "2~5년",
+     "peers": 115,
+     "top_pct": 5.2
+    }
+   },
+   "nps_key": "243810|브리즈서울",
+   "financials": {},
+   "score": 64,
+   "reasons": [
+    "업력 2.6년(추정) (+16)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 12명",
+    "팀 12명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 10개월 증가·유지 (꾸준히 쌓인 성장) (+10)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:381880:더에잇이엔티",
+   "name": "더에잇이엔티",
+   "name_norm": "더에잇이엔티",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "381880",
+   "age_years": 2.7,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "전남광주통합특별시 서구 상무평화로",
+   "industry": "미디어콘텐츠창작업",
+   "induty_code": "921505",
+   "nps": {
+    "ym": "202610",
+    "headcount": 12,
+    "monthly_bill": 3558060,
+    "sites": 1,
+    "adopt": "20240401",
+    "industry": "미디어콘텐츠창작업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 12
+     },
+     {
+      "ym": "202609",
+      "headcount": 13
+     },
+     {
+      "ym": "202608",
+      "headcount": 13
+     },
+     {
+      "ym": "202607",
+      "headcount": 11
+     },
+     {
+      "ym": "202606",
+      "headcount": 11
+     },
+     {
+      "ym": "202605",
+      "headcount": 10
+     },
+     {
+      "ym": "202604",
+      "headcount": 9
+     },
+     {
+      "ym": "202603",
+      "headcount": 8
+     },
+     {
+      "ym": "202602",
+      "headcount": 8
+     },
+     {
+      "ym": "202601",
+      "headcount": 10
+     },
+     {
+      "ym": "202512",
+      "headcount": 8
+     },
+     {
+      "ym": "202511",
+      "headcount": 7
+     },
+     {
+      "ym": "202510",
+      "headcount": 6
+     }
+    ],
+    "growth_3m": 0.091,
+    "growth_6m": 0.333,
+    "growth_12m": 1.0,
+    "up_months": 10,
+    "months_observed": 12,
+    "max_jump_share": 0.33,
+    "bill_per_head": 296505,
+    "bill_per_head_change_12m": 0.032,
+    "churn_12m": 0.5,
+    "hires_12m": 10,
+    "churn_months": 12,
+    "growth_3m_prev": 0.222,
+    "accel": false,
+    "cohort": {
+     "industry": "미디어콘텐츠창작업",
+     "band": "2~5년",
+     "peers": 45,
+     "top_pct": 11.1
+    }
+   },
+   "nps_key": "381880|더에잇이엔티",
+   "financials": {},
+   "score": 64,
+   "reasons": [
+    "업력 2.7년(추정) (+16)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 12명",
+    "팀 12명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 10개월 증가·유지 (꾸준히 쌓인 성장) (+10)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:401870:지알엔grn",
+   "name": "주식회사지알엔(GRN)",
+   "name_norm": "지알엔grn",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "401870",
+   "age_years": 3.7,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "서울특별시 성동구 성수일로10길",
+   "industry": "영화  비디오물 및 방송 프로그램 제작 관련 서비스업",
+   "induty_code": "921503",
+   "nps": {
+    "ym": "202610",
+    "headcount": 12,
+    "monthly_bill": 3621800,
+    "sites": 1,
+    "adopt": "20230401",
+    "industry": "영화  비디오물 및 방송 프로그램 제작 관련 서비스업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 12
+     },
+     {
+      "ym": "202609",
+      "headcount": 11
+     },
+     {
+      "ym": "202608",
+      "headcount": 11
+     },
+     {
+      "ym": "202607",
+      "headcount": 12
+     },
+     {
+      "ym": "202606",
+      "headcount": 6
+     },
+     {
+      "ym": "202605",
+      "headcount": 6
+     },
+     {
+      "ym": "202604",
+      "headcount": 6
+     },
+     {
+      "ym": "202603",
+      "headcount": 6
+     },
+     {
+      "ym": "202602",
+      "headcount": 6
+     },
+     {
+      "ym": "202601",
+      "headcount": 6
+     },
+     {
+      "ym": "202512",
+      "headcount": 6
+     },
+     {
+      "ym": "202511",
+      "headcount": 6
+     },
+     {
+      "ym": "202510",
+      "headcount": 6
+     }
+    ],
+    "growth_3m": 0.0,
+    "growth_6m": 1.0,
+    "growth_12m": 1.0,
+    "up_months": 11,
+    "months_observed": 12,
+    "max_jump_share": 1.0,
+    "bill_per_head": 301817,
+    "bill_per_head_change_12m": -0.091,
+    "churn_12m": 0.26,
+    "hires_12m": 8,
+    "churn_months": 12,
+    "growth_3m_prev": 1.0,
+    "accel": false,
+    "cohort": {
+     "industry": "영화  비디오물 및 방송 프로그램 제작 관련 서비스업",
+     "band": "2~5년",
+     "peers": 23,
+     "top_pct": 4.3
+    }
+   },
+   "nps_key": "401870|지알엔grn",
+   "financials": {},
+   "industry_momentum": {
+    "industry": "영화  비디오물 및 방송 프로그램 제작 관련 서비스업",
+    "rank": 6,
+    "formation_yoy": 0.5,
+    "cohort_growth_12m": 0.207,
+    "young_firms": 42
+   },
+   "score": 64,
+   "reasons": [
+    "업력 3.7년(추정) (+6)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 12명",
+    "팀 12명 (얼리 스테이지 규모) (+8)",
+    "성장 중 이직 낮음: 12개월 상실 26% (평균 인원 대비) (+6)",
+    "영화  비디오물 및 방송 프로그램 제작 관련 서비스업·업력 2~5년 동료 23곳 중 고용 성장 상위 4% (+6)",
+    "업종 모멘텀 6위: 영화  비디오물 및 방송 프로그램 제작 관련 서비스업 (젊은 법인 신설 +50%, 고용 +21%) (+8)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:666810:세라니토",
+   "name": "주식회사 세라니토",
+   "name_norm": "세라니토",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "666810",
+   "age_years": 2.8,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "경기도 화성시 만세구 남양읍 주석로",
+   "industry": "기타 석제품 제조업",
+   "induty_code": "269603",
+   "nps": {
+    "ym": "202610",
+    "headcount": 12,
+    "monthly_bill": 3832340,
+    "sites": 1,
+    "adopt": "20240301",
+    "industry": "기타 석제품 제조업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 12
+     },
+     {
+      "ym": "202609",
+      "headcount": 11
+     },
+     {
+      "ym": "202608",
+      "headcount": 12
+     },
+     {
+      "ym": "202607",
+      "headcount": 12
+     },
+     {
+      "ym": "202606",
+      "headcount": 11
+     },
+     {
+      "ym": "202605",
+      "headcount": 9
+     },
+     {
+      "ym": "202604",
+      "headcount": 8
+     },
+     {
+      "ym": "202603",
+      "headcount": 7
+     },
+     {
+      "ym": "202602",
+      "headcount": 7
+     },
+     {
+      "ym": "202601",
+      "headcount": 7
+     },
+     {
+      "ym": "202512",
+      "headcount": 6
+     },
+     {
+      "ym": "202511",
+      "headcount": 6
+     },
+     {
+      "ym": "202510",
+      "headcount": 6
+     }
+    ],
+    "growth_3m": 0.0,
+    "growth_6m": 0.5,
+    "growth_12m": 1.0,
+    "up_months": 11,
+    "months_observed": 12,
+    "max_jump_share": 0.33,
+    "bill_per_head": 319362,
+    "bill_per_head_change_12m": -0.122,
+    "churn_12m": 0.44,
+    "hires_12m": 9,
+    "churn_months": 12,
+    "growth_3m_prev": 0.5,
+    "accel": false
+   },
+   "nps_key": "666810|세라니토",
+   "financials": {},
+   "score": 64,
+   "reasons": [
+    "업력 2.8년(추정) (+16)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 12명",
+    "팀 12명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:676860:아침해파이낸셜대부",
+   "name": "(주)아침해파이낸셜대부",
+   "name_norm": "아침해파이낸셜대부",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "676860",
+   "age_years": 2.4,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "경기도 고양시 덕양구 권율대로",
+   "industry": "그 외 기타 여신 금융업",
+   "induty_code": "659203",
+   "nps": {
+    "ym": "202610",
+    "headcount": 10,
+    "monthly_bill": 3198520,
+    "sites": 1,
+    "adopt": "20240801",
+    "industry": "그 외 기타 여신 금융업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 10
+     },
+     {
+      "ym": "202609",
+      "headcount": 10
+     },
+     {
+      "ym": "202608",
+      "headcount": 9
+     },
+     {
+      "ym": "202607",
+      "headcount": 9
+     },
+     {
+      "ym": "202606",
+      "headcount": 8
+     },
+     {
+      "ym": "202605",
+      "headcount": 8
+     },
+     {
+      "ym": "202604",
+      "headcount": 10
+     },
+     {
+      "ym": "202603",
+      "headcount": 9
+     },
+     {
+      "ym": "202602",
+      "headcount": 10
+     },
+     {
+      "ym": "202601",
+      "headcount": 10
+     },
+     {
+      "ym": "202512",
+      "headcount": 8
+     },
+     {
+      "ym": "202511",
+      "headcount": 7
+     },
+     {
+      "ym": "202510",
+      "headcount": 5
+     }
+    ],
+    "growth_3m": 0.111,
+    "growth_6m": 0.0,
+    "growth_12m": 1.0,
+    "up_months": 10,
+    "months_observed": 12,
+    "max_jump_share": 0.4,
+    "bill_per_head": 319852,
+    "bill_per_head_change_12m": 0.073,
+    "churn_12m": 0.67,
+    "hires_12m": 11,
+    "churn_months": 12,
+    "growth_3m_prev": -0.1,
+    "accel": false
+   },
+   "nps_key": "676860|아침해파이낸셜대부",
+   "financials": {},
+   "score": 64,
+   "reasons": [
+    "업력 2.4년(추정) (+16)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 10명",
+    "팀 10명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 10개월 증가·유지 (꾸준히 쌓인 성장) (+10)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:748870:유영인더스트리",
+   "name": "(주)유영인더스트리",
+   "name_norm": "유영인더스트리",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "748870",
+   "age_years": 2.8,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "경기도 김포시 양촌읍 흥신로132번길",
+   "industry": "금속 위생용품 제조업",
+   "induty_code": "289916",
+   "nps": {
+    "ym": "202610",
+    "headcount": 10,
+    "monthly_bill": 3085280,
+    "sites": 1,
+    "adopt": "20240301",
+    "industry": "금속 위생용품 제조업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 10
+     },
+     {
+      "ym": "202609",
+      "headcount": 11
+     },
+     {
+      "ym": "202608",
+      "headcount": 11
+     },
+     {
+      "ym": "202607",
+      "headcount": 10
+     },
+     {
+      "ym": "202606",
+      "headcount": 10
+     },
+     {
+      "ym": "202605",
+      "headcount": 10
+     },
+     {
+      "ym": "202604",
+      "headcount": 10
+     },
+     {
+      "ym": "202603",
+      "headcount": 10
+     },
+     {
+      "ym": "202602",
+      "headcount": 8
+     },
+     {
+      "ym": "202601",
+      "headcount": 6
+     },
+     {
+      "ym": "202512",
+      "headcount": 6
+     },
+     {
+      "ym": "202511",
+      "headcount": 5
+     },
+     {
+      "ym": "202510",
+      "headcount": 5
+     }
+    ],
+    "growth_3m": 0.0,
+    "growth_6m": 0.0,
+    "growth_12m": 1.0,
+    "up_months": 11,
+    "months_observed": 12,
+    "max_jump_share": 0.4,
+    "bill_per_head": 308528,
+    "bill_per_head_change_12m": -0.107,
+    "churn_12m": 0.34,
+    "hires_12m": 6,
+    "churn_months": 12,
+    "growth_3m_prev": 0.0,
+    "accel": false
+   },
+   "nps_key": "748870|유영인더스트리",
+   "financials": {},
+   "score": 64,
+   "reasons": [
+    "업력 2.8년(추정) (+16)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 10명",
+    "팀 10명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:853810:모두오에스",
+   "name": "(주)모두오에스",
+   "name_norm": "모두오에스",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "853810",
+   "age_years": 2.2,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "인천광역시 연수구 청명로",
+   "industry": "그 외 기타 분류 안된 사업 지원 서비스업",
+   "induty_code": "749601",
+   "nps": {
+    "ym": "202610",
+    "headcount": 10,
+    "monthly_bill": 2110120,
+    "sites": 1,
+    "adopt": "20241016",
+    "industry": "그 외 기타 분류 안된 사업 지원 서비스업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 10
+     },
+     {
+      "ym": "202609",
+      "headcount": 8
+     },
+     {
+      "ym": "202608",
+      "headcount": 8
+     },
+     {
+      "ym": "202607",
+      "headcount": 9
+     },
+     {
+      "ym": "202606",
+      "headcount": 7
+     },
+     {
+      "ym": "202605",
+      "headcount": 6
+     },
+     {
+      "ym": "202604",
+      "headcount": 8
+     },
+     {
+      "ym": "202603",
+      "headcount": 6
+     },
+     {
+      "ym": "202602",
+      "headcount": 6
+     },
+     {
+      "ym": "202601",
+      "headcount": 6
+     },
+     {
+      "ym": "202512",
+      "headcount": 6
+     },
+     {
+      "ym": "202510",
+      "headcount": 5
+     }
+    ],
+    "growth_3m": 0.111,
+    "growth_6m": 0.25,
+    "growth_12m": 1.0,
+    "up_months": 9,
+    "months_observed": 11,
+    "max_jump_share": 0.4,
+    "bill_per_head": 211012,
+    "bill_per_head_change_12m": 0.099,
+    "churn_12m": 0.69,
+    "hires_12m": 11,
+    "churn_months": 11,
+    "growth_3m_prev": 0.125,
+    "accel": false,
+    "cohort": {
+     "industry": "그 외 기타 분류 안된 사업 지원 서비스업",
+     "band": "2~5년",
+     "peers": 686,
+     "top_pct": 5.8
+    }
+   },
+   "nps_key": "853810|모두오에스",
+   "financials": {},
+   "score": 64,
+   "reasons": [
+    "업력 2.2년(추정) (+16)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 10명",
+    "팀 10명 (얼리 스테이지 규모) (+8)",
+    "11개월 중 9개월 증가·유지 (꾸준히 쌓인 성장) (+10)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:258870:넥스트테크",
+   "name": "주식회사 넥스트 테크",
+   "name_norm": "넥스트테크",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "258870",
+   "age_years": 2.6,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "인천광역시 남동구 호구포로",
+   "industry": "시각 디자인업",
+   "induty_code": "749910",
+   "nps": {
+    "ym": "202610",
+    "headcount": 10,
+    "monthly_bill": 2056600,
+    "sites": 1,
+    "adopt": "20240601",
+    "industry": "시각 디자인업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 10
+     },
+     {
+      "ym": "202609",
+      "headcount": 10
+     },
+     {
+      "ym": "202608",
+      "headcount": 10
+     },
+     {
+      "ym": "202607",
+      "headcount": 9
+     },
+     {
+      "ym": "202606",
+      "headcount": 7
+     },
+     {
+      "ym": "202605",
+      "headcount": 6
+     },
+     {
+      "ym": "202604",
+      "headcount": 5
+     },
+     {
+      "ym": "202603",
+      "headcount": 7
+     },
+     {
+      "ym": "202602",
+      "headcount": 7
+     },
+     {
+      "ym": "202601",
+      "headcount": 7
+     },
+     {
+      "ym": "202512",
+      "headcount": 7
+     },
+     {
+      "ym": "202511",
+      "headcount": 6
+     },
+     {
+      "ym": "202510",
+      "headcount": 6
+     }
+    ],
+    "growth_3m": 0.111,
+    "growth_6m": 1.0,
+    "growth_12m": 0.667,
+    "up_months": 11,
+    "months_observed": 12,
+    "max_jump_share": 0.5,
+    "bill_per_head": 205660,
+    "bill_per_head_change_12m": 0.189,
+    "churn_12m": 0.79,
+    "hires_12m": 8,
+    "churn_months": 12,
+    "growth_3m_prev": 0.8,
+    "accel": false,
+    "cohort": {
+     "industry": "시각 디자인업",
+     "band": "2~5년",
+     "peers": 82,
+     "top_pct": 4.9
+    }
+   },
+   "nps_key": "258870|넥스트테크",
+   "financials": {},
+   "score": 64,
+   "reasons": [
+    "업력 2.6년(추정) (+16)",
+    "고용 12개월 +67% (+18)",
+    "국민연금 가입자 10명",
+    "팀 10명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "시각 디자인업·업력 2~5년 동료 82곳 중 고용 성장 상위 5% (+6)",
+    "1인당 고지금액 12개월 +19% (+6)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:894880:아덴스라이프사이언스",
+   "name": "(주)아덴스라이프사이언스",
+   "name_norm": "아덴스라이프사이언스",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "894880",
+   "age_years": 1.0,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "부산광역시 금정구 부산대학로50번길",
+   "industry": "의학 및 약학 연구개발업",
+   "induty_code": "730003",
+   "nps": {
+    "ym": "202610",
+    "headcount": 10,
+    "monthly_bill": 3824740,
+    "sites": 1,
+    "adopt": "20251208",
+    "industry": "의학 및 약학 연구개발업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 10
+     },
+     {
+      "ym": "202609",
+      "headcount": 9
+     },
+     {
+      "ym": "202608",
+      "headcount": 8
+     },
+     {
+      "ym": "202607",
+      "headcount": 8
+     },
+     {
+      "ym": "202606",
+      "headcount": 9
+     },
+     {
+      "ym": "202605",
+      "headcount": 9
+     },
+     {
+      "ym": "202604",
+      "headcount": 7
+     },
+     {
+      "ym": "202603",
+      "headcount": 6
+     },
+     {
+      "ym": "202602",
+      "headcount": 5
+     }
+    ],
+    "growth_3m": 0.25,
+    "growth_6m": 0.429,
+    "growth_12m_from_zero": true,
+    "up_months": 7,
+    "months_observed": 8,
+    "max_jump_share": 0.4,
+    "bill_per_head": 382474,
+    "churn_12m": 0.48,
+    "hires_12m": 9,
+    "churn_months": 8,
+    "key_hire": {
+     "ym": "202610",
+     "implied_bill": 626040
+    },
+    "growth_3m_prev": 0.143,
+    "accel": false
+   },
+   "nps_key": "894880|아덴스라이프사이언스",
+   "financials": {},
+   "score": 54,
+   "reasons": [
+    "업력 1.0년(추정) (+22)",
+    "국민연금 가입자 10명",
+    "팀 10명 (얼리 스테이지 규모) (+8)",
+    "8개월 중 7개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "핵심 인력 합류 추정 2026.10 (신규 1인당 고지 63만원) (+6)",
+    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:856870:새길산업",
+   "name": "주식회사새길산업",
+   "name_norm": "새길산업",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "856870",
+   "age_years": 3.9,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "충청남도 천안시 동남구 성남면 5산단3로",
+   "industry": "그 외 기타 전자 부품 제조업",
+   "induty_code": "321001",
+   "nps": {
+    "ym": "202610",
+    "headcount": 16,
+    "monthly_bill": 3366780,
+    "sites": 1,
+    "adopt": "20230201",
+    "industry": "그 외 기타 전자 부품 제조업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 16
+     },
+     {
+      "ym": "202609",
+      "headcount": 19
+     },
+     {
+      "ym": "202608",
+      "headcount": 15
+     },
+     {
+      "ym": "202607",
+      "headcount": 17
+     },
+     {
+      "ym": "202606",
+      "headcount": 13
+     },
+     {
+      "ym": "202605",
+      "headcount": 11
+     },
+     {
+      "ym": "202604",
+      "headcount": 11
+     },
+     {
+      "ym": "202603",
+      "headcount": 11
+     },
+     {
+      "ym": "202602",
+      "headcount": 11
+     },
+     {
+      "ym": "202601",
+      "headcount": 15
+     },
+     {
+      "ym": "202512",
+      "headcount": 13
+     },
+     {
+      "ym": "202511",
+      "headcount": 10
+     },
+     {
+      "ym": "202510",
+      "headcount": 7
+     }
+    ],
+    "growth_3m": -0.059,
+    "growth_6m": 0.455,
+    "growth_12m": 1.286,
+    "up_months": 9,
+    "months_observed": 12,
+    "max_jump_share": 0.44,
+    "bill_per_head": 210424,
+    "bill_per_head_change_12m": 0.053,
+    "churn_12m": 1.11,
+    "hires_12m": 24,
+    "churn_months": 12,
+    "growth_3m_prev": 0.545,
+    "accel": false,
+    "cohort": {
+     "industry": "그 외 기타 전자 부품 제조업",
+     "band": "2~5년",
+     "peers": 147,
+     "top_pct": 2.0
+    }
+   },
+   "nps_key": "856870|새길산업",
+   "financials": {},
+   "score": 53,
+   "reasons": [
+    "업력 3.9년(추정) (+6)",
+    "고용 12개월 +129% (+30)",
+    "국민연금 가입자 16명",
+    "팀 16명 (얼리 스테이지 규모) (+8)",
+    "이직 높음: 12개월 상실 111% (평균 인원 대비, 회전문 의심) (-5)",
+    "그 외 기타 전자 부품 제조업·업력 2~5년 동료 147곳 중 고용 성장 상위 2% (+6)",
+    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:899880:엘제이솔루션",
+   "name": "(주)엘제이솔루션",
+   "name_norm": "엘제이솔루션",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "899880",
+   "age_years": 4.3,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "대구광역시 북구 대학로",
+   "industry": "물질 검사  측정 및 분석 기구 제조업",
+   "induty_code": "331201",
+   "nps": {
+    "ym": "202610",
+    "headcount": 10,
+    "monthly_bill": 2800940,
+    "sites": 1,
+    "adopt": "20220915",
+    "industry": "물질 검사  측정 및 분석 기구 제조업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 10
+     },
+     {
+      "ym": "202609",
+      "headcount": 11
+     },
+     {
+      "ym": "202608",
+      "headcount": 10
+     },
+     {
+      "ym": "202607",
+      "headcount": 10
+     },
+     {
+      "ym": "202606",
+      "headcount": 10
+     },
+     {
+      "ym": "202605",
+      "headcount": 6
+     },
+     {
+      "ym": "202604",
+      "headcount": 7
+     },
+     {
+      "ym": "202603",
+      "headcount": 7
+     },
+     {
+      "ym": "202602",
+      "headcount": 5
+     },
+     {
+      "ym": "202601",
+      "headcount": 6
+     },
+     {
+      "ym": "202512",
+      "headcount": 6
+     },
+     {
+      "ym": "202511",
+      "headcount": 5
+     },
+     {
+      "ym": "202510",
+      "headcount": 5
+     }
+    ],
+    "growth_3m": 0.0,
+    "growth_6m": 0.429,
+    "growth_12m": 1.0,
+    "up_months": 9,
+    "months_observed": 12,
+    "max_jump_share": 0.8,
+    "bill_per_head": 280094,
+    "bill_per_head_change_12m": -0.135,
+    "churn_12m": 0.9,
+    "hires_12m": 9,
+    "churn_months": 12,
+    "growth_3m_prev": 0.429,
+    "accel": false,
+    "cohort": {
+     "industry": "물질 검사  측정 및 분석 기구 제조업",
+     "band": "2~5년",
+     "peers": 25,
+     "top_pct": 4.0
+    }
+   },
+   "nps_key": "899880|엘제이솔루션",
+   "financials": {},
+   "score": 53,
+   "reasons": [
+    "업력 4.3년(추정) (+6)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 10명",
+    "팀 10명 (얼리 스테이지 규모) (+8)",
+    "이직 높음: 12개월 상실 90% (평균 인원 대비, 회전문 의심) (-5)",
+    "물질 검사  측정 및 분석 기구 제조업·업력 2~5년 동료 25곳 중 고용 성장 상위 4% (+6)",
+    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:373870:에스제이앤컴퍼니",
+   "name": "주식회사 에스제이앤컴퍼니",
+   "name_norm": "에스제이앤컴퍼니",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "373870",
+   "age_years": 1.0,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "경기도 평택시 송탄공원로",
+   "industry": "기타 반도체 소자 제조업",
+   "induty_code": "321000",
+   "nps": {
+    "ym": "202610",
+    "headcount": 20,
+    "monthly_bill": 4280500,
+    "sites": 1,
+    "adopt": "20260101",
+    "industry": "기타 반도체 소자 제조업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 20
+     },
+     {
+      "ym": "202609",
+      "headcount": 22
+     },
+     {
+      "ym": "202608",
+      "headcount": 18
+     },
+     {
+      "ym": "202607",
+      "headcount": 18
+     },
+     {
+      "ym": "202606",
+      "headcount": 19
+     },
+     {
+      "ym": "202605",
+      "headcount": 19
+     },
+     {
+      "ym": "202604",
+      "headcount": 19
+     },
+     {
+      "ym": "202603",
+      "headcount": 20
+     },
+     {
+      "ym": "202602",
+      "headcount": 19
+     }
+    ],
+    "growth_3m": 0.111,
+    "growth_6m": 0.053,
+    "growth_12m_from_zero": true,
+    "up_months": 5,
+    "months_observed": 8,
+    "max_jump_share": 4.0,
+    "bill_per_head": 214025,
+    "churn_12m": 0.31,
+    "hires_12m": 6,
+    "churn_months": 8,
+    "growth_3m_prev": -0.053,
+    "accel": false
+   },
+   "nps_key": "373870|에스제이앤컴퍼니",
+   "financials": {},
+   "score": 53,
+   "reasons": [
+    "업력 1.0년(추정) (+22)",
+    "12개월 전 미가입 → 현재 20명 (+15)",
+    "국민연금 가입자 20명",
+    "팀 20명 (얼리 스테이지 규모) (+8)",
+    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:376860:모닥불에너지",
+   "name": "모닥불에너지 주식회사",
+   "name_norm": "모닥불에너지",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "376860",
+   "age_years": 1.2,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "서울특별시 마포구 마포대로",
+   "industry": "응용 소프트웨어 개발 및 공급업",
+   "induty_code": "722000",
+   "nps": {
+    "ym": "202610",
+    "headcount": 10,
+    "monthly_bill": 2607160,
+    "sites": 1,
+    "adopt": "20251001",
+    "industry": "응용 소프트웨어 개발 및 공급업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 10
+     },
+     {
+      "ym": "202609",
+      "headcount": 10
+     },
+     {
+      "ym": "202608",
+      "headcount": 8
+     },
+     {
+      "ym": "202607",
+      "headcount": 7
+     },
+     {
+      "ym": "202606",
+      "headcount": 7
+     },
+     {
+      "ym": "202605",
+      "headcount": 6
+     },
+     {
+      "ym": "202604",
+      "headcount": 6
+     },
+     {
+      "ym": "202603",
+      "headcount": 5
+     }
+    ],
+    "growth_3m": 0.429,
+    "growth_6m": 0.667,
+    "growth_12m_from_zero": true,
+    "up_months": 7,
+    "months_observed": 7,
+    "max_jump_share": 0.4,
+    "bill_per_head": 260716,
+    "churn_12m": 0.13,
+    "hires_12m": 6,
+    "churn_months": 7,
+    "growth_3m_prev": 0.167,
+    "accel": true
+   },
+   "nps_key": "376860|모닥불에너지",
+   "financials": {},
+   "score": 53,
+   "reasons": [
+    "업력 1.2년(추정) (+22)",
+    "국민연금 가입자 10명",
+    "팀 10명 (얼리 스테이지 규모) (+8)",
+    "7개월 중 7개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "고용 가속: 최근 3개월 +43% (직전 3개월 +17%) (+5)",
+    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:419860:케이파",
+   "name": "주식회사 케이파",
+   "name_norm": "케이파",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "419860",
+   "age_years": 1.2,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "대구광역시 수성구 무학로",
+   "industry": "응용 소프트웨어 개발 및 공급업",
+   "induty_code": "722000",
+   "nps": {
+    "ym": "202610",
+    "headcount": 14,
+    "monthly_bill": 3820160,
+    "sites": 1,
+    "adopt": "20251001",
+    "industry": "응용 소프트웨어 개발 및 공급업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 14
+     },
+     {
+      "ym": "202609",
+      "headcount": 10
+     },
+     {
+      "ym": "202608",
+      "headcount": 8
+     },
+     {
+      "ym": "202607",
+      "headcount": 9
+     },
+     {
+      "ym": "202606",
+      "headcount": 8
+     },
+     {
+      "ym": "202605",
+      "headcount": 5
+     },
+     {
+      "ym": "202604",
+      "headcount": 7
+     },
+     {
+      "ym": "202603",
+      "headcount": 7
+     },
+     {
+      "ym": "202602",
+      "headcount": 5
+     },
+     {
+      "ym": "202511",
+      "headcount": 5
+     }
+    ],
+    "growth_3m": 0.556,
+    "growth_6m": 1.0,
+    "growth_12m_from_zero": true,
+    "up_months": 7,
+    "months_observed": 9,
+    "max_jump_share": 0.44,
+    "bill_per_head": 272869,
+    "churn_12m": 0.49,
+    "hires_12m": 15,
+    "churn_months": 9,
+    "growth_3m_prev": 0.286,
+    "accel": true
+   },
+   "nps_key": "419860|케이파",
+   "financials": {},
+   "score": 53,
+   "reasons": [
+    "업력 1.2년(추정) (+22)",
+    "국민연금 가입자 14명",
+    "팀 14명 (얼리 스테이지 규모) (+8)",
+    "9개월 중 7개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "고용 가속: 최근 3개월 +56% (직전 3개월 +29%) (+5)",
+    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:441870:오리누",
+   "name": "오리누 주식회사",
+   "name_norm": "오리누",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "441870",
+   "age_years": 1.9,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "경기도 화성시 동탄구 동탄첨단산업1로",
+   "industry": "응용 소프트웨어 개발 및 공급업",
+   "induty_code": "722000",
+   "nps": {
+    "ym": "202610",
+    "headcount": 13,
+    "monthly_bill": 2755560,
+    "sites": 1,
+    "adopt": "20250203",
+    "industry": "응용 소프트웨어 개발 및 공급업",
+    "series": [
+     {
+      "ym": "202610",
+      "headcount": 13
+     },
+     {
+      "ym": "202609",
+      "headcount": 13
+     },
+     {
+      "ym": "202608",
+      "headcount": 11
+     },
+     {
+      "ym": "202607",
+      "headcount": 9
+     },
+     {
+      "ym": "202606",
+      "headcount": 8
+     },
+     {
+      "ym": "202605",
+      "headcount": 8
+     },
+     {
+      "ym": "202604",
+      "headcount": 9
+     },
+     {
+      "ym": "202603",
+      "headcount": 9
+     },
+     {
+      "ym": "202602",
+      "headcount": 9
+     },
+     {
+      "ym": "202601",
+      "headcount": 9
+     },
+     {
+      "ym": "202512",
+      "headcount": 9
+     }
+    ],
+    "growth_3m": 0.444,
+    "growth_6m": 0.444,
+    "growth_12m_from_zero": true,
+    "up_months": 9,
+    "months_observed": 10,
+    "max_jump_share": 0.5,
+    "bill_per_head": 211966,
+    "churn_12m": 0.41,
+    "hires_12m": 6,
+    "churn_months": 10,
+    "growth_3m_prev": 0.0,
+    "accel": true
+   },
+   "nps_key": "441870|오리누",
+   "financials": {},
+   "score": 53,
+   "reasons": [
+    "업력 1.9년(추정) (+22)",
+    "국민연금 가입자 13명",
+    "팀 13명 (얼리 스테이지 규모) (+8)",
+    "10개월 중 9개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "고용 가속: 최근 3개월 +44% (직전 3개월 +0%) (+5)",
+    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+   ],
+   "change": "new"
+  }
+ ],
+ "above_threshold": [
+  {
+   "key": "nps:319880:지신",
+   "name": "주식회사 지신",
+   "score": 102,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:669880:세이프로보",
+   "name": "주식회사 세이프로보",
+   "score": 102,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:444880:브리스9",
+   "name": "주식회사 브리스9",
+   "score": 98,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:421870:코콘",
+   "name": "주식회사 코콘",
+   "score": 96,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:832870:실리코바이오",
+   "name": "주식회사 실리코바이오",
+   "score": 96,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:294870:리펀디",
+   "name": "주식회사 리펀디",
+   "score": 95,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:328860:인코스",
+   "name": "주식회사인코스",
+   "score": 95,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:710860:피아이엘",
+   "name": "주식회사 피아이엘",
+   "score": 95,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:696870:가디언에이아이",
+   "name": "(주)가디언에이아이",
+   "score": 95,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:369810:삶salmcorp",
+   "name": "주식회사 삶 (Salm Corp.)",
+   "score": 95,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:369860:인터퍼퓸코리아interparfumskorea",
+   "name": "인터퍼퓸코리아 유한회사(Interparfums Korea)",
+   "score": 93,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:824870:알씨에어",
+   "name": "알씨에어 주식회사",
+   "score": 92,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:604814:에이아이씨엔티",
+   "name": "에이아이씨엔티 주식회사",
+   "score": 91,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:852810:인텔리시아",
+   "name": "주식회사 인텔리시아",
+   "score": 90,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:352810:플렉셀스페이스",
+   "name": "플렉셀스페이스 주식회사",
+   "score": 90,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:484870:제니쓰zenith",
+   "name": "주식회사 제니쓰 (Zenith)",
+   "score": 90,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:505870:월드다가치",
+   "name": "(주)월드다가치",
+   "score": 90,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:275880:지티과학gtsciencecoltd",
+   "name": "주식회사 지티과학(GTscience Co. Ltd)",
+   "score": 90,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:194880:인사이트퀘스트insightquest",
+   "name": "주식회사 인사이트퀘스트 (InsightQuest)",
+   "score": 90,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:289870:리메트론remetroninc",
+   "name": "리메트론 주식회사 (REMETRON  Inc.)",
+   "score": 90,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:786880:인애이블퓨전",
+   "name": "(주)인애이블퓨전",
+   "score": 90,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:349870:네오에이아이클라우드",
+   "name": "네오에이아이클라우드 주식회사",
+   "score": 90,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:652860:문탠",
+   "name": "주식회사 문탠",
+   "score": 90,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:811870:시스피어",
+   "name": "주식회사 시스피어",
+   "score": 90,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:168810:천일이오",
+   "name": "천일이오주식회사",
+   "score": 89,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:801870:우수",
+   "name": "주식회사 우수",
+   "score": 89,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:414880:아슬론",
+   "name": "주식회사 아슬론",
+   "score": 89,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:706810:이노마인드",
+   "name": "주식회사 이노마인드",
+   "score": 89,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:381810:리턴픽셀",
+   "name": "주식회사 리턴픽셀",
+   "score": 89,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:871870:클라우스로보틱스",
+   "name": "(주)클라우스로보틱스",
+   "score": 89,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:532880:제피로스일렉트로닉",
+   "name": "제피로스일렉트로닉 주식회사",
+   "score": 88,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:02034074",
+   "name": "버켄스탁코리아 유한회사",
+   "score": 88,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:667810:금화",
+   "name": "주식회사 금화",
+   "score": 88,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:151810:두웰이엔지",
+   "name": "주식회사두웰이엔지",
+   "score": 88,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:282880:한국안전진단관리원",
+   "name": "주식회사 한국안전진단관리원",
+   "score": 88,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:634810:넥스벨바이오텍",
+   "name": "(주)넥스벨바이오텍",
+   "score": 88,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:817860:제이에스에듀",
+   "name": "주식회사 제이에스에듀",
+   "score": 87,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:163880:비타메디컬vitamedical",
+   "name": "주식회사 비타메디컬(Vita Medical)",
+   "score": 87,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:408880:상신글로벌",
+   "name": "주식회사 상신글로벌",
+   "score": 87,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:852810:명신전기통신",
+   "name": "명신전기통신 주식회사",
+   "score": 87,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:725810:스포디아",
+   "name": "주식회사스포디아",
+   "score": 86,
+   "change": "same"
+  },
+  {
+   "key": "nps:307880:23세기아이들",
+   "name": "주식회사23세기아이들",
+   "score": 86,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:369860:비스캣biscatcoltd",
+   "name": "비스캣주식회사(BISCAT Co.  Ltd.)",
+   "score": 86,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:710880:아큐옵토텍",
+   "name": "주식회사 아큐옵토텍",
+   "score": 86,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:735810:더웨이투유",
+   "name": "(주)더웨이투유",
+   "score": 85,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01908277",
+   "name": "농업회사법인 주식회사 봉동농장",
+   "score": 85,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:742810:인사이트노바",
+   "name": "주식회사 인사이트노바",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:487810:아크스퀘어",
+   "name": "주식회사 아크스퀘어",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:768860:와이텐플러스",
+   "name": "주식회사 와이텐플러스",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:291870:아데오",
+   "name": "주식회사 아데오",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:535860:케이티아이",
+   "name": "주식회사 케이티아이",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:639870:오픈패스로보틱스",
+   "name": "주식회사 오픈패스로보틱스",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:634860:에너지어스energyuscoltd",
+   "name": "주식회사에너지어스(EnergyusCo. Ltd.)",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:759860:뷰테크글로벌",
+   "name": "주식회사 뷰테크 글로벌",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:765860:디시오",
+   "name": "(주)디시오",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:349810:정테크솔루션",
+   "name": "주식회사 정테크솔루션",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:660880:앤투조이",
+   "name": "주식회사 앤투조이",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:677860:퍼셀리",
+   "name": "주식회사 퍼셀리",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:254860:위식스",
+   "name": "위식스 주식회사",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:289860:나인디지트",
+   "name": "주식회사 나인디지트",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:787860:비씨디텍",
+   "name": "비씨디텍 주식회사",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:794810:클린에이아이",
+   "name": "클린에이아이 주식회사",
+   "score": 84,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:294860:보우닝",
+   "name": "주식회사 보우닝",
+   "score": 83,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:558860:디에스",
+   "name": "디에스 주식회사",
+   "score": 83,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:503862:퓨어앤케이",
+   "name": "(주)퓨어앤케이",
+   "score": 83,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:314870:제이나jainacoltd",
+   "name": "주식회사 제이나 (JAINA Co. Ltd.)",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:598860:지에스피",
+   "name": "지에스피 (주)",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:620880:크라프솔루션",
+   "name": "주식회사 크라프솔루션",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:719880:아이디얼커리어브릿지코리아idealcareerbridgekoreacoltd",
+   "name": "아이디얼커리어브릿지코리아 주식회사(IDEAL CAREERBRIDGE KOREA Co.  Ltd.)",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:875870:만배푸드",
+   "name": "주식회사 만배푸드",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:895860:서도메타",
+   "name": "서도메타",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:491880:위더스",
+   "name": "위더스주식회사",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:691810:헬로프렌즈",
+   "name": "주식회사헬로프렌즈",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:701880:티에스",
+   "name": "주식회사 티에스",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:160880:스마트시티부산",
+   "name": "스마트시티부산 주식회사",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:844870:넥시온코어nexioncorecorproation",
+   "name": "넥시온코어 주식회사(NexionCore Corproation)",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:190810:새암이앤씨",
+   "name": "주식회사 새암이앤씨",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:690880:슈어테크",
+   "name": "슈어테크 주식회사",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:726870:에이치이티",
+   "name": "(주)에이치이티",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:779870:레이아웃스튜디오layoutstudiocoltd",
+   "name": "주식회사 레이아웃스튜디오(LAYOUT STUDIO Co. Ltd)",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:342870:주주",
+   "name": "(주) 주주",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:516860:맥모터스",
+   "name": "주식회사 맥모터스",
+   "score": 82,
+   "change": "same"
+  },
+  {
+   "key": "nps:694870:디케이퍼니",
+   "name": "주식회사 디케이퍼니",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:823810:오톤도",
+   "name": "주식회사 오톤도",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:457880:서진금속",
+   "name": "주식회사 서진금속",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:657810:정우피앤피",
+   "name": "주식회사 정우피앤피",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:779880:파빗",
+   "name": "주식회사 파빗",
+   "score": 82,
+   "change": "same"
+  },
+  {
+   "key": "nps:157880:에스트랜스",
+   "name": "에스트랜스 주식회사",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:292870:피에프프로덕션",
+   "name": "주식회사 피에프프로덕션",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:342810:위더스메디테크",
+   "name": "주식회사위더스메디테크",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:695870:다산테크",
+   "name": "유한회사 다산테크",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:360860:시너윗",
+   "name": "주식회사 시너윗",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:555880:에이치브이에스",
+   "name": "주식회사 에이치브이에스",
+   "score": 82,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:772860:컨피그인텔리전스코리아",
+   "name": "컨피그인텔리전스코리아 주식회사",
+   "score": 81,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:328870:대농구조엔지니어링",
+   "name": "(주)대농구조엔지니어링",
+   "score": 81,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:647860:디코드셀decodecellinc",
+   "name": "주식회사 디코드셀 (DecodeCell Inc.)",
+   "score": 81,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:722810:루티네",
+   "name": "주식회사 루티네",
+   "score": 81,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:852870:그린컴퓨터아카데미광주학원",
+   "name": "(주)그린컴퓨터아카데미광주학원",
+   "score": 81,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:747880:큐리어스코리아디엠씨curiouskoreadmccorp",
+   "name": "큐리어스코리아디엠씨주식회사(Curious Korea DMC Corp.)",
+   "score": 81,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:211869:가온아이",
+   "name": "(주)가온아이",
+   "score": 80,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:891870:제이쓰리랩",
+   "name": "제이쓰리랩 주식회사",
+   "score": 80,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01914205",
+   "name": "에스엠이씨 주식회사",
+   "score": 80,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:451880:홈즈에이아이",
+   "name": "주식회사 홈즈에이아이",
+   "score": 80,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:575880:큐빔솔루션",
+   "name": "주식회사큐빔솔루션",
+   "score": 80,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:439860:무브투",
+   "name": "주식회사무브투",
+   "score": 80,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:620860:메카인텔리",
+   "name": "(주)메카인텔리",
+   "score": 80,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:877870:서티라이프",
+   "name": "주식회사 서티라이프",
+   "score": 80,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:627870:하이퍼이지",
+   "name": "주식회사 하이퍼이지",
+   "score": 80,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:769870:만쥬코리아manjuukoreainc",
+   "name": "만쥬코리아유한회사(MANJUUKOREAInc.)",
+   "score": 80,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:476810:유엠모빌리티",
+   "name": "주식회사 유엠모빌리티",
+   "score": 80,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:784860:에이쓰리",
+   "name": "(주)에이쓰리",
+   "score": 79,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:421870:리프라이즈",
+   "name": "주식회사 리프라이즈",
+   "score": 79,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:376860:두루랩",
+   "name": "두루랩 주식회사",
+   "score": 79,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:675810:솔라라이즈",
+   "name": "솔라라이즈 주식회사",
+   "score": 79,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:807880:패러다임시프트paradigmshiftinc",
+   "name": "주식회사패러다임시프트(ParadigmshiftInc.)",
+   "score": 79,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:380880:레이닷",
+   "name": "주식회사 레이닷",
+   "score": 79,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:436860:스페이스와이",
+   "name": "주식회사스페이스와이",
+   "score": 79,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:447880:팔로우미코스메틱",
+   "name": "팔로우미코스메틱(주)",
+   "score": 79,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:562860:두아즈",
+   "name": "주식회사 두아즈",
+   "score": 79,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:347810:리더인항공",
+   "name": "(주)리더 인 항공",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:768880:이룸",
+   "name": "주식회사 이룸",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:686880:해신선박",
+   "name": "유한회사 해신선박",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:626860:브이레코드vreordcoltd",
+   "name": "주식회사 브이레코드 (VREORD Co. ltd)",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:796860:부스터랩boosterlab",
+   "name": "주식회사부스터랩(BoosterLab)",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:118812:화담이엔티hwadament",
+   "name": "주식회사 화담이엔티((HwaDam ENT)",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:726860:에스비컴퍼니",
+   "name": "주식회사 에스비컴퍼니",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:589860:프로토타이prototiecoltd",
+   "name": "주식회사 프로토타이 (Prototie Co.  Ltd.)",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:798860:트윈티",
+   "name": "주식회사 트윈티",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:648810:에이치솔루션즈",
+   "name": "주식회사 에이치솔루션즈",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:867880:편안",
+   "name": "주식회사편안",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:237810:스트레스오버",
+   "name": "주식회사 스트레스오버",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:421880:콜레봅스",
+   "name": "(주)콜레봅스",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:227812:클로버나인",
+   "name": "클로버나인 주식회사",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:390860:유디youd",
+   "name": "주식회사 유디(YOUD)",
+   "score": 78,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:304870:펠즈",
+   "name": "주식회사 펠즈",
+   "score": 77,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:505811:세계주철영천",
+   "name": "（주）세계주철 영천2공장",
+   "score": 77,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:233860:디엠솔루텍",
+   "name": "주식회사디엠솔루텍",
+   "score": 77,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:382870:리튬코리아서비스",
+   "name": "리튬코리아서비스주식회사",
+   "score": 77,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:389860:이에스에르마나",
+   "name": "이에스 에르마나",
+   "score": 77,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:311870:제이티소프트",
+   "name": "주식회사 제이티소프트",
+   "score": 77,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:595880:에스엔디스플레이",
+   "name": "에스엔디스플레이주식회사",
+   "score": 77,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:899880:하이톡",
+   "name": "(주) 하이톡",
+   "score": 77,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:783880:엔크레더블",
+   "name": "주식회사 엔크레더블",
+   "score": 77,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01895362",
+   "name": "주식회사 케이디에코허브",
+   "score": 77,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:152880:마케마케",
+   "name": "주식회사 마케마케",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:754870:씨이프렙",
+   "name": "주식회사 씨이프렙",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:805860:성민푸드시스템",
+   "name": "주식회사 성민푸드시스템",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:385880:으뜸에프앤비",
+   "name": "(주)으뜸에프앤비",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:630810:주원이엔지",
+   "name": "유한회사 주원이엔지",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:793810:삼우에프디건축사사무소",
+   "name": "주식회사 삼우에프디건축사사무소",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:558880:보배",
+   "name": "보배 농업회사법인 주식회사",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:282870:동신공영",
+   "name": "동신공영주식회사",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:337860:에이치에스세이프티",
+   "name": "에이치에스세이프티 주식회사",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:796860:디자인무디",
+   "name": "디자인무디 주식회사",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:458880:케이피타운",
+   "name": "(주)케이피타운",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:709880:반찬단지플러스",
+   "name": "주식회사 반찬단지플러스",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:597810:호영식품",
+   "name": "주식회사 호영식품",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:486880:태호산업",
+   "name": "유한회사 태호산업",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:587810:신동진",
+   "name": "주식회사 신동진",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:865810:이터널댄스",
+   "name": "주식회사 이터널댄스",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:482870:이도이엔지",
+   "name": "(주)이도이엔지",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:379860:푸드웨이브",
+   "name": "주식회사푸드웨이브",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:242880:에이투디투a2d2inc",
+   "name": "에이투디투 주식회사(A2D2 Inc.)",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:383810:라온발달장애인주간활동센터",
+   "name": "주식회사 라온발달장애인주간활동센터",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:456880:퍼포믹스",
+   "name": "(주)퍼포믹스",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:659880:서동엔지니어링",
+   "name": "(주)서동엔지니어링",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:780860:제이비코퍼레이션",
+   "name": "주식회사 제이비코퍼레이션",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:335810:달링커뮤니케이션",
+   "name": "주식회사 달링커뮤니케이션",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:396860:키네틱옵틱스",
+   "name": "주식회사키네틱옵틱스",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:461810:이에스마리타임",
+   "name": "(주)이에스마리타임",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:547810:디엔디코퍼레이션",
+   "name": "주식회사 디엔디 코퍼레이션",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:571810:감동플러스",
+   "name": "주식회사 감동플러스",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:636860:에이플",
+   "name": "주식회사에이플",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01922091",
+   "name": "(주)에이치엘비",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:160870:대화이엔지",
+   "name": "대화이엔지 주식회사",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:309810:수정엔지니어링",
+   "name": "주식회사 수정엔지니어링",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:383880:케이브웍스",
+   "name": "주식회사 케이브웍스",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:467860:아르콘",
+   "name": "주식회사 아르콘",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:644810:캘리포니아너츠",
+   "name": "(주)캘리포니아너츠",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:803810:백양에프앤비",
+   "name": "주식회사 백양에프앤비",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:819810:리모인터내셔널",
+   "name": "주식회사 리모인터내셔널",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:307815:수라채움",
+   "name": "(주)수라채움",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:313870:티앤티시스템",
+   "name": "주식회사 티앤티시스템",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:780880:한국엘에프피",
+   "name": "주식회사한국엘에프피",
+   "score": 76,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:671860:두온",
+   "name": "주식회사 두온",
+   "score": 75,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:698810:세움회계법인",
+   "name": "세움회계법인",
+   "score": 75,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:174810:아일랜드",
+   "name": "주식회사 아일랜드",
+   "score": 75,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:567860:용축산",
+   "name": "주식회사 용축산",
+   "score": 75,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:493810:플루이즈",
+   "name": "주식회사 플루이즈",
+   "score": 75,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:252870:디에이치케이",
+   "name": "주식회사디에이치케이",
+   "score": 75,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:630860:혁인터내셔널",
+   "name": "(주)혁인터내셔널",
+   "score": 75,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:127866:웨이브메트릭wavemetriccorp",
+   "name": "주식회사 웨이브메트릭 (Wave Metric Corp.)",
+   "score": 75,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:226870:디에잇세븐",
+   "name": "주식회사 디에잇세븐",
+   "score": 75,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:292810:비씨전기",
+   "name": "비씨전기 주식회사",
+   "score": 75,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:665810:주니웰컴퍼니",
+   "name": "주식회사 주니웰컴퍼니",
+   "score": 75,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:860880:바하마",
+   "name": "바하마주식회사",
+   "score": 75,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:277810:케이씨엘그룹",
+   "name": "주식회사 케이씨엘그룹",
+   "score": 75,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:298870:늘찬",
+   "name": "늘찬 영농조합법인",
+   "score": 75,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:319880:스콘에이아이",
+   "name": "스콘에이아이 주식회사",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:741870:와이데스크",
+   "name": "주식회사 와이데스크",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:516810:유에이엠테크",
+   "name": "(주)유에이엠테크",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:546860:카트너",
+   "name": "카트너주식회사",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:504870:계백",
+   "name": "주식회사 계백",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:870880:메인퀘스트",
+   "name": "주식회사 메인퀘스트",
+   "score": 74,
+   "change": "same"
+  },
+  {
+   "key": "nps:655870:새팜",
+   "name": "(주)새팜",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:673880:패링스",
+   "name": "주식회사 패링스",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:738860:아르토",
+   "name": "주식회사 아르토",
+   "score": 74,
+   "change": "same"
+  },
+  {
+   "key": "nps:240810:토프모빌리티",
+   "name": "주식회사토프모빌리티",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:661880:에버블랙",
+   "name": "(주)에버블랙",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:222813:마고",
+   "name": "주식회사마고",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:632880:대범투자자문",
+   "name": "주식회사 대범투자자문",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:710810:소다프로덕션",
+   "name": "주식회사 소다프로덕션",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:116817:바이언스",
+   "name": "주식회사 바이언스",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:620860:비욘드로보틱스",
+   "name": "주식회사비욘드로보틱스",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:855860:큐스템qstemcoltd",
+   "name": "주식회사 큐스템(Q stem Co. Ltd.)",
+   "score": 74,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:170870:상상력집단",
+   "name": "주식회사상상력집단",
+   "score": 73,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:579870:클로토",
+   "name": "주식회사 클로토",
+   "score": 73,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:587860:아쿠아마스터코리아",
+   "name": "주식회사아쿠아마스터코리아",
+   "score": 73,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:797870:퓨어스",
+   "name": "퓨어스 주식회사",
+   "score": 73,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:637860:에스티빌더",
+   "name": "주식회사 에스티빌더",
+   "score": 73,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:435860:테크노노바",
+   "name": "(주)테크노노바",
+   "score": 73,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:466810:스테리",
+   "name": "주식회사 스테리",
+   "score": 73,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:853880:아이러브",
+   "name": "주식회사아이러브",
+   "score": 73,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:857880:인프메딕스",
+   "name": "인프메딕스 주식회사",
+   "score": 73,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:304870:이닛컴퍼니",
+   "name": "이닛컴퍼니주식회사",
+   "score": 72,
+   "change": "same"
+  },
+  {
+   "key": "nps:366880:셀렉티카",
+   "name": "주식회사 셀렉티카",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:480810:스킨서울랩skinseoullab",
+   "name": "주식회사 스킨서울랩(Skinseoul Lab)",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:328880:오믹스에이아이",
+   "name": "주식회사 오믹스에이아이",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:216880:테라시스템",
+   "name": "(주)테라시스템",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:547860:타스",
+   "name": "주식회사타스",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:795860:김영에프엔비",
+   "name": "주식회사김영에프엔비",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:635810:진성타워",
+   "name": "(주)진성타워",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:653860:다은에프앤비",
+   "name": "주식회사 다은에프앤비",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:766880:에스티머티리얼즈",
+   "name": "주식회사 에스티머티리얼즈",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:812860:동의명가",
+   "name": "동의명가주식회사",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:634880:나우디앤아이",
+   "name": "주식회사 나우디앤아이",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:353810:피케이솔루션",
+   "name": "(주)피케이솔루션",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:529870:메이퍼런스",
+   "name": "주식회사메이퍼런스",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:645870:대신국제특송",
+   "name": "주식회사대신국제특송",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:732860:에너지노",
+   "name": "(주)에너지노",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:775870:피플솔루션",
+   "name": "주식회사피플솔루션",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:464870:가온누리이엔씨",
+   "name": "주식회사 가온누리이엔씨",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:772860:그레이핍플",
+   "name": "주식회사그레이핍플",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:361810:다잘",
+   "name": "주식회사 다잘",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:598860:브런치킹스",
+   "name": "주식회사브런치킹스",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:816880:마중산업",
+   "name": "마중산업주식회사",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:888880:엘핌스",
+   "name": "주식회사엘핌스",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:293870:탑플랜",
+   "name": "주식회사 탑플랜",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:405811:모비벅스",
+   "name": "주식회사 모비벅스",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:868860:오근내9닭갈비",
+   "name": "주식회사 오근내9닭갈비",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:416860:아이앤비아이티",
+   "name": "주식회사 아이앤비아이티",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:758870:노크랩",
+   "name": "주식회사 노크랩",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:772880:카운트다운에이아이",
+   "name": "주식회사 카운트다운에이아이",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01918955",
+   "name": "이도밸류평택 주식회사",
+   "score": 72,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:706880:톡플",
+   "name": "(주)톡플",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:880810:정남미그룹",
+   "name": "농업회사법인주식회사정남미그룹",
+   "score": 71,
+   "change": "same"
+  },
+  {
+   "key": "nps:298870:주아테크",
+   "name": "주아테크 주식회사",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:187810:서건푸드",
+   "name": "주식회사 서건푸드",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:294810:리즈미",
+   "name": "주식회사리즈미",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:403860:태용산업",
+   "name": "(주)태용산업",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:647810:케이앤씨어레이",
+   "name": "주식회사 케이앤씨어레이",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:288860:굿모닝투어",
+   "name": "주식회사 굿모닝투어",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:211885:엠케이프로모션경복궁",
+   "name": "(주)엠케이프로모션 경복궁",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:252860:차닥터남모터스",
+   "name": "차닥터남모터스주식회사",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:253880:에스와이파트너",
+   "name": "(주)에스와이파트너",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:419870:실",
+   "name": "주식회사 실",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:518870:선유산업",
+   "name": "(유)선유산업",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:315870:코이스토리",
+   "name": "주식회사코이스토리",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:630870:윤토투어",
+   "name": "윤토투어 주식회사",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:797860:서광에스텍",
+   "name": "주식회사서광에스텍",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:312867:꽃누리들밥",
+   "name": "주식회사꽃누리들밥",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:544880:리안소프트",
+   "name": "리안소프트 주식회사",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:422810:에스글로벌리테일",
+   "name": "(주) 에스글로벌리테일",
+   "score": 71,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:302813:한길일렉트릭",
+   "name": "주식회사 한길일렉트릭",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:375870:마테오에이아이스튜디오",
+   "name": "주식회사 마테오에이아이스튜디오",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:711810:머스트케이mustk",
+   "name": "주식회사 머스트케이(MUST-K)",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:739880:킴테크닉스",
+   "name": "주식회사 킴테크닉스",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:109870:퍼스트플레이스",
+   "name": "(주)퍼스트플레이스",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:234860:끼니",
+   "name": "(주)끼니",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:553880:에이블러",
+   "name": "주식회사 에이블러",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:180810:드라마시대",
+   "name": "주식회사 드라마시대",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:101880:지케이마린",
+   "name": "주식회사지케이마린",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:264870:우주글로벌",
+   "name": "주식회사 우주글로벌",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:472870:에시르",
+   "name": "(주)에시르",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:670860:그린팜",
+   "name": "농업회사법인 그린팜 주식회사",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:422880:안녕푸드컴퍼니",
+   "name": "주식회사 안녕푸드컴퍼니",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:557860:멕스텍",
+   "name": "주식회사 멕스텍",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:684860:리월드",
+   "name": "리월드 주식회사",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:788880:인천글로벌풀필먼트센터",
+   "name": "인천글로벌풀필먼트센터 주식회사",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:778860:모듈스퀘어",
+   "name": "주식회사 모듈스퀘어",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:421870:성산솔루션즈",
+   "name": "주식회사 성산솔루션즈",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:435820:온사랑발달장애인주간활동서비스센터",
+   "name": "온사랑발달장애인주간활동서비스센터",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:195880:키로직스",
+   "name": "주식회사 키로직스",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:310860:리그",
+   "name": "주식회사 리그",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:208870:펫바이탈랩petvitallabcoltd",
+   "name": "주식회사 펫바이탈랩 (Pet Vital Lab Co.  Ltd.)",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:289880:호암",
+   "name": "주식회사 호암",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:384870:제이제이메디텍",
+   "name": "주식회사 제이제이메디텍",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:720880:다올엔터테인먼트",
+   "name": "주식회사 다올엔터테인먼트",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:782810:한국안전성능점검",
+   "name": "한국안전성능점검 (주)",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:646880:대광모터스",
+   "name": "대광모터스 주식회사",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:650810:제이든코퍼레이션",
+   "name": "주식회사 제이든코퍼레이션",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:727860:펫스테이션",
+   "name": "(주)펫스테이션",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:836880:에이치오피",
+   "name": "주식회사 에이치오피",
+   "score": 70,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:359880:디아이기업",
+   "name": "주식회사 디아이기업",
+   "score": 69,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:569810:팜브릿지",
+   "name": "농업회사법인 팜브릿지 주식회사",
+   "score": 69,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:875860:디코나이",
+   "name": "(주)디코나이",
+   "score": 69,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:109865:효명",
+   "name": "주식회사효명",
+   "score": 69,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:686810:씨투랩",
+   "name": "(주) 씨투랩",
+   "score": 68,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:881880:웰던프로덕트",
+   "name": "주식회사 웰던프로덕트",
+   "score": 68,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:288860:이에스지패션esgfashioncoltd",
+   "name": "주식회사 이에스지패션(ESG FASHION Co. Ltd.)",
+   "score": 68,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:320810:아로코",
+   "name": "(주) 아로코",
+   "score": 68,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:870810:소다라이브",
+   "name": "주식회사 소다라이브",
+   "score": 68,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:507870:뉴마크코리아",
+   "name": "뉴마크코리아 유한회사",
+   "score": 67,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:533810:커먼즈",
+   "name": "커먼즈주식회사",
+   "score": 67,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:834810:클라우디아",
+   "name": "주식회사 클라우디아",
+   "score": 67,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:767870:네오코퍼레이션코리아",
+   "name": "네오코퍼레이션코리아 주식회사",
+   "score": 67,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:125863:줄와트코리아joulwattkoreacoltd",
+   "name": "줄와트코리아 주식회사(JOULWATT KOREA CO.  LTD)",
+   "score": 67,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01963414",
+   "name": "(주)강릉동원약품",
+   "score": 67,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:307870:엔플러스랩",
+   "name": "주식회사 엔플러스랩",
+   "score": 67,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:197870:챙기고",
+   "name": "주식회사챙기고",
+   "score": 66,
+   "change": "same"
+  },
+  {
+   "key": "nps:805810:친환경그룹백아",
+   "name": "친환경그룹백아 주식회사",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:401860:윈테크",
+   "name": "주식회사 윈테크",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:499860:뉴럴디",
+   "name": "주식회사뉴럴디",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:301870:어반",
+   "name": "주식회사어반",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:348870:에이엔비엔지니어링",
+   "name": "주식회사에이엔비엔지니어링",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:486860:휴림",
+   "name": "(주)휴림",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:372810:더원에프앤디",
+   "name": "주식회사 더원에프앤디",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:772820:이엔의원",
+   "name": "이엔의원",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:330810:휴먼위드원",
+   "name": "주식회사 휴먼위드원",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:304812:희망그린청소년발달장애인방과후활동센터",
+   "name": "희망그린청소년발달장애인방과후활동센터",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:333860:데이터투에너지",
+   "name": "주식회사 데이터투에너지",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:455810:러브정푸드",
+   "name": "주식회사러브정푸드",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:882810:케이티보안",
+   "name": "주식회사 케이티보안",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:611813:채움에이전시",
+   "name": "주식회사 채움에이전시",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:109880:만금이엔지",
+   "name": "주식회사만금이엔지",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:162870:파라마운트스포츠",
+   "name": "주식회사 파라마운트스포츠",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:213880:퍼뮤니티furmunitycorp",
+   "name": "주식회사 퍼뮤니티 (Furmunity Corp.)",
+   "score": 66,
+   "change": "same"
+  },
+  {
+   "key": "nps:238870:네츄럴이엑스",
+   "name": "주식회사네츄럴이엑스",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:387880:무고레에프앤비",
+   "name": "주식회사무고레에프앤비",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:506860:다온씨엔씨cnc",
+   "name": "(유)다온씨엔씨(CNC)",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:522870:케이브로컴퍼니",
+   "name": "(주)케이브로컴퍼니",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:531870:옥구촌한우",
+   "name": "주식회사옥구촌한우",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:546860:알케이그룹본사",
+   "name": "주식회사알케이그룹(본사)",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:130870:대원당",
+   "name": "주식회사대원당",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:271870:진보종합건설",
+   "name": "진보종합건설 주식회사",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:376810:중산에이치엠",
+   "name": "중산에이치엠주식회사",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:608880:온정돈까스",
+   "name": "주식회사 온정돈까스",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:628880:어반",
+   "name": "주식회사 어반",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:657810:성호테크",
+   "name": "주식회사 성호테크",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:697880:이메디컴",
+   "name": "주식회사 이메디컴",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:803870:엘디지테크",
+   "name": "엘디지테크주식회사",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:394870:플래시백그라운드",
+   "name": "주식회사 플래시백그라운드",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:587860:빛일렉트릭",
+   "name": "(주)빛일렉트릭",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:849880:대흥푸드",
+   "name": "주식회사대흥푸드",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:104866:에이에스비철",
+   "name": "주식회사에이에스비철",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:148810:넥스트베이비",
+   "name": "(주)넥스트베이비",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:236810:플랜비",
+   "name": "주식회사플랜비",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:309860:에프에이건축사사무소",
+   "name": "주식회사 에프에이건축사사무소",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:836860:혁신개발",
+   "name": "주식회사 혁신개발",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:849810:아이앤에스",
+   "name": "주식회사아이앤에스",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:874860:레이틀리92",
+   "name": "주식회사레이틀리92",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:381880:스트릿유니버스",
+   "name": "주식회사스트릿유니버스",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:409870:두리로지스",
+   "name": "주식회사두리로지스",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:457880:카이랩스",
+   "name": "카이랩스 주식회사",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:521810:참참바이오",
+   "name": "참참바이오 주식회사",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:668870:판테온인터내셔널",
+   "name": "주식회사 판테온인터내셔널",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:756860:프레벨롱",
+   "name": "주식회사 프레벨롱",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:824880:루나앤솔",
+   "name": "주식회사 루나앤솔",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:838880:준원엔지니어링",
+   "name": "주식회사 준원엔지니어링",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:878860:로슬러",
+   "name": "주식회사로슬러",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:886870:미준솔루션",
+   "name": "주식회사미준솔루션",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:198880:공감에이치엘매니지먼트",
+   "name": "(주)공감에이치엘 매니지먼트",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:222860:레드애플컴퍼니",
+   "name": "(주)레드애플컴퍼니",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:293870:생과방",
+   "name": "(주)생과방",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:448810:덕수산업",
+   "name": "덕수산업 주식회사",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:705860:복만루",
+   "name": "(주)복만루",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:708880:새톱",
+   "name": "주식회사새톱",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:713870:피에이피코퍼레이션papcorporation",
+   "name": "주식회사피에이피코퍼레이션(PAPCORPORATION)",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:718870:그리코",
+   "name": "그리코 주식회사",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:739810:일맥나노시스템즈",
+   "name": "주식회사 일맥나노시스템즈",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:823860:와이즈씨앤아이",
+   "name": "주식회사 와이즈씨앤아이",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:851870:더씨엘",
+   "name": "더씨엘 주식회사",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:656810:조벡스",
+   "name": "주식회사 조벡스",
+   "score": 66,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:296860:브릿지컴퍼니",
+   "name": "주식회사브릿지컴퍼니",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:307880:혜담",
+   "name": "주식회사 혜담",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:696810:에이더엑스",
+   "name": "주식회사에이더엑스",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:167880:이상컴퍼니",
+   "name": "주식회사이상컴퍼니",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:404880:유승테크",
+   "name": "주식회사 유승테크",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:446870:에스에스엠",
+   "name": "주식회사 에스에스엠",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:868860:더한우플러스",
+   "name": "(주)더한우플러스",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:173810:태동에너지",
+   "name": "(주)태동에너지",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:331870:혼신",
+   "name": "주식회사 혼신",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:373810:킨도프",
+   "name": "킨도프주식회사",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:564880:에이에이씨헬스케어",
+   "name": "주식회사 에이에이씨헬스케어",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:247880:에이코퍼레이션",
+   "name": "주식회사 에이코퍼레이션",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:207816:비에스씨",
+   "name": "주식회사비에스씨",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:883880:플러피팔레트",
+   "name": "주식회사 플러피팔레트",
+   "score": 65,
+   "change": "same"
+  },
+  {
+   "key": "nps:184810:온맘",
+   "name": "주식회사 온맘",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:175870:에스에이치바이오",
+   "name": "주식회사 에스에이치바이오",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:574810:목포포트서비스",
+   "name": "유한회사 목포포트서비스",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:507860:인세라솔루션incerasolutioncoltd",
+   "name": "주식회사인세라솔루션(InceraSolutionCo. Ltd.)",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:558810:비아이티",
+   "name": "주식회사비아이티",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:606870:빅브라운",
+   "name": "빅브라운 주식회사",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:626860:오토닉스랩autonixlabcoltd",
+   "name": "주식회사 오토닉스랩(Autonix lab Co.  Ltd.)",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:252870:에이앤픽aandpickcoltd",
+   "name": "주식회사 에이앤픽(A AND PICK Co.  Ltd.)",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:199870:엠에스인터내셔널",
+   "name": "(주)엠에스인터내셔널",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:626880:건하이앤지",
+   "name": "주식회사 건하이앤지",
+   "score": 65,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:844880:굿디자인미술학원",
+   "name": "유한회사 굿디자인미술학원",
+   "score": 65,
+   "change": "new"
+  },
+  {
+   "key": "nps:738810:제이알케이비젼",
+   "name": "(주)제이알케이비젼",
+   "score": 65,
+   "change": "new"
+  },
+  {
+   "key": "dart:01911457",
+   "name": "한국샤먼텅스텐금속재료 주식회사",
+   "score": 65,
+   "change": "new"
+  },
+  {
+   "key": "nps:427860:엠아이케이테크",
+   "name": "(주)엠아이케이테크",
+   "score": 64,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:152880:업클로스",
+   "name": "주식회사 업클로스",
+   "score": 64,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:638860:백션코리아",
+   "name": "주식회사 백션코리아",
+   "score": 64,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:432860:야자수",
+   "name": "주식회사 야자수",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "nps:131870:헬프유",
+   "name": "주식회사 헬프유",
+   "score": 64,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:176810:머스트리",
+   "name": "주식회사 머스트리",
+   "score": 64,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:333870:스플릿인베스트",
+   "name": "주식회사스플릿인베스트",
+   "score": 64,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:180810:유안",
+   "name": "주식회사 유안",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "nps:243810:브리즈서울",
+   "name": "주식회사 브리즈서울",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "nps:381880:더에잇이엔티",
+   "name": "더에잇이엔티",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "nps:401870:지알엔grn",
+   "name": "주식회사지알엔(GRN)",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "nps:666810:세라니토",
+   "name": "주식회사 세라니토",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "nps:377860:하이버스",
+   "name": "주식회사하이버스",
+   "score": 64,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:676860:아침해파이낸셜대부",
+   "name": "(주)아침해파이낸셜대부",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "nps:748870:유영인더스트리",
+   "name": "(주)유영인더스트리",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "nps:853810:모두오에스",
+   "name": "(주)모두오에스",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "nps:875810:유니원",
+   "name": "주식회사유니원",
+   "score": 64,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:258870:넥스트테크",
+   "name": "주식회사 넥스트 테크",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "nps:310860:콴티파이인큐베이터quantifyincubatorcorp",
+   "name": "콴티파이인큐베이터 주식회사 (Quantify Incubator Corp.)",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "nps:742860:보승에프앤비",
+   "name": "주식회사 보승에프앤비",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "nps:873860:가원",
+   "name": "주식회사 가원",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "dart:01902185",
+   "name": "주식회사 다산모바일",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "dart:01905465",
+   "name": "(주)엘에프메니지먼트",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "dart:01943137",
+   "name": "대성라임켐주식회사",
+   "score": 64,
+   "change": "new"
+  },
+  {
+   "key": "nps:706810:티엠씨솔루션즈",
+   "name": "주식회사 티엠씨솔루션즈",
+   "score": 63,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:513880:그린에이아이",
+   "name": "주식회사 그린에이아이",
+   "score": 63,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:872870:그리너랩",
+   "name": "주식회사 그리너랩",
+   "score": 63,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:274870:브레인웍스",
+   "name": "브레인웍스 주식회사",
+   "score": 63,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:751810:지엘데이터",
+   "name": "주식회사 지엘데이터",
+   "score": 63,
+   "change": "new"
+  },
+  {
+   "key": "nps:318870:모스포츠mosportscoltd",
+   "name": "모스포츠 주식회사(Mo Sports Co.  Ltd.)",
+   "score": 63,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01917187",
+   "name": "주식회사 삼화에프앤디",
+   "score": 63,
+   "change": "new"
+  },
+  {
+   "key": "nps:221813:하이워킹부여군관제용역",
+   "name": "(주)하이워킹-부여군관제용역",
+   "score": 63,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:428860:샤니코리아",
+   "name": "샤니코리아유한회사",
+   "score": 62,
+   "change": "new"
+  },
+  {
+   "key": "nps:654810:스위트앤데이터",
+   "name": "주식회사스위트앤데이터",
+   "score": 62,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:825880:상락이앤씨",
+   "name": "주식회사상락이앤씨",
+   "score": 62,
+   "change": "new"
+  },
+  {
+   "key": "nps:624860:해둘이",
+   "name": "주식회사해둘이",
+   "score": 62,
+   "change": "new"
+  },
+  {
+   "key": "nps:576860:코스앨리",
+   "name": "코스앨리",
+   "score": 62,
+   "change": "new"
+  },
+  {
+   "key": "nps:102870:자이테크",
+   "name": "주식회사자이테크",
+   "score": 62,
+   "change": "new"
+  },
+  {
+   "key": "nps:524860:에스에스모터스",
+   "name": "에스에스모터스 주식회사",
+   "score": 62,
+   "change": "new"
+  },
+  {
+   "key": "nps:759880:바름테크놀로지",
+   "name": "주식회사 바름테크놀로지",
+   "score": 62,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:368870:유에스폴리텍",
+   "name": "주식회사 유에스폴리텍",
+   "score": 62,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:826880:신성에프에이",
+   "name": "신성에프에이주식회사",
+   "score": 62,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:673810:프롬디",
+   "name": "(주)프롬디",
+   "score": 62,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:228810:에스크잇모어",
+   "name": "주식회사 에스크잇모어",
+   "score": 62,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:282860:에스와이플랜트",
+   "name": "주식회사 에스와이플랜트",
+   "score": 62,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:896810:한결엔에스",
+   "name": "주식회사 한결엔에스",
+   "score": 62,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:554870:아진이노텍",
+   "name": "주식회사 아진이노텍",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:723880:웰시트리",
+   "name": "주식회사 웰시트리",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:892870:블리스블랑",
+   "name": "주식회사 블리스블랑",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:873880:젠케이위례genkwiryellc",
+   "name": "젠케이위례 유한회사(Gen K Wirye LLC.)",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:871870:디알티",
+   "name": "주식회사 디알티",
+   "score": 61,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:248880:봄날의꽃처럼",
+   "name": "주식회사 봄날의꽃처럼",
+   "score": 61,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:556880:비앤브이솔루션",
+   "name": "비앤브이솔루션주식회사",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:199860:신우전설",
+   "name": "주식회사 신우전설",
+   "score": 61,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:228860:체스쇼파",
+   "name": "주식회사체스쇼파",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:655880:만풍온라인사업",
+   "name": "(주)만풍-온라인사업",
+   "score": 61,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:669860:에스티엑스에코",
+   "name": "에스티엑스에코 주식회사",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:155810:연수에프엔씨",
+   "name": "주식회사연수에프엔씨",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:326810:해시태그이엔엠hashtagenminc",
+   "name": "주식회사 해시태그이엔엠(HASHTAG ENM INC)",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:784870:더스퀘어이엔앰",
+   "name": "주식회사 더스퀘어이엔앰",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:835870:디오스가구",
+   "name": "주식회사디오스가구",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:149870:차쿠",
+   "name": "주식회사 차쿠",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:425880:리마엔터테인먼트",
+   "name": "주식회사리마엔터테인먼트",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:505818:캔바코리아",
+   "name": "캔바코리아 유한회사",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:693810:월드익스메탈",
+   "name": "월드익스메탈주식회사",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:562860:제이시스jsyscoltd",
+   "name": "주식회사 제이시스(J-SYS Co.  Ltd.)",
+   "score": 61,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:882860:팀리부뜨선행기술연구소",
+   "name": "주식회사팀리부뜨-선행기술연구소",
+   "score": 61,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:138860:다우",
+   "name": "주식회사 다우",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "dart:01909948",
+   "name": "주식회사 엘아이아이씨엠",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "dart:01897573",
+   "name": "아산하이테크복합물류 주식회사",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "dart:01949007",
+   "name": "주식회사 아주",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:416828:천광원",
+   "name": "천광원",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:633870:엔토entocoltd",
+   "name": "주식회사 엔토 (ENTO Co.  Ltd.)",
+   "score": 61,
+   "change": "new"
+  },
+  {
+   "key": "nps:618812:영민산업",
+   "name": "주식회사 영민산업",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:569810:디더블유지인터내셔널",
+   "name": "주식회사 디더블유지인터내셔널",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:175810:명인푸드",
+   "name": "명인푸드주식회사",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:229860:케이티엘전기",
+   "name": "주식회사 케이티엘전기",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:298810:위드미트",
+   "name": "(주)위드미트",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:272870:한국리유즈시스템krs",
+   "name": "주식회사한국리유즈시스템(KRS)",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:850880:자연산업",
+   "name": "주식회사 자연산업",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:147810:퍼스트액터스",
+   "name": "주식회사퍼스트액터스",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:749870:한국귀금속보석",
+   "name": "주식회사 한국귀금속보석",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:566870:둠둠",
+   "name": "둠둠 주식회사",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:685810:굿잡",
+   "name": "주식회사 굿잡",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:558870:여수축산유통",
+   "name": "(주)여수축산유통",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:250860:더마루트",
+   "name": "주식회사더마루트",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:768870:에이치엘텍",
+   "name": "주식회사 에이치엘텍",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:163870:패스트플러스",
+   "name": "주식회사 패스트플러스",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:403828:한양수자인그라시엘",
+   "name": "한양수자인 그라시엘",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:653880:에이티씨",
+   "name": "주식회사 에이티씨",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:134816:석경에이티",
+   "name": "(주)석경에이티 3공장",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:157860:알리코",
+   "name": "(주)알리코",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:411860:에스온솔루션",
+   "name": "주식회사 에스온솔루션",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:564880:플랜하이",
+   "name": "주식회사 플랜하이",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:579810:티에스씨푸드",
+   "name": "(주)티에스씨푸드",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:119821:대전서포터즈업",
+   "name": "사단법인대전서포터즈업",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:561870:크래킹커피",
+   "name": "주식회사 크래킹커피",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:840870:성도기업",
+   "name": "성도기업 주식회사",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:155870:핀치하우스",
+   "name": "주식회사핀치하우스",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:313813:모던",
+   "name": "주식회사 모던 농업회사법인",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:370810:미트코어",
+   "name": "(주)미트코어",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:790870:금빛이엔지",
+   "name": "주식회사금빛이엔지",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:209860:제이비케이",
+   "name": "주식회사제이비케이",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:343870:디에스건설안전",
+   "name": "주식회사 디에스건설안전",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:366880:더파마",
+   "name": "주식회사더파마",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:385860:에스프로넥스트",
+   "name": "주식회사 에스프로넥스트",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:255810:정담",
+   "name": "농업회사법인 정담 주식회사",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:555880:태원이앤씨",
+   "name": "주식회사태원이앤씨",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:778870:청수아헬스케어",
+   "name": "주식회사 청수아헬스케어",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:810880:언디파이언스undefiance",
+   "name": "주식회사 언디파이언스(Undefiance)",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:136813:케이씨글로벌",
+   "name": "케이씨글로벌 주식회사",
+   "score": 60,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:147880:갓브레이브",
+   "name": "주식회사갓브레이브",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:337810:홍성솔바람테마파크",
+   "name": "농업회사법인홍성솔바람테마파크주식회사",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:397860:매니저스칼렛",
+   "name": "주식회사 매니저스칼렛",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:456860:에이치티솔루션",
+   "name": "(주)에이치티솔루션",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:523870:이에스엔지니어링",
+   "name": "주식회사 이에스엔지니어링",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:551810:준엔지니어링",
+   "name": "주식회사준엔지니어링",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:568870:오앤유페이먼츠",
+   "name": "주식회사오앤유페이먼츠",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:577870:화담애",
+   "name": "주식회사 화담애",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:619810:해마푸드",
+   "name": "주식회사해마푸드",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:740860:하이컨설팅네트웍스",
+   "name": "(주)하이컨설팅네트웍스",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:789870:넥스테크그룹",
+   "name": "(주)넥스테크그룹",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:559880:대명피씨",
+   "name": "주식회사대명피씨",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:568810:금요일교육원",
+   "name": "주식회사 금요일교육원",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:580870:리에종드로렌",
+   "name": "주식회사 리에종드로렌",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:605870:트러스컴퍼니",
+   "name": "주식회사 트러스컴퍼니",
+   "score": 60,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:621870:지어드림",
+   "name": "주식회사 지어드림",
+   "score": 60,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:642810:대성기업",
+   "name": "주식회사 대성기업",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:661810:딥리뉴어블스deeprenewablescoltd",
+   "name": "딥리뉴어블스 주식회사 (Deep Renewables Co.  Ltd.)",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:399880:마스터키건축사사무소",
+   "name": "주식회사마스터키건축사사무소",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "dart:01908505",
+   "name": "그린월드산업(주)",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "dart:01946471",
+   "name": "주식회사 한독헬스케어",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "dart:01920491",
+   "name": "주식회사 명성이앤티",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:323810:클라우스디엑스",
+   "name": "클라우스디엑스",
+   "score": 60,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:576860:티냅스",
+   "name": "주식회사 티냅스",
+   "score": 60,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:709870:와트니",
+   "name": "주식회사 와트니",
+   "score": 60,
+   "change": "same"
+  },
+  {
+   "key": "nps:714880:엠비산업",
+   "name": "주식회사 엠비산업",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:745830:국회기록원",
+   "name": "국회기록원",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:870860:빅밸리",
+   "name": "주식회사빅밸리",
+   "score": 60,
+   "change": "new"
+  },
+  {
+   "key": "nps:104880:제주소울",
+   "name": "주식회사 제주소울",
+   "score": 59,
+   "change": "new"
+  },
+  {
+   "key": "nps:308860:헤라음",
+   "name": "주식회사헤라음",
+   "score": 59,
+   "change": "new"
+  },
+  {
+   "key": "nps:102880:크래닉스코리아",
+   "name": "크래닉스코리아 주식회사",
+   "score": 59,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:451860:유로핀즈이에이지머티리얼즈사이언스코리아",
+   "name": "유로핀즈이에이지머티리얼즈사이언스코리아유한회사",
+   "score": 59,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:435870:푸드의비서",
+   "name": "푸드의비서 주식회사",
+   "score": 59,
+   "change": "new"
+  },
+  {
+   "key": "nps:795870:플레이힛",
+   "name": "주식회사 플레이힛",
+   "score": 59,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:326810:위드닥터스",
+   "name": "(주)위드닥터스",
+   "score": 59,
+   "change": "new"
+  },
+  {
+   "key": "nps:875870:비전교육아이엠쌤",
+   "name": "주식회사 비전교육아이엠쌤",
+   "score": 59,
+   "change": "new"
+  },
+  {
+   "key": "nps:612860:케이윈드솔루션",
+   "name": "주식회사 케이윈드솔루션",
+   "score": 59,
+   "change": "new"
+  },
+  {
+   "key": "dart:01903537",
+   "name": "청목해운(주)",
+   "score": 59,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01914296",
+   "name": "오에이치엠씨(주)",
+   "score": 59,
+   "change": "new"
+  },
+  {
+   "key": "nps:131880:조이토이joytoy",
+   "name": "주식회사 조이토이(JOYTOY)",
+   "score": 59,
+   "change": "same"
+  },
+  {
+   "key": "nps:270880:탠덤스튜디오",
+   "name": "주식회사 탠덤스튜디오",
+   "score": 59,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:439870:액슬레이터axlratorcoltd",
+   "name": "주식회사 액슬레이터(AXLRator Co.  Ltd.)",
+   "score": 59,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:737880:리보디스rebodisinc",
+   "name": "주식회사 리보디스 (Rebodis Inc.)",
+   "score": 59,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:519810:엘케이플랜트",
+   "name": "주식회사엘케이플랜트",
+   "score": 58,
+   "change": "new"
+  },
+  {
+   "key": "nps:576860:이콘테스트",
+   "name": "(주)이콘테스트",
+   "score": 58,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:582810:에프씨에스",
+   "name": "주식회사 에프씨에스",
+   "score": 58,
+   "change": "new"
+  },
+  {
+   "key": "nps:316880:효정이엔씨",
+   "name": "주식회사 효정이엔씨",
+   "score": 58,
+   "change": "new"
+  },
+  {
+   "key": "nps:316860:이씨엠바이오랩",
+   "name": "주식회사이씨엠바이오랩",
+   "score": 58,
+   "change": "new"
+  },
+  {
+   "key": "nps:426880:에이치엠항공해운",
+   "name": "주식회사 에이치엠항공해운",
+   "score": 58,
+   "change": "new"
+  },
+  {
+   "key": "nps:632810:드래곤네트웍스",
+   "name": "주식회사드래곤네트웍스",
+   "score": 58,
+   "change": "new"
+  },
+  {
+   "key": "nps:361810:장형지피",
+   "name": "주식회사 장형지피",
+   "score": 58,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:232870:퐁",
+   "name": "주식회사 퐁",
+   "score": 57,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:589810:서우에이치알",
+   "name": "주식회사서우에이치알",
+   "score": 57,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:384810:아카이버스",
+   "name": "(주)아카이버스",
+   "score": 57,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:102814:라운드식스스튜디오",
+   "name": "주식회사 라운드식스스튜디오",
+   "score": 57,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:333870:오늘의집시공",
+   "name": "주식회사 오늘의집시공",
+   "score": 57,
+   "change": "new"
+  },
+  {
+   "key": "nps:570870:원터치",
+   "name": "주식회사 원터치",
+   "score": 57,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:574880:디유지피닉스",
+   "name": "주식회사 디유지피닉스",
+   "score": 57,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01928369",
+   "name": "주식회사 아인에이치엠",
+   "score": 57,
+   "change": "new"
+  },
+  {
+   "key": "nps:713870:지비피에스",
+   "name": "(주)지비피에스",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:517870:유케이코리아",
+   "name": "주식회사 유케이코리아",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:693880:시민환경",
+   "name": "시민환경주식회사",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:563870:크레르",
+   "name": "주식회사크레르",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:673880:국밥생각",
+   "name": "주식회사국밥생각",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:173880:라포케어",
+   "name": "주식회사라포케어",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:874880:더감동",
+   "name": "주식회사더감동",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:173810:신성어패럴",
+   "name": "(주)신성어패럴",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:234880:슬라바코리아",
+   "name": "주식회사슬라바코리아",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:663860:에코리뉴",
+   "name": "에코리뉴주식회사",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:330880:포에버베네핏",
+   "name": "주식회사포에버베네핏",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:409865:넥스젠",
+   "name": "주식회사 넥스젠",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:761860:상장케미칼",
+   "name": "주식회사 상장케미칼",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:305811:띠울산업개발",
+   "name": "띠울산업개발합자회사/띠울볼링센터",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:558820:사회적느루걸음",
+   "name": "사회적협동조합 느루걸음",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:703810:슈퍼포우",
+   "name": "주식회사슈퍼포우",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:424810:시에리텍",
+   "name": "주식회사 시에리텍",
+   "score": 56,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:165810:하이브마인드",
+   "name": "주식회사하이브마인드",
+   "score": 56,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:676810:마이메타",
+   "name": "주식회사마이메타",
+   "score": 56,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:273860:렌트25",
+   "name": "렌트25 주식회사",
+   "score": 56,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:374810:메타비즈디자인",
+   "name": "주식회사메타비즈디자인",
+   "score": 56,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01908444",
+   "name": "에프이브이에테르노 주식회사",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:257870:포트넥스",
+   "name": "주식회사 포트넥스",
+   "score": 56,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:663810:푸른기술플러스",
+   "name": "주식회사 푸른기술플러스",
+   "score": 56,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:856810:옴니디앤씨",
+   "name": "주식회사 옴니디앤씨",
+   "score": 56,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:876860:오토마인드",
+   "name": "주식회사 오토마인드",
+   "score": 56,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01927874",
+   "name": "주식회사 오에이엔터테인먼트",
+   "score": 56,
+   "change": "new"
+  },
+  {
+   "key": "nps:376860:다온로지스",
+   "name": "주식회사다온로지스",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:714880:선향연구소",
+   "name": "선향연구소",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:452810:선우",
+   "name": "주식회사선우",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:468880:단심에프앤비",
+   "name": "(주)단심에프앤비",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:304880:샤이닝라이언",
+   "name": "주식회사 샤이닝라이언",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:625810:플레이월드",
+   "name": "주식회사 플레이월드",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:407860:시울산업",
+   "name": "주식회사 시울산업",
+   "score": 55,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:456880:하이뷰티hybeautycoltd",
+   "name": "주식회사 하이뷰티 (HYBEAUTY Co.  Ltd.)",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:150810:인재",
+   "name": "주식회사 인재",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:361880:클라쓰",
+   "name": "주식회사클라쓰",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:459860:더유로피언",
+   "name": "주식회사더유로피언",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:592870:스시이안",
+   "name": "주식회사스시이안",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:556870:대교하이텍",
+   "name": "주식회사 대교하이텍",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:699810:비에스항공해운",
+   "name": "주식회사 비에스항공해운",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:808880:쿰다",
+   "name": "주식회사 쿰다",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:228810:우니도",
+   "name": "(주) 우니도",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:757810:구도플래닝",
+   "name": "주식회사구도플래닝",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:167860:더효림",
+   "name": "주식회사 더효림",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:170810:오트란코리아",
+   "name": "주식회사 오트란코리아",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:369860:빵터지는집",
+   "name": "빵터지는집주식회사",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:319880:라인써클",
+   "name": "라인써클주식회사",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:378860:자연을품다",
+   "name": "농업회사법인 주식회사 자연을품다",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:540880:멜라카",
+   "name": "주식회사멜라카",
+   "score": 55,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:631870:지비테크",
+   "name": "지비테크주식회사",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:638880:성림피앤피",
+   "name": "주식회사 성림피앤피",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:726810:원셀로보",
+   "name": "주식회사 원셀로보",
+   "score": 55,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:889880:드리미테크놀로지코리아",
+   "name": "드리미테크놀로지코리아주식회사",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:178860:이씨알식스씨엔씨",
+   "name": "주식회사이씨알식스씨엔씨",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:356880:메이즈",
+   "name": "메이즈 주식회사",
+   "score": 55,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:571870:쿠스코퍼레이션",
+   "name": "주식회사 쿠스코퍼레이션",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:694860:제이디시스템",
+   "name": "(주)제이디시스템",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:728880:한송",
+   "name": "(주) 한송",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:826870:비엠",
+   "name": "주식회사 비엠",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:419810:에이플라",
+   "name": "에이플라 주식회사",
+   "score": 55,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01962868",
+   "name": "주식회사 조은골프",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "dart:01928378",
+   "name": "주식회사 샤를글레르",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "dart:01930452",
+   "name": "주식회사 케이위드에이치",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "dart:01931123",
+   "name": "주식회사 아진빌딩",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "dart:01948318",
+   "name": "주식회사 더블유더파티",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:178810:플랜에이트",
+   "name": "(주)플랜에이트",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:201830:서울특별시중구청2026년마을클린코디운영사업",
+   "name": "서울특별시중구청-2026년 마을클린코디 운영사업",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:201870:제미",
+   "name": "유한회사 제미",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:216812:에스에이치",
+   "name": "주식회사 에스에이치",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:234811:더크로스링크",
+   "name": "주식회사 더크로스링크",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:237860:스윙바이솔루션",
+   "name": "스윙바이솔루션 주식회사",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:246880:노원키즈웨이브",
+   "name": "주식회사 노원키즈웨이브",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:291820:구로장애인활동지원센터",
+   "name": "구로장애인활동지원센터",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:306880:예랑",
+   "name": "주식회사 예랑",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:393860:남악현대서비스",
+   "name": "유한회사 남악현대서비스",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:395860:아이디푸드랩idfoodlabcoltd",
+   "name": "주식회사 아이디푸드랩(ID FOOD LAB Co. Ltd)",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:412860:동부고속터미널",
+   "name": "주식회사 동부고속터미널",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:513826:대한노인회구미시지회경로당행복선생님",
+   "name": "（사）대한노인회 구미시지회/경로당 행복선생님",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:578880:한솔엔지니어링",
+   "name": "(주)한솔엔지니어링",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:866820:평창시니어클럽",
+   "name": "평창시니어클럽",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "dart:01915408",
+   "name": "주식회사 엠쓰리시스템즈",
+   "score": 55,
+   "change": "new"
+  },
+  {
+   "key": "nps:618812:디티에스",
+   "name": "주식회사 디티에스",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:871860:무릉팜",
+   "name": "무릉팜주식회사 농업회사법인",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:832860:엔알컴퍼니",
+   "name": "(주)엔알컴퍼니",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:137865:단아이앤씨",
+   "name": "주식회사 단아이앤씨",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:204870:더블유엠어시",
+   "name": "주식회사 더블유엠어시",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:352880:더킹마트",
+   "name": "주식회사 더킹마트",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:368860:씨앤툴스",
+   "name": "주식회사 씨앤툴스",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:231811:인퍼스트",
+   "name": "(주)인퍼스트",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:472870:파인뷰티",
+   "name": "(유)파인뷰티",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:495860:신아유지",
+   "name": "주식회사 신아유지",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:846810:더장정",
+   "name": "주식회사 더장정",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:314866:중부에너텍유성구가로",
+   "name": "주식회사 중부에너텍 (유성구가로)",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "dart:01937288",
+   "name": "주식회사 세명에프엔지",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:221860:테이밍랩taminglab",
+   "name": "주식회사 테이밍랩(Taming Lab)",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:241860:에이치아이피스튜디오",
+   "name": "주식회사 에이치아이피스튜디오",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:258870:선우쇼핑",
+   "name": "주식회사선우쇼핑",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:416830:구례군청거점소독시설",
+   "name": "구례군청-거점소독시설",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:499880:봉산에프앤비",
+   "name": "주식회사 봉산에프앤비",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "dart:01912881",
+   "name": "농업회사법인 그린피그팜(주)",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "dart:01968729",
+   "name": "주식회사 센골드",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:110880:지티엑스",
+   "name": "주식회사 지티엑스",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:144813:라플라시안로보틱스",
+   "name": "유한회사 라플라시안로보틱스",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:172860:스텀프",
+   "name": "주식회사 스텀프",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:251870:피노바",
+   "name": "주식회사 피노바",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:381810:서현세미텍",
+   "name": "(주)서현세미텍",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:412815:플랫폼엔",
+   "name": "주식회사 플랫폼엔",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:420880:케이시크릿글로벌ksecretglobalinc",
+   "name": "주식회사 케이시크릿글로벌(KSECRET Global Inc.)",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:489860:카인드히어로kindherocoltd",
+   "name": "주식회사 카인드히어로(KindHero Co. Ltd.)",
+   "score": 54,
+   "change": "same"
+  },
+  {
+   "key": "nps:489870:가람아이티",
+   "name": "주식회사 가람아이티",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:570860:서울라이트솔루션",
+   "name": "서울라이트솔루션 주식회사",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:635810:에이아이엠엑스",
+   "name": "주식회사 에이아이엠엑스",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:647880:스쿠티랩스",
+   "name": "주식회사 스쿠티랩스",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:661870:누온테크",
+   "name": "주식회사 누온테크",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:715860:루멘타컴퍼니",
+   "name": "주식회사 루멘타컴퍼니",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:721860:플렉스튜디오",
+   "name": "주식회사 플렉스튜디오",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:727880:본에이아이",
+   "name": "본에이아이 주식회사",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:856860:웹젠레드기어",
+   "name": "주식회사 웹젠레드기어",
+   "score": 54,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:894880:아덴스라이프사이언스",
+   "name": "(주)아덴스라이프사이언스",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "dart:01910500",
+   "name": "주식회사 햇빛일루콤",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "dart:01919316",
+   "name": "주식회사 에코이앤씨",
+   "score": 54,
+   "change": "new"
+  },
+  {
+   "key": "nps:856870:새길산업",
+   "name": "주식회사새길산업",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:894860:주영이엔지",
+   "name": "주영이엔지",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:581880:티에스라이팅",
+   "name": "주식회사 티에스라이팅",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:264870:이음컴퍼니",
+   "name": "주식회사이음컴퍼니",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:899880:엘제이솔루션",
+   "name": "(주)엘제이솔루션",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:518870:이수통신건설",
+   "name": "(주)이수통신건설",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:412880:아이제이테크",
+   "name": "아이제이테크 주식회사",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:307860:와이에스정밀",
+   "name": "와이에스정밀 주식회사",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:336880:세렌앤제이슨",
+   "name": "(주)세렌앤제이슨",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:373870:에스제이앤컴퍼니",
+   "name": "주식회사 에스제이앤컴퍼니",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:376860:모닥불에너지",
+   "name": "모닥불에너지 주식회사",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:419860:케이파",
+   "name": "주식회사 케이파",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:441870:오리누",
+   "name": "오리누 주식회사",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:462870:지티어트랙션",
+   "name": "주식회사 지티어트랙션",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:508810:광동유통안동상휴게소",
+   "name": "(주) 광동유통안동상휴게소",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:521810:제로스바이오zerothbioinc",
+   "name": "주식회사 제로스바이오(ZerothBIO Inc.)",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:526870:모토마인드",
+   "name": "주식회사 모토마인드",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:586860:스타픽시스튜디오",
+   "name": "주식회사 스타픽시스튜디오",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:645860:젠셀릭스",
+   "name": "(주)젠셀릭스",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:697880:루트원",
+   "name": "주식회사 루트원",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:772860:뉴톤",
+   "name": "뉴톤 주식회사",
+   "score": 53,
+   "change": "new"
+  },
+  {
+   "key": "nps:281810:메디브mediv",
+   "name": "주식회사 메디브(Mediv)",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "nps:336860:디고랩스",
+   "name": "디고랩스주식회사",
+   "score": 52,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:873860:현성솔루션",
+   "name": "주식회사현성솔루션",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "nps:626870:리얼코치",
+   "name": "주식회사 리얼코치",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "nps:112815:에스티에스",
+   "name": "(주)에스티에스",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "nps:460860:고성코퍼레이션",
+   "name": "(주)고성코퍼레이션",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "nps:448880:에이치씨테크",
+   "name": "주식회사에이치씨테크",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "dart:01908709",
+   "name": "주식회사 제네시스프라이빗에쿼티",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "nps:219870:예원626",
+   "name": "주식회사 예원626",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "nps:225870:보상법인위드",
+   "name": "주식회사 보상법인위드",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "dart:01925380",
+   "name": "(주)엔케이테크",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "nps:517810:엔플러스",
+   "name": "주식회사 엔플러스",
+   "score": 52,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:321860:더베이지",
+   "name": "주식회사 더베이지",
+   "score": 52,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:361860:코니아텍",
+   "name": "주식회사 코니아텍",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "nps:368870:오유에프앤비",
+   "name": "오유에프앤비 농업회사법인 주식회사",
+   "score": 52,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:385870:제이더블유뷔이씨",
+   "name": "(주)제이더블유뷔이씨",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "nps:614870:비티컨설팅btconsultingcoltd",
+   "name": "주식회사 비티컨설팅 (BT Consulting Co.  Ltd.)",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "nps:748820:한국안전보건단체총연합회",
+   "name": "사단법인 한국안전보건단체총연합회",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "dart:01929100",
+   "name": "(주)가산골프연습장",
+   "score": 52,
+   "change": "new"
+  },
+  {
+   "key": "nps:337880:코스랩코리아",
+   "name": "(주)코스랩코리아",
+   "score": 51,
+   "change": "new"
+  },
+  {
+   "key": "nps:620870:이바나헬싱키코리아",
+   "name": "주식회사이바나헬싱키코리아",
+   "score": 51,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:341870:칼라빈카엔터테인먼트",
+   "name": "주식회사칼라빈카엔터테인먼트",
+   "score": 51,
+   "change": "new"
+  },
+  {
+   "key": "nps:723810:타이니펀게임즈tinyfungamescoltd",
+   "name": "주식회사 타이니펀게임즈(Tiny Fun Games Co.Ltd)",
+   "score": 51,
+   "change": "new"
+  },
+  {
+   "key": "nps:440860:정션메드",
+   "name": "주식회사정션메드",
+   "score": 51,
+   "change": "new"
+  },
+  {
+   "key": "dart:01949089",
+   "name": "인터팜 주식회사",
+   "score": 51,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01919158",
+   "name": "농업회사법인 주식회사 부여지피",
+   "score": 51,
+   "change": "new"
+  },
+  {
+   "key": "dart:01948576",
+   "name": "주식회사 예주머쉬너리",
+   "score": 51,
+   "change": "new"
+  },
+  {
+   "key": "nps:340880:에이비엔씨",
+   "name": "주식회사 에이비엔씨",
+   "score": 51,
+   "change": "new"
+  },
+  {
+   "key": "nps:354870:코스모에프앤비",
+   "name": "주식회사 코스모에프앤비",
+   "score": 51,
+   "change": "new"
+  },
+  {
+   "key": "nps:359860:엔드게임벤처스",
+   "name": "(주)엔드게임벤처스",
+   "score": 51,
+   "change": "new"
+  },
+  {
+   "key": "nps:397870:헤이데이프로덕션너와함께라면제작팀",
+   "name": "주식회사헤이데이프로덕션(너와 함께라면 제작팀)",
+   "score": 51,
+   "change": "new"
+  },
+  {
+   "key": "nps:431870:아무아쥬코리아",
+   "name": "아무아쥬코리아 유한책임회사",
+   "score": 51,
+   "change": "new"
+  },
+  {
+   "key": "nps:539870:서원에스알조인트",
+   "name": "(주)서원에스알조인트",
+   "score": 51,
+   "change": "new"
+  },
+  {
+   "key": "nps:788880:에이치비씨솔루션",
+   "name": "주식회사 에이치비씨솔루션",
+   "score": 51,
+   "change": "new"
+  },
+  {
+   "key": "nps:890860:미래첨단소재",
+   "name": "미래첨단소재주식회사 구미공장",
+   "score": 51,
+   "change": "new"
+  },
+  {
+   "key": "nps:370860:명품씨푸드",
+   "name": "주식회사명품씨푸드",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:174880:레미니센트",
+   "name": "주식회사레미니센트",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:173860:다비다웨딩홀뷔페",
+   "name": "(주)다비다웨딩홀뷔페",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:208880:파고다플러스",
+   "name": "주식회사 파고다플러스",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:508880:브리드케어",
+   "name": "주식회사브리드케어",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:272870:공명산업",
+   "name": "주식회사공명산업",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:402861:엠에스피",
+   "name": "주식회사 엠에스피",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:501870:서울다이나믹스",
+   "name": "서울다이나믹스 주식회사",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:398870:도우타이어",
+   "name": "주식회사도우타이어",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:833870:에이플러스물류",
+   "name": "주식회사에이플러스물류",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:569810:시안",
+   "name": "주식회사시안",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:897880:이오모",
+   "name": "주식회사 이오모",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:210818:건강플러스",
+   "name": "건강플러스 주식회사",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:455810:하인크",
+   "name": "주식회사 하인크",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:803870:영성창호",
+   "name": "주식회사영성창호",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:477810:디노엘텍",
+   "name": "주식회사 디노엘텍",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:304860:양상국해운대점",
+   "name": "(주)양상국해운대점",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:321860:오직코리아",
+   "name": "주식회사 오직코리아",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:624880:세현기업",
+   "name": "(주)세현기업",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:798810:대신테크",
+   "name": "주식회사대신테크",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:294870:디파이넘버defynumbercoltd",
+   "name": "주식회사디파이넘버(DEFYNUMBERCo. Ltd.)",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "dart:01925292",
+   "name": "주식회사 지금이야",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:230811:씨에스상사",
+   "name": "(주)씨에스상사",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:238860:연서전력",
+   "name": "연서전력주식회사",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:418860:루브레드",
+   "name": "주식회사루브레드",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:648880:비앤와이컴퍼니",
+   "name": "주식회사비앤와이컴퍼니",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:664860:은성하이테크",
+   "name": "주식회사은성하이테크",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "dart:01894512",
+   "name": "케이엠씨블루웨일 주식회사",
+   "score": 50,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:109818:우수이엔지인천화물청사",
+   "name": "(주）우수이엔지_인천화물청사",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:873860:호랑에듀",
+   "name": "주식회사호랑에듀",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "dart:01894594",
+   "name": "농업회사법인 한송 주식회사",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "dart:01895371",
+   "name": "주식회사 글로벌탑스",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "dart:01949858",
+   "name": "주식회사 에이치엠씨",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "dart:01928907",
+   "name": "유동산업주식회사",
+   "score": 50,
+   "change": "new"
+  },
+  {
+   "key": "nps:841810:주영엔지니어링",
+   "name": "주식회사주영엔지니어링",
+   "score": 49,
+   "change": "new"
+  },
+  {
+   "key": "nps:186810:언커먼아이웨어",
+   "name": "주식회사언커먼아이웨어",
+   "score": 49,
+   "change": "new"
+  },
+  {
+   "key": "nps:740880:웅비이앤씨",
+   "name": "주식회사 웅비이앤씨",
+   "score": 49,
+   "change": "new"
+  },
+  {
+   "key": "nps:117860:비에프오토모빌리티",
+   "name": "주식회사비에프오토모빌리티",
+   "score": 49,
+   "change": "new"
+  },
+  {
+   "key": "nps:755880:일루밍",
+   "name": "주식회사 일루밍",
+   "score": 49,
+   "change": "new"
+  },
+  {
+   "key": "nps:402870:코드베일리",
+   "name": "주식회사 코드베일리",
+   "score": 49,
+   "change": "new"
+  },
+  {
+   "key": "nps:295810:아이씨티원",
+   "name": "주식회사 아이씨티원",
+   "score": 49,
+   "change": "new"
+  },
+  {
+   "key": "dart:01912270",
+   "name": "주식회사 다향포크",
+   "score": 49,
+   "change": "new"
+  },
+  {
+   "key": "nps:214830:서초구청2026장애인일자리사업전일제",
+   "name": "서초구청 2026 장애인 일자리 사업(전일제)",
+   "score": 49,
+   "change": "new"
+  },
+  {
+   "key": "nps:227880:한평생그룹",
+   "name": "주식회사 한평생그룹",
+   "score": 49,
+   "change": "new"
+  },
+  {
+   "key": "nps:335810:올쏘케어",
+   "name": "주식회사 올쏘케어",
+   "score": 49,
+   "change": "new"
+  },
+  {
+   "key": "nps:572870:호랑이얼굴",
+   "name": "주식회사 호랑이얼굴",
+   "score": 49,
+   "change": "new"
+  },
+  {
+   "key": "nps:578860:한국에이아이랩",
+   "name": "주식회사 한국에이아이랩",
+   "score": 49,
+   "change": "new"
+  },
+  {
+   "key": "nps:530880:아이엠에스",
+   "name": "주식회사 아이엠에스",
+   "score": 49,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01908116",
+   "name": "에스비비컴퍼니주식회사",
+   "score": 49,
+   "change": "new"
+  },
+  {
+   "key": "nps:299810:우성에프앤디",
+   "name": "주식회사우성에프앤디",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:230860:장가컴퍼니",
+   "name": "주식회사 장가컴퍼니",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:653810:에이브스튜디오",
+   "name": "(주)에이브스튜디오",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:459810:새봄인터내셔널",
+   "name": "(주)새봄인터내셔널",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:461810:산림정보",
+   "name": "주식회사산림정보",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:614810:쭉",
+   "name": "주식회사 쭉",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:159810:카멜레온시스템",
+   "name": "카멜레온시스템 주식회사",
+   "score": 48,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:342860:선명커뮤니케이션",
+   "name": "선명커뮤니케이션",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:114821:장애인미래에너지창조연합회",
+   "name": "사단법인 장애인미래에너지창조연합회",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:753810:수성기업",
+   "name": "유한회사수성기업",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:417880:유정하이텍",
+   "name": "주식회사유정하이텍",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:207815:서호이앤씨",
+   "name": "주식회사서호이앤씨",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:264815:바른식방",
+   "name": "주식회사 바른식방",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:530860:태평기업",
+   "name": "주식회사 태평기업",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:809860:토이스토리",
+   "name": "주식회사 토이스토리",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:237810:세미로",
+   "name": "주식회사 세미로",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "dart:01929119",
+   "name": "(주)이을바이오사이언스",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:873860:풍년로지스",
+   "name": "주식회사 풍년로지스",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:270810:다드림",
+   "name": "(주)다드림",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:309860:에스코한국escokorealtd",
+   "name": "주식회사 에스코한국(ESCO Korea. Ltd.)",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:449810:정민에너텍",
+   "name": "(주)정민에너텍",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:529870:씨앤더블유에프앤비",
+   "name": "주식회사 씨앤더블유에프앤비",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:687860:한국환경엔지니어링",
+   "name": "한국환경엔지니어링 주식회사",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:697880:제오zeocorp",
+   "name": "주식회사제오(ZEOCorp.)",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "dart:01903883",
+   "name": "농업회사법인 주식회사 하이팜",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:469820:효양장애인활동지원센터",
+   "name": "효양장애인활동지원센터",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:767870:누코드",
+   "name": "주식회사 누코드",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "dart:01923878",
+   "name": "주식회사 와이어드",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:155870:창명산업",
+   "name": "주식회사 창명산업",
+   "score": 48,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01913215",
+   "name": "에스에이인터로지스 주식회사",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "dart:01929890",
+   "name": "주식회사 경주시티호텔",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "dart:01935095",
+   "name": "유한회사 헤일로전자",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "dart:01953240",
+   "name": "(주)피에이치와이에비뉴",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:110870:파이크로",
+   "name": "주식회사 파이크로",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:158880:미진푸드",
+   "name": "주식회사 미진푸드",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:172860:에이아이브",
+   "name": "주식회사 에이아이브",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:191870:제이커브이엔티",
+   "name": "주식회사제이커브이엔티",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:203880:노바텍novatech",
+   "name": "주식회사 노바텍 (NOVATECH)",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:205860:에그",
+   "name": "주식회사 에그",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:212861:미르스타푸드광주",
+   "name": "(주)미르스타푸드(광주)",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:216860:에이치팩토리",
+   "name": "주식회사 에이치팩토리",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:238880:엠파츠",
+   "name": "주식회사 엠파츠",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:252880:페이퍼리",
+   "name": "주식회사 페이퍼리",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:253870:바우트랩",
+   "name": "주식회사 바우트랩",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:256860:이모틱에이아이emoticaicoltd",
+   "name": "주식회사 이모틱에이아이 (Emotic AI Co.  Ltd.)",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:274860:국민안전기술원",
+   "name": "주식회사 국민안전기술원",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:285860:더에이스컴퍼니",
+   "name": "주식회사 더에이스컴퍼니",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:286860:신화전자",
+   "name": "주식회사 신화전자",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:294870:금하씨앤에프",
+   "name": "(주)금하씨앤에프",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:309880:테스에이엑스tesaxcoltd",
+   "name": "테스에이엑스 주식회사(TES AX Co.  LTD.)",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:332860:글로벌이엔지",
+   "name": "(주)글로벌이엔지",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:335860:지에스엔씨",
+   "name": "주식회사 지에스엔씨",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:337860:평화테크",
+   "name": "주식회사 평화테크",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:426880:워크핏",
+   "name": "워크핏 주식회사",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:462880:비드프렌즈",
+   "name": "주식회사 비드프렌즈",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:468860:컨피그디에스",
+   "name": "컨피그디에스 주식회사",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:503862:아날로그에이아이",
+   "name": "주식회사 아날로그에이아이",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:525880:플러스제이",
+   "name": "주식회사 플러스제이",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:532860:한국후렉시블에이치케이에프",
+   "name": "(주)한국후렉시블 에이치케이에프",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:545860:크릭스에이아이",
+   "name": "주식회사 크릭스에이아이",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:563860:위드왈왈컴퍼니",
+   "name": "주식회사 위드왈왈컴퍼니",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:578870:미소코퍼레이션코리아mesocorporationkoreainc",
+   "name": "주식회사 미소코퍼레이션코리아 (MeSo Corporation Korea Inc.)",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:609862:브이지테크vgtechcorp",
+   "name": "주식회사 브이지테크 (VGTECH Corp.)",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:616863:한국법인거래소",
+   "name": "한국법인거래소",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:619860:브릭섬",
+   "name": "주식회사 브릭섬",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:631810:메디앤뷰티",
+   "name": "주식회사 메디앤뷰티",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:636810:비씨케이코퍼레이션",
+   "name": "주식회사 비씨케이코퍼레이션",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:638870:블랙라임",
+   "name": "주식회사블랙라임",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:643860:나노포지에이아이nanoforgeaicoltd",
+   "name": "주식회사 나노포지에이아이(NanoForge AI Co.  LTD.)",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:648810:온누리이노텍",
+   "name": "주식회사 온누리이노텍",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:662880:피에스티pstcoltd",
+   "name": "주식회사 피에스티 (PST Co .   Ltd)",
+   "score": 48,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:665860:히트",
+   "name": "주식회사 히트",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:691860:더플래티퍼스",
+   "name": "(주)더플래티퍼스",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:734880:로이인더스",
+   "name": "주식회사 로이인더스",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:828870:온이츠에이아이",
+   "name": "주식회사 온이츠에이아이",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:833880:아르키스arkkis",
+   "name": "주식회사 아르키스(ARKKIS)",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:856820:세나장애인직업재활센터",
+   "name": "세나장애인직업재활센터",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:857880:팬스타로보틱스",
+   "name": "주식회사 팬스타로보틱스",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:873870:포시즌에이아이",
+   "name": "주식회사 포시즌에이아이",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:890810:머스트테크",
+   "name": "주식회사 머스트테크",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:897810:블록스",
+   "name": "블록스 주식회사",
+   "score": 48,
+   "change": "new"
+  },
+  {
+   "key": "nps:710870:프리시전포메디슨사우스코리아",
+   "name": "프리시전포메디슨사우스코리아유한회사",
+   "score": 47,
+   "change": "new"
+  },
+  {
+   "key": "nps:559880:블랙강남모빌리티",
+   "name": "주식회사블랙강남모빌리티",
+   "score": 47,
+   "change": "new"
+  },
+  {
+   "key": "nps:302813:핵사에너지",
+   "name": "핵사에너지 주식회사",
+   "score": 47,
+   "change": "new"
+  },
+  {
+   "key": "nps:407880:쓰리디인하",
+   "name": "주식회사 쓰리디인하",
+   "score": 47,
+   "change": "new"
+  },
+  {
+   "key": "nps:288860:슬런치팩토리slunchfactorycocoltd",
+   "name": "주식회사슬런치팩토리(SlunchFactoryCo.Co. Ltd.)",
+   "score": 47,
+   "change": "new"
+  },
+  {
+   "key": "nps:110813:웍스피어",
+   "name": "웍스피어 유한책임회사",
+   "score": 47,
+   "change": "new"
+  },
+  {
+   "key": "nps:225870:에이포에이아이",
+   "name": "주식회사 에이포에이아이",
+   "score": 47,
+   "change": "new"
+  },
+  {
+   "key": "nps:344880:에이블트리",
+   "name": "주식회사에이블트리",
+   "score": 47,
+   "change": "new"
+  },
+  {
+   "key": "nps:378870:이오에이치",
+   "name": "주식회사 이오에이치",
+   "score": 47,
+   "change": "new"
+  },
+  {
+   "key": "nps:707870:온리엘onliel",
+   "name": "주식회사온리엘(ONLIEL)",
+   "score": 47,
+   "change": "new"
+  },
+  {
+   "key": "nps:801870:마이오티",
+   "name": "주식회사 마이오티",
+   "score": 47,
+   "change": "new"
+  },
+  {
+   "key": "nps:126870:제노큐어genocurecoltd",
+   "name": "주식회사제노큐어(GenocureCo. Ltd.)",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:262880:스페이스에이아이",
+   "name": "주식회사 스페이스에이아이",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:530860:엑스알프렌즈xrfriendsinc",
+   "name": "주식회사엑스알프렌즈(XRFriendsInc.)",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:674870:지오비스타",
+   "name": "(주)지오비스타",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:391810:시언",
+   "name": "주식회사 시언",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "dart:01925034",
+   "name": "주식회사위테크",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "dart:01924521",
+   "name": "주식회사 우원건설",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:540870:펀치라인게임즈",
+   "name": "주식회사 펀치라인게임즈",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:351860:리오",
+   "name": "주식회사 리오",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:501860:그말리솔루션",
+   "name": "주식회사 그말리솔루션",
+   "score": 46,
+   "change": "rejected"
+  },
+  {
+   "key": "dart:01901380",
+   "name": "주식회사 에스아이씨엔티",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:109880:카동차로그",
+   "name": "주식회사 카동차로그",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:110830:서대문구가좌보건지소어르신방문건강관리사업",
+   "name": "서대문구가좌보건지소(어르신방문 건강관리사업)",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:118812:투모로우엑스",
+   "name": "(주)투모로우엑스",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:125870:유니시스템즈",
+   "name": "주식회사 유니시스템즈",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:144860:마초스테이크하우스",
+   "name": "마초스테이크하우스 주식회사",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:161870:동인에프에스",
+   "name": "주식회사 동인에프에스",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:197880:이지스넷",
+   "name": "주식회사 이지스넷",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:202823:중평새마을금고",
+   "name": "중평새마을금고",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:236870:콘브에이엑스",
+   "name": "주식회사 콘브에이엑스",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:269870:선재디자인앤매니지먼트",
+   "name": "주식회사 선재디자인앤매니지먼트",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:269870:엠텍",
+   "name": "주식회사 엠텍",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:272880:에이디지씨",
+   "name": "주식회사 에이디지씨",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:272880:줌라이언헤비인더스트리코리아사이언스앤테크놀로지",
+   "name": "줌라이언헤비인더스트리코리아사이언스앤테크놀로지 유한회사",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:311830:예산군청교육체육과체육지원팀",
+   "name": "예산군청 교육체육과-체육지원팀",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:316813:더토마스",
+   "name": "주식회사 더토마스",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:345860:빗썸에셋",
+   "name": "주식회사 빗썸에셋",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:346860:다올테크",
+   "name": "주식회사 다올테크",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:350810:티피이",
+   "name": "주식회사 티피이",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:354860:호성레미콘",
+   "name": "주식회사 호성레미콘",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:358880:인프라위즈",
+   "name": "(주)인프라위즈",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:360880:스킨엑스skinx",
+   "name": "주식회사 스킨엑스(SKINX)",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:371870:이틱",
+   "name": "이틱주식회사",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:374860:유알피앤에스",
+   "name": "(주)유알피앤에스",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:380860:비케이오션",
+   "name": "(주)비케이오션",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:395870:이음",
+   "name": "이음 주식회사",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:411830:도초면사무소기간제근로자",
+   "name": "도초면사무소(기간제근로자)",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:413870:영해식자재마트",
+   "name": "영해식자재마트 주식회사",
+   "score": 46,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:425860:파이인스티튜트오브디자인",
+   "name": "파이인스티튜트오브디자인 주식회사",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:436860:착한",
+   "name": "주식회사 착한",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:447810:솔라스틱solarstic",
+   "name": "주식회사 솔라스틱 (Solarstic)",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:462860:퓨어웰니스",
+   "name": "주식회사 퓨어웰니스",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:483860:메디밴스글로벌",
+   "name": "주식회사 메디밴스글로벌",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:511860:노비스파쳄",
+   "name": "주식회사 노비스파쳄",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:515860:와닿다",
+   "name": "와닿다 주식회사",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:538810:더글램디스코",
+   "name": "주식회사 더글램디스코",
+   "score": 46,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:553820:미추홀푸르내",
+   "name": "미추홀푸르내",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:575810:브이에어로스페이스",
+   "name": "주식회사 브이에어로스페이스",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:601820:서울성동새마을금고",
+   "name": "서울성동새마을금고",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:612813:빅마마씨푸드f3",
+   "name": "빅마마씨푸드 주식회사-F3",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:661880:한길에이아이",
+   "name": "주식회사 한길에이아이",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:682880:와이디글로벌페이ydglobalpay",
+   "name": "주식회사 와이디글로벌페이 (YD GlobalPay)",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:686810:미앤미mimiinc",
+   "name": "주식회사 미앤미(mi&mi Inc)",
+   "score": 46,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:699880:화인로보틱스fainroboticscoltd",
+   "name": "주식회사 화인로보틱스(FAIN ROBOTICS Co. Ltd.)",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:714810:비원불스원카케어",
+   "name": "비원불스원카케어 주식회사",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:758880:뉴면천갈비",
+   "name": "(주) 뉴면천갈비",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:765810:코리아스틸마린솔루션",
+   "name": "(주)코리아스틸마린솔루션",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:772860:비하이브테크",
+   "name": "주식회사 비하이브테크",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:797870:룰앤시스",
+   "name": "주식회사 룰앤시스",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:806860:미림족발",
+   "name": "(주)미림족발",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:815870:제이이엔씨",
+   "name": "(주)제이이엔씨",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:819880:아이엠에스",
+   "name": "주식회사 아이엠에스",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:829870:피앤테크",
+   "name": "주식회사 피앤테크",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:834810:케이슨24",
+   "name": "주식회사 케이슨24",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:834810:피에이알에이뮤직",
+   "name": "주식회사 피에이알에이뮤직",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:859870:하나아스콘",
+   "name": "하나아스콘 주식회사",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:866860:메종드엘",
+   "name": "주식회사 메종드엘",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "dart:01913297",
+   "name": "엔지유수리믹스 주식회사",
+   "score": 46,
+   "change": "new"
+  },
+  {
+   "key": "nps:627880:슈크란코리아",
+   "name": "주식회사슈크란코리아",
+   "score": 45,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:823870:모닝푸드",
+   "name": "주식회사 모닝푸드",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:876860:위드스테이",
+   "name": "(주)위드스테이",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:391880:코드블루",
+   "name": "(주)코드블루",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:548880:석천기업",
+   "name": "주식회사석천기업",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:567860:노트클럽",
+   "name": "주식회사 노트클럽",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:785870:허연우의해누리",
+   "name": "주식회사 허연우의해누리",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:358880:페이스메이커코퍼레이션",
+   "name": "페이스메이커코퍼레이션주식회사",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:844810:퓨잇",
+   "name": "주식회사 퓨잇",
+   "score": 45,
+   "change": "rejected"
+  },
+  {
+   "key": "nps:223812:블루타이거",
+   "name": "주식회사 블루타이거",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:356810:팜에이스",
+   "name": "주식회사팜에이스",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:501813:수리엔suri",
+   "name": "주식회사수리엔(SURI&)",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:526860:엘제이선진",
+   "name": "엘제이선진주식회사",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:480810:아이피엠로보틱스",
+   "name": "주식회사 아이피엠로보틱스",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:654810:엔더블유nwcorp",
+   "name": "엔더블유주식회사(NWCorp.)",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:853870:에스파이온코리아",
+   "name": "주식회사 에스파이온코리아",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:577870:와이즈힐",
+   "name": "와이즈힐 주식회사",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "dart:01957042",
+   "name": "주식회사 비에스골프",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "dart:01879470",
+   "name": "주식회사 엘펨스",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "dart:01908310",
+   "name": "주식회사 로한",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "dart:01912669",
+   "name": "주식회사 배빵빵해",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "dart:01913808",
+   "name": "뉴롭진",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "dart:01925991",
+   "name": "주식회사 광온",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "dart:01927917",
+   "name": "연호이공구 주식회사",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:104870:우주드림테크",
+   "name": "주식회사 우주드림테크",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:111813:광주과학기술원대성티엠씨",
+   "name": "광주과학기술원_대성티엠씨(주)",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:116880:소앤컴퍼니",
+   "name": "주식회사 소앤컴퍼니",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:135813:넥스턴앤롤코리아아산",
+   "name": "주식회사 넥스턴앤롤코리아-아산 제2공장",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:141815:사이언스아트웍스",
+   "name": "주식회사 사이언스아트웍스",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:148860:퓨처렉스",
+   "name": "퓨처렉스 주식회사",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:150810:리얼테크트리",
+   "name": "주식회사 리얼테크트리",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:157860:달맞이광장바베큐판교아브뉴프랑",
+   "name": "주식회사 달맞이광장바베큐판교아브뉴프랑",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:160880:썬바이오셀sunbiocell",
+   "name": "주식회사 썬바이오셀(Sun Bio Cell)",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:174860:한우대가",
+   "name": "주식회사 한우대가",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:199870:브이온글로벌",
+   "name": "브이온글로벌(주)",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:202880:이음투자컨설팅",
+   "name": "주식회사 이음투자컨설팅",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:203816:오드웨이브",
+   "name": "주식회사 오드웨이브",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:205870:노블스포츠",
+   "name": "주식회사 노블스포츠",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:210870:엘디유오",
+   "name": "주식회사 엘디유오",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:211889:지원이앤씨",
+   "name": "지원이앤씨 주식회사",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:232870:온픽솔루션",
+   "name": "주식회사 온픽솔루션",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:236880:화성피엘티",
+   "name": "주식회사 화성피엘티",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:241870:이아이엘",
+   "name": "주식회사 이아이엘",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:261810:라이프케어사업부",
+   "name": "라이프케어사업부",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:272860:신현테크",
+   "name": "유한회사 신현테크",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:275870:벙커bunker",
+   "name": "주식회사 벙커 (BUNKER)",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:284870:케이제이솔루션",
+   "name": "주식회사 케이제이솔루션",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:289810:푸푸케미칼puffuchemical",
+   "name": "푸푸케미칼 주식회사 (Puffu Chemical)",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:289860:송랑로23",
+   "name": "주식회사 송랑로23",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:296860:아정당모바일",
+   "name": "주식회사 아정당모바일",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:313813:누라스튜디오",
+   "name": "주식회사 누라스튜디오",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:330880:쿠앤코수비드",
+   "name": "(주)쿠앤코수비드",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:357860:우림씨에스",
+   "name": "주식회사우림씨에스",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:393880:더끌림",
+   "name": "주식회사 더끌림",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:396870:새한금속",
+   "name": "(주)새한금속",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:406860:거북이",
+   "name": "주식회사 거북이",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:407830:임실군청경제교통과2026년임실군공공근로사업",
+   "name": "임실군청 경제교통과[2026년 임실군 공공근로사업]",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:413820:풍양농업계절근로",
+   "name": "풍양농업협동조합(계절근로)",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:415820:옥천농업공공형계절근로사업",
+   "name": "옥천농업협동조합_공공형 계절근로사업",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:418830:완주군청2026년공공근로사업4단계",
+   "name": "완주군청-2026년 공공근로사업 4단계",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:419860:낙산에이엠씨",
+   "name": "주식회사 낙산에이엠씨",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:431860:삼일하이텍",
+   "name": "(주)삼일하이텍",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:457810:하랑산업",
+   "name": "하랑산업 주식회사",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:458860:디앤비플러스",
+   "name": "주식회사 디앤비플러스",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:459810:체리브",
+   "name": "주식회사 체리브",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:533820:하울회동대문구지부",
+   "name": "사단법인 하울회 동대문구 지부",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:548860:에프알텍frtechinc",
+   "name": "주식회사 에프알텍 (FRTech Inc.)",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:559860:넥스트바이트",
+   "name": "주식회사 넥스트바이트",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:561810:마이리우myliwucoltd",
+   "name": "주식회사 마이리우(My Liwu Co.  Ltd.)",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:577810:신안온",
+   "name": "주식회사 신안온",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:582810:수연테크",
+   "name": "(주)수연테크",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:609830:창원시성산구청경제교통과2026년하반기공공근로사업",
+   "name": "창원시 성산구청 경제교통과(2026년 하반기 공공근로사업)",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:609830:창원시성산구청경제교통과2026년하반기지역공동체일자리사업",
+   "name": "창원시 성산구청 경제교통과(2026년 하반기 지역공동체일자리사업)",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:615870:우경정보통신",
+   "name": "주식회사 우경정보통신",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:617863:더조은지원",
+   "name": "주식회사 더조은지원",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:631860:아도",
+   "name": "주식회사 아도",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:665870:오성웰서브",
+   "name": "오성웰서브 주식회사",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:672880:아이월드",
+   "name": "주식회사 아이월드 마포센터",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:688810:유성산업",
+   "name": "주식회사 유성산업",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:690810:가나팩",
+   "name": "가나팩 주식회사",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:697810:아카이브코드",
+   "name": "주식회사 아카이브코드",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:712880:한테라퓨틱스",
+   "name": "주식회사 한테라퓨틱스",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:716820:목동실내빙상장",
+   "name": "목동실내빙상장",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:716870:엠디패밀리",
+   "name": "주식회사 엠디패밀리",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:724810:태랑",
+   "name": "주식회사태랑",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:726810:에이에스디앤",
+   "name": "에이에스디앤(주)",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:734860:에픽그라운드",
+   "name": "주식회사 에픽그라운드",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:753870:피더린",
+   "name": "주식회사 피더린",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:757880:서부여현대서비스",
+   "name": "서부여현대서비스 주식회사",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:761810:하라팩토리",
+   "name": "주식회사 하라팩토리",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:764870:이도",
+   "name": "(주)이도",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:777810:약모아",
+   "name": "약모아",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:801810:동진",
+   "name": "주식회사 동진",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:850880:지지에프",
+   "name": "주식회사 지지에프",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:863880:장안에스엘",
+   "name": "(주)장안에스엘",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:872860:씨엠인싸이트",
+   "name": "씨엠인싸이트 주식회사",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:872860:한우물",
+   "name": "농업회사법인유한회사한우물",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:877870:더베르루미에",
+   "name": "더베르루미에 주식회사",
+   "score": 45,
+   "change": "new"
+  },
+  {
+   "key": "nps:313813:피피넛ppeanut",
+   "name": "주식회사 피피넛(PPEANUT)",
+   "score": 45,
+   "change": "new"
+  }
+ ]
+}

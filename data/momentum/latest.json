@@ -597,7 +597,7 @@
    "new_6m_year_ago": 25,
    "formation_yoy": 0.2,
    "cohort_growth_12m": 0.072,
-   "momentum": 0.669,
+   "momentum": 0.671,
    "rank": 50,
    "hot": false
   },
@@ -759,8 +759,8 @@
   },
   {
    "industry": "경영 컨설팅업",
-   "young_firms": 1452,
-   "young_headcount": 19696,
+   "young_firms": 1451,
+   "young_headcount": 19691,
    "new_6m": 87,
    "new_6m_year_ago": 96,
    "formation_yoy": -0.089,
@@ -1382,18 +1382,6 @@
    "hot": false
   },
   {
-   "industry": "예식장업",
-   "young_firms": 60,
-   "young_headcount": 1059,
-   "new_6m": 2,
-   "new_6m_year_ago": 3,
-   "formation_yoy": -0.125,
-   "cohort_growth_12m": 0.073,
-   "momentum": 0.522,
-   "rank": 116,
-   "hot": false
-  },
-  {
    "industry": "건강 보조식품 소매업",
    "young_firms": 55,
    "young_headcount": 592,
@@ -1402,7 +1390,7 @@
    "formation_yoy": -0.333,
    "cohort_growth_12m": 0.166,
    "momentum": 0.522,
-   "rank": 117,
+   "rank": 116,
    "hot": false
   },
   {
@@ -1414,7 +1402,7 @@
    "formation_yoy": -0.083,
    "cohort_growth_12m": 0.063,
    "momentum": 0.518,
-   "rank": 118,
+   "rank": 117,
    "hot": false
   },
   {
@@ -1425,6 +1413,18 @@
    "new_6m_year_ago": 17,
    "formation_yoy": -0.182,
    "cohort_growth_12m": 0.092,
+   "momentum": 0.516,
+   "rank": 118,
+   "hot": false
+  },
+  {
+   "industry": "예식장업",
+   "young_firms": 59,
+   "young_headcount": 1045,
+   "new_6m": 2,
+   "new_6m_year_ago": 3,
+   "formation_yoy": -0.125,
+   "cohort_growth_12m": 0.07,
    "momentum": 0.516,
    "rank": 119,
    "hot": false
@@ -1598,18 +1598,6 @@
    "hot": false
   },
   {
-   "industry": "건축 설계 및 관련 서비스업(건축사)",
-   "young_firms": 203,
-   "young_headcount": 2280,
-   "new_6m": 7,
-   "new_6m_year_ago": 13,
-   "formation_yoy": -0.333,
-   "cohort_growth_12m": 0.131,
-   "momentum": 0.494,
-   "rank": 134,
-   "hot": false
-  },
-  {
    "industry": "기타 과실ㆍ채소 가공 및 저장 처리업",
    "young_firms": 44,
    "young_headcount": 505,
@@ -1617,6 +1605,18 @@
    "new_6m_year_ago": 2,
    "formation_yoy": -0.143,
    "cohort_growth_12m": 0.071,
+   "momentum": 0.496,
+   "rank": 134,
+   "hot": false
+  },
+  {
+   "industry": "건축 설계 및 관련 서비스업(건축사)",
+   "young_firms": 203,
+   "young_headcount": 2280,
+   "new_6m": 7,
+   "new_6m_year_ago": 13,
+   "formation_yoy": -0.333,
+   "cohort_growth_12m": 0.131,
    "momentum": 0.494,
    "rank": 135,
    "hot": false
@@ -1743,12 +1743,12 @@
   },
   {
    "industry": "호텔업",
-   "young_firms": 157,
-   "young_headcount": 2672,
+   "young_firms": 156,
+   "young_headcount": 2662,
    "new_6m": 16,
    "new_6m_year_ago": 14,
    "formation_yoy": 0.105,
-   "cohort_growth_12m": 0.012,
+   "cohort_growth_12m": 0.013,
    "momentum": 0.467,
    "rank": 146,
    "hot": false
@@ -2078,18 +2078,6 @@
    "hot": false
   },
   {
-   "industry": "자동차 종합 수리업",
-   "young_firms": 140,
-   "young_headcount": 1508,
-   "new_6m": 13,
-   "new_6m_year_ago": 14,
-   "formation_yoy": -0.053,
-   "cohort_growth_12m": 0.012,
-   "momentum": 0.39,
-   "rank": 174,
-   "hot": false
-  },
-  {
    "industry": "금속 문  창  셔터 및 관련제품 제조업",
    "young_firms": 158,
    "young_headcount": 1951,
@@ -2097,6 +2085,18 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.3,
    "cohort_growth_12m": 0.071,
+   "momentum": 0.39,
+   "rank": 174,
+   "hot": false
+  },
+  {
+   "industry": "자동차 종합 수리업",
+   "young_firms": 140,
+   "young_headcount": 1508,
+   "new_6m": 13,
+   "new_6m_year_ago": 14,
+   "formation_yoy": -0.053,
+   "cohort_growth_12m": 0.012,
    "momentum": 0.388,
    "rank": 175,
    "hot": false
@@ -2331,12 +2331,12 @@
   },
   {
    "industry": "한식 일반 음식점업",
-   "young_firms": 1344,
-   "young_headcount": 12886,
+   "young_firms": 1343,
+   "young_headcount": 12874,
    "new_6m": 140,
    "new_6m_year_ago": 148,
    "formation_yoy": -0.052,
-   "cohort_growth_12m": -0.003,
+   "cohort_growth_12m": -0.002,
    "momentum": 0.343,
    "rank": 195,
    "hot": false
@@ -2895,8 +2895,8 @@
   },
   {
    "industry": "주거용 부동산 관리업",
-   "young_firms": 440,
-   "young_headcount": 4113,
+   "young_firms": 439,
+   "young_headcount": 4103,
    "new_6m": 59,
    "new_6m_year_ago": 135,
    "formation_yoy": -0.543,
