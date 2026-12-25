@@ -638,18 +638,6 @@
    "hot": false
   },
   {
-   "industry": "그 외 기타 분류 안된 금속 가공제품 제조업",
-   "young_firms": 85,
-   "young_headcount": 883,
-   "new_6m": 2,
-   "new_6m_year_ago": 3,
-   "formation_yoy": -0.125,
-   "cohort_growth_12m": 0.151,
-   "momentum": 0.674,
-   "rank": 54,
-   "hot": false
-  },
-  {
    "industry": "변호사업",
    "young_firms": 531,
    "young_headcount": 6419,
@@ -657,6 +645,18 @@
    "new_6m_year_ago": 33,
    "formation_yoy": 0.026,
    "cohort_growth_12m": 0.087,
+   "momentum": 0.672,
+   "rank": 54,
+   "hot": false
+  },
+  {
+   "industry": "그 외 기타 분류 안된 금속 가공제품 제조업",
+   "young_firms": 85,
+   "young_headcount": 883,
+   "new_6m": 2,
+   "new_6m_year_ago": 3,
+   "formation_yoy": -0.125,
+   "cohort_growth_12m": 0.151,
    "momentum": 0.672,
    "rank": 55,
    "hot": false
@@ -1005,7 +1005,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.2,
    "cohort_growth_12m": 0.149,
-   "momentum": 0.604,
+   "momentum": 0.602,
    "rank": 84,
    "hot": false
   },
@@ -1017,7 +1017,7 @@
    "new_6m_year_ago": 5,
    "formation_yoy": -0.2,
    "cohort_growth_12m": 0.149,
-   "momentum": 0.604,
+   "momentum": 0.602,
    "rank": 85,
    "hot": false
   },
@@ -1178,6 +1178,18 @@
    "hot": false
   },
   {
+   "industry": "남녀용 겉옷 및 셔츠 도매업",
+   "young_firms": 183,
+   "young_headcount": 1826,
+   "new_6m": 4,
+   "new_6m_year_ago": 7,
+   "formation_yoy": -0.25,
+   "cohort_growth_12m": 0.153,
+   "momentum": 0.574,
+   "rank": 99,
+   "hot": false
+  },
+  {
    "industry": "도시락류 제조업",
    "young_firms": 58,
    "young_headcount": 562,
@@ -1186,7 +1198,7 @@
    "formation_yoy": 0.0,
    "cohort_growth_12m": 0.052,
    "momentum": 0.57,
-   "rank": 99,
+   "rank": 100,
    "hot": false
   },
   {
@@ -1198,7 +1210,7 @@
    "formation_yoy": -0.154,
    "cohort_growth_12m": 0.104,
    "momentum": 0.568,
-   "rank": 100,
+   "rank": 101,
    "hot": false
   },
   {
@@ -1210,7 +1222,7 @@
    "formation_yoy": -0.143,
    "cohort_growth_12m": 0.096,
    "momentum": 0.568,
-   "rank": 101,
+   "rank": 102,
    "hot": false
   },
   {
@@ -1222,18 +1234,6 @@
    "formation_yoy": -0.125,
    "cohort_growth_12m": 0.088,
    "momentum": 0.568,
-   "rank": 102,
-   "hot": false
-  },
-  {
-   "industry": "남녀용 겉옷 및 셔츠 도매업",
-   "young_firms": 184,
-   "young_headcount": 1856,
-   "new_6m": 4,
-   "new_6m_year_ago": 7,
-   "formation_yoy": -0.25,
-   "cohort_growth_12m": 0.141,
-   "momentum": 0.566,
    "rank": 103,
    "hot": false
   },
@@ -1395,12 +1395,12 @@
   },
   {
    "industry": "포털 및 기타 인터넷 정보 매개 서비스업",
-   "young_firms": 153,
-   "young_headcount": 1444,
+   "young_firms": 152,
+   "young_headcount": 1429,
    "new_6m": 9,
    "new_6m_year_ago": 6,
    "formation_yoy": 0.273,
-   "cohort_growth_12m": 0.012,
+   "cohort_growth_12m": 0.01,
    "momentum": 0.54,
    "rank": 117,
    "hot": false
@@ -2277,7 +2277,7 @@
    "new_6m_year_ago": 54,
    "formation_yoy": -0.119,
    "cohort_growth_12m": 0.01,
-   "momentum": 0.35,
+   "momentum": 0.352,
    "rank": 190,
    "hot": false
   },
