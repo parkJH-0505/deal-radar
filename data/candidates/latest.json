@@ -1,87 +1,297 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-26T07:27:33+09:00",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T06:42:15+09:00",
  "counts": {
   "dart": 507,
   "localdata_signals": 109,
   "scored": 5547,
-  "above_threshold": 1094,
+  "above_threshold": 1093,
   "queue": 20,
-  "backlog_unreviewed": 624
+  "backlog_unreviewed": 604
  },
  "notes": [
-  "DART 증분: 2026-12-21~2026-12-25, 감사보고서 19건",
+  "DART 증분: 2026-12-22~2026-12-26, 감사보고서 13건",
   "DART 후보(설립 5년 이하·첫 외감): 507곳, 감사보고서 신규 파싱 0건",
-  "인허가 식품제조가공업: 증분(2026-12-22~) 61,325건 → 보유 96,190건, 증설·다거점 신호 109건",
-  "식품안전나라: 최근 180일 품목제조보고 72,084건(이후 일괄), HACCP 첫 지정 0곳 → 다품종·HACCP 신호 1,009곳",
+  "인허가 식품제조가공업: 증분(2026-12-23~) 61,339건 → 보유 96,196건, 증설·다거점 신호 109건",
+  "식품안전나라: 최근 180일 품목제조보고 71,558건(이후 일괄), HACCP 첫 지정 0곳 → 다품종·HACCP 신호 1,003곳",
   "식품안전나라 단독 후보 128곳",
   "국민연금 패널 202509~202611 (15개월), 고용 급성장 후보 5361곳 (전문직·돌봄·교습 175곳 제외, 기술 기반 776곳 중 5~9명 소규모 팀 0곳)",
   "법인 전환 감지: 최근 24개월 전환 184곳, 신규 후보 1곳",
   "업종 모멘텀 202611: 상위 15개 업종, 해당 후보 182곳 (1위 전자코일  변성기 및 기타 전자 유도자 제조업)",
-  "업종·업력 동료 순위: 26,945곳 비교 가능, 후보 1154곳에 부착",
+  "업종·업력 동료 순위: 26,925곳 비교 가능, 후보 1154곳에 부착",
   "국민연금 조회 0곳 (파라미터 방식: camel)"
  ],
  "queue": [
   {
-   "key": "nps:709870:와트니",
-   "name": "주식회사 와트니",
-   "name_norm": "와트니",
+   "key": "nps:751860:엠에이치랩",
+   "name": "주식회사 엠에이치랩",
+   "name_norm": "엠에이치랩",
    "sources": [
     "nps"
    ],
-   "bizno6": "709870",
-   "age_years": 1.6,
+   "bizno6": "751860",
+   "age_years": 2.0,
    "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "경기도 용인시 수지구 수지로",
-   "industry": "응용 소프트웨어 개발 및 공급업",
-   "induty_code": "722000",
+   "addr": "경기도 파주시 재두루미길",
+   "industry": "상품 종합 도매업",
+   "induty_code": "519910",
    "nps": {
     "ym": "202611",
-    "headcount": 17,
-    "monthly_bill": 7918220,
+    "headcount": 10,
+    "monthly_bill": 2981620,
     "sites": 1,
-    "adopt": "20250601",
-    "industry": "응용 소프트웨어 개발 및 공급업",
+    "adopt": "20250101",
+    "industry": "상품 종합 도매업",
     "series": [
      {
       "ym": "202611",
-      "headcount": 17
+      "headcount": 10
      },
      {
       "ym": "202610",
-      "headcount": 13
+      "headcount": 9
      },
      {
       "ym": "202609",
-      "headcount": 15
+      "headcount": 7
      },
      {
       "ym": "202608",
-      "headcount": 14
+      "headcount": 6
      },
      {
       "ym": "202607",
-      "headcount": 13
+      "headcount": 7
      },
      {
       "ym": "202606",
-      "headcount": 11
+      "headcount": 7
      },
      {
       "ym": "202605",
-      "headcount": 9
+      "headcount": 6
      },
      {
       "ym": "202604",
-      "headcount": 9
+      "headcount": 6
      },
      {
       "ym": "202603",
-      "headcount": 9
+      "headcount": 5
      },
      {
       "ym": "202602",
+      "headcount": 5
+     },
+     {
+      "ym": "202601",
+      "headcount": 5
+     },
+     {
+      "ym": "202512",
+      "headcount": 5
+     },
+     {
+      "ym": "202511",
+      "headcount": 5
+     }
+    ],
+    "growth_3m": 0.667,
+    "growth_6m": 0.667,
+    "growth_12m": 1.0,
+    "up_months": 11,
+    "months_observed": 12,
+    "max_jump_share": 0.4,
+    "bill_per_head": 298162,
+    "bill_per_head_change_12m": 0.255,
+    "churn_12m": 0.46,
+    "hires_12m": 8,
+    "churn_months": 12,
+    "growth_3m_prev": 0.0,
+    "accel": true,
+    "cohort": {
+     "industry": "상품 종합 도매업",
+     "band": "2년 이하",
+     "peers": 69,
+     "top_pct": 10.1
+    }
+   },
+   "nps_key": "751860|엠에이치랩",
+   "financials": {},
+   "score": 81,
+   "reasons": [
+    "업력 2.0년(추정) (+22)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 10명",
+    "팀 10명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "고용 가속: 최근 3개월 +67% (직전 3개월 +0%) (+5)",
+    "1인당 고지금액 12개월 +26% (+6)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:758810:메가프리시전글로벌",
+   "name": "(주)메가프리시전글로벌",
+   "name_norm": "메가프리시전글로벌",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "758810",
+   "age_years": 1.9,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "경기도 시흥시 광석천길",
+   "industry": "자동차용 신품 제동장치 제조업",
+   "induty_code": "343006",
+   "nps": {
+    "ym": "202611",
+    "headcount": 10,
+    "monthly_bill": 3215800,
+    "sites": 1,
+    "adopt": "20250206",
+    "industry": "자동차용 신품 제동장치 제조업",
+    "series": [
+     {
+      "ym": "202611",
+      "headcount": 10
+     },
+     {
+      "ym": "202610",
+      "headcount": 8
+     },
+     {
+      "ym": "202609",
+      "headcount": 7
+     },
+     {
+      "ym": "202608",
+      "headcount": 7
+     },
+     {
+      "ym": "202607",
+      "headcount": 7
+     },
+     {
+      "ym": "202606",
+      "headcount": 8
+     },
+     {
+      "ym": "202605",
+      "headcount": 7
+     },
+     {
+      "ym": "202604",
+      "headcount": 6
+     },
+     {
+      "ym": "202603",
+      "headcount": 6
+     },
+     {
+      "ym": "202602",
+      "headcount": 6
+     },
+     {
+      "ym": "202601",
+      "headcount": 5
+     },
+     {
+      "ym": "202512",
+      "headcount": 5
+     },
+     {
+      "ym": "202511",
+      "headcount": 5
+     }
+    ],
+    "growth_3m": 0.429,
+    "growth_6m": 0.429,
+    "growth_12m": 1.0,
+    "up_months": 11,
+    "months_observed": 12,
+    "max_jump_share": 0.4,
+    "bill_per_head": 321580,
+    "bill_per_head_change_12m": 0.099,
+    "churn_12m": 0.29,
+    "hires_12m": 7,
+    "churn_months": 12,
+    "growth_3m_prev": 0.0,
+    "accel": true
+   },
+   "nps_key": "758810|메가프리시전글로벌",
+   "financials": {},
+   "score": 81,
+   "reasons": [
+    "업력 1.9년(추정) (+22)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 10명",
+    "팀 10명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "성장 중 이직 낮음: 12개월 상실 29% (평균 인원 대비) (+6)",
+    "고용 가속: 최근 3개월 +43% (직전 3개월 +0%) (+5)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:755880:일루밍",
+   "name": "주식회사 일루밍",
+   "name_norm": "일루밍",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "755880",
+   "age_years": 2.4,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "서울특별시 중구 명동3길",
+   "industry": "여행사업",
+   "induty_code": "630600",
+   "nps": {
+    "ym": "202611",
+    "headcount": 11,
+    "monthly_bill": 2825060,
+    "sites": 1,
+    "adopt": "20240801",
+    "industry": "여행사업",
+    "series": [
+     {
+      "ym": "202611",
+      "headcount": 11
+     },
+     {
+      "ym": "202610",
+      "headcount": 10
+     },
+     {
+      "ym": "202609",
       "headcount": 9
+     },
+     {
+      "ym": "202608",
+      "headcount": 7
+     },
+     {
+      "ym": "202607",
+      "headcount": 7
+     },
+     {
+      "ym": "202606",
+      "headcount": 6
+     },
+     {
+      "ym": "202605",
+      "headcount": 6
+     },
+     {
+      "ym": "202604",
+      "headcount": 6
+     },
+     {
+      "ym": "202603",
+      "headcount": 6
+     },
+     {
+      "ym": "202602",
+      "headcount": 6
      },
      {
       "ym": "202601",
@@ -89,75 +299,183 @@
      },
      {
       "ym": "202512",
-      "headcount": 6
+      "headcount": 7
      },
      {
       "ym": "202511",
       "headcount": 6
      }
     ],
-    "growth_3m": 0.214,
-    "growth_6m": 0.889,
-    "growth_12m": 1.833,
+    "growth_3m": 0.571,
+    "growth_6m": 0.833,
+    "growth_12m": 0.833,
     "up_months": 11,
     "months_observed": 12,
-    "max_jump_share": 0.36,
-    "bill_per_head": 465778,
-    "bill_per_head_change_12m": 1.098,
-    "churn_12m": 0.18,
-    "hires_12m": 13,
+    "max_jump_share": 0.4,
+    "bill_per_head": 256824,
+    "bill_per_head_change_12m": 0.473,
+    "churn_12m": 0.27,
+    "hires_12m": 6,
     "churn_months": 12,
     "key_hire": {
-     "ym": "202606",
-     "implied_bill": 605140
+     "ym": "202610",
+     "implied_bill": 614260
     },
-    "growth_3m_prev": 0.556,
-    "accel": false,
+    "growth_3m_prev": 0.167,
+    "accel": true,
     "cohort": {
-     "industry": "응용 소프트웨어 개발 및 공급업",
-     "band": "2년 이하",
-     "peers": 201,
-     "top_pct": 6.5
+     "industry": "여행사업",
+     "band": "2~5년",
+     "peers": 102,
+     "top_pct": 4.9
     }
    },
-   "nps_key": "709870|와트니",
+   "nps_key": "755880|일루밍",
    "financials": {},
-   "score": 102,
+   "score": 81,
    "reasons": [
-    "업력 1.6년(추정) (+22)",
-    "고용 12개월 +183% (+30)",
-    "국민연금 가입자 17명",
-    "팀 17명 (얼리 스테이지 규모) (+8)",
+    "업력 2.4년(추정) (+16)",
+    "고용 12개월 +83% (+18)",
+    "국민연금 가입자 11명",
+    "팀 11명 (얼리 스테이지 규모) (+8)",
     "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "성장 중 이직 낮음: 12개월 상실 18% (평균 인원 대비) (+6)",
-    "핵심 인력 합류 추정 2026.06 (신규 1인당 고지 61만원) (+6)",
-    "1인당 고지금액 47만원 (상위 15% 보수 수준) (+6)",
-    "1인당 고지금액 12개월 +110% (+6)",
-    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+    "성장 중 이직 낮음: 12개월 상실 27% (평균 인원 대비) (+6)",
+    "핵심 인력 합류 추정 2026.10 (신규 1인당 고지 61만원) (+6)",
+    "고용 가속: 최근 3개월 +57% (직전 3개월 +17%) (+5)",
+    "여행사업·업력 2~5년 동료 102곳 중 고용 성장 상위 5% (+6)",
+    "1인당 고지금액 12개월 +47% (+6)"
    ],
-   "prev_grade": "B",
-   "prev_judged": "2026-12-25",
-   "change": "changed"
+   "change": "new"
   },
   {
-   "key": "nps:828870:온이츠에이아이",
-   "name": "주식회사 온이츠에이아이",
-   "name_norm": "온이츠에이아이",
+   "key": "nps:195870:엑스닷츠xdots",
+   "name": "주식회사 엑스닷츠(xDots)",
+   "name_norm": "엑스닷츠xdots",
    "sources": [
     "nps"
    ],
-   "bizno6": "828870",
-   "age_years": 1.2,
+   "bizno6": "195870",
+   "age_years": 3.7,
    "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "서울특별시 강남구 삼성로91길",
+   "addr": "서울특별시 성북구 화랑로14길",
+   "industry": "응용 소프트웨어 개발 및 공급업",
+   "induty_code": "722000",
+   "nps": {
+    "ym": "202611",
+    "headcount": 13,
+    "monthly_bill": 4559460,
+    "sites": 1,
+    "adopt": "20230501",
+    "industry": "응용 소프트웨어 개발 및 공급업",
+    "series": [
+     {
+      "ym": "202611",
+      "headcount": 13
+     },
+     {
+      "ym": "202610",
+      "headcount": 11
+     },
+     {
+      "ym": "202609",
+      "headcount": 11
+     },
+     {
+      "ym": "202608",
+      "headcount": 8
+     },
+     {
+      "ym": "202607",
+      "headcount": 7
+     },
+     {
+      "ym": "202606",
+      "headcount": 6
+     },
+     {
+      "ym": "202605",
+      "headcount": 7
+     },
+     {
+      "ym": "202604",
+      "headcount": 7
+     },
+     {
+      "ym": "202603",
+      "headcount": 7
+     },
+     {
+      "ym": "202602",
+      "headcount": 7
+     },
+     {
+      "ym": "202601",
+      "headcount": 5
+     },
+     {
+      "ym": "202512",
+      "headcount": 7
+     },
+     {
+      "ym": "202511",
+      "headcount": 5
+     }
+    ],
+    "growth_3m": 0.625,
+    "growth_6m": 0.857,
+    "growth_12m": 1.6,
+    "up_months": 10,
+    "months_observed": 12,
+    "max_jump_share": 0.38,
+    "bill_per_head": 350728,
+    "bill_per_head_change_12m": 0.552,
+    "churn_12m": 0.75,
+    "hires_12m": 12,
+    "churn_months": 12,
+    "growth_3m_prev": 0.143,
+    "accel": true,
+    "cohort": {
+     "industry": "응용 소프트웨어 개발 및 공급업",
+     "band": "2~5년",
+     "peers": 1149,
+     "top_pct": 0.9
+    }
+   },
+   "nps_key": "195870|엑스닷츠xdots",
+   "financials": {},
+   "score": 79,
+   "reasons": [
+    "업력 3.7년(추정) (+6)",
+    "고용 12개월 +160% (+30)",
+    "국민연금 가입자 13명",
+    "팀 13명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 10개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "고용 가속: 최근 3개월 +62% (직전 3개월 +14%) (+5)",
+    "응용 소프트웨어 개발 및 공급업·업력 2~5년 동료 1149곳 중 고용 성장 상위 1% (+6)",
+    "1인당 고지금액 12개월 +55% (+6)",
+    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:690880:포켓클래스",
+   "name": "주식회사 포켓클래스",
+   "name_norm": "포켓클래스",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "690880",
+   "age_years": 2.0,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "서울특별시 강서구 마곡중앙로",
    "industry": "응용 소프트웨어 개발 및 공급업",
    "induty_code": "722000",
    "nps": {
     "ym": "202611",
     "headcount": 12,
-    "monthly_bill": 3603760,
+    "monthly_bill": 2541440,
     "sites": 1,
-    "adopt": "20251027",
+    "adopt": "20250102",
     "industry": "응용 소프트웨어 개발 및 공급업",
     "series": [
      {
@@ -166,31 +484,31 @@
      },
      {
       "ym": "202610",
-      "headcount": 13
+      "headcount": 11
      },
      {
       "ym": "202609",
-      "headcount": 13
+      "headcount": 11
      },
      {
       "ym": "202608",
-      "headcount": 13
+      "headcount": 10
      },
      {
       "ym": "202607",
-      "headcount": 13
+      "headcount": 10
      },
      {
       "ym": "202606",
-      "headcount": 13
+      "headcount": 8
      },
      {
       "ym": "202605",
-      "headcount": 13
+      "headcount": 8
      },
      {
       "ym": "202604",
-      "headcount": 12
+      "headcount": 9
      },
      {
       "ym": "202603",
@@ -198,33 +516,33 @@
      },
      {
       "ym": "202602",
-      "headcount": 7
+      "headcount": 8
      },
      {
       "ym": "202601",
-      "headcount": 7
+      "headcount": 6
      },
      {
       "ym": "202512",
-      "headcount": 7
+      "headcount": 6
      },
      {
       "ym": "202511",
       "headcount": 6
      }
     ],
-    "growth_3m": -0.077,
-    "growth_6m": -0.077,
+    "growth_3m": 0.2,
+    "growth_6m": 0.5,
     "growth_12m": 1.0,
     "up_months": 11,
     "months_observed": 12,
-    "max_jump_share": 0.5,
-    "bill_per_head": 300313,
-    "bill_per_head_change_12m": 0.419,
-    "churn_12m": 0.18,
-    "hires_12m": 8,
+    "max_jump_share": 0.33,
+    "bill_per_head": 211787,
+    "bill_per_head_change_12m": -0.155,
+    "churn_12m": 0.56,
+    "hires_12m": 11,
     "churn_months": 12,
-    "growth_3m_prev": 0.0,
+    "growth_3m_prev": 0.25,
     "accel": false,
     "cohort": {
      "industry": "응용 소프트웨어 개발 및 공급업",
@@ -233,174 +551,176 @@
      "top_pct": 17.4
     }
    },
-   "nps_key": "828870|온이츠에이아이",
+   "nps_key": "690880|포켓클래스",
    "financials": {},
-   "score": 90,
+   "score": 78,
    "reasons": [
-    "업력 1.2년(추정) (+22)",
+    "업력 2.0년(추정) (+22)",
     "고용 12개월 +100% (+30)",
     "국민연금 가입자 12명",
     "팀 12명 (얼리 스테이지 규모) (+8)",
     "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "성장 중 이직 낮음: 12개월 상실 18% (평균 인원 대비) (+6)",
-    "1인당 고지금액 12개월 +42% (+6)",
     "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
    ],
-   "prev_grade": "B",
-   "prev_judged": "2026-12-25",
-   "change": "changed"
+   "change": "new"
   },
   {
-   "key": "nps:419860:케이파",
-   "name": "주식회사 케이파",
-   "name_norm": "케이파",
+   "key": "nps:697880:루트원",
+   "name": "주식회사 루트원",
+   "name_norm": "루트원",
    "sources": [
     "nps"
    ],
-   "bizno6": "419860",
-   "age_years": 1.2,
+   "bizno6": "697880",
+   "age_years": 2.0,
    "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "대구광역시 수성구 무학로",
-   "industry": "응용 소프트웨어 개발 및 공급업",
-   "induty_code": "722000",
-   "nps": {
-    "ym": "202611",
-    "headcount": 14,
-    "monthly_bill": 3820160,
-    "sites": 1,
-    "adopt": "20251001",
-    "industry": "응용 소프트웨어 개발 및 공급업",
-    "series": [
-     {
-      "ym": "202611",
-      "headcount": 14
-     },
-     {
-      "ym": "202610",
-      "headcount": 14
-     },
-     {
-      "ym": "202609",
-      "headcount": 10
-     },
-     {
-      "ym": "202608",
-      "headcount": 8
-     },
-     {
-      "ym": "202607",
-      "headcount": 9
-     },
-     {
-      "ym": "202606",
-      "headcount": 8
-     },
-     {
-      "ym": "202605",
-      "headcount": 5
-     },
-     {
-      "ym": "202604",
-      "headcount": 7
-     },
-     {
-      "ym": "202603",
-      "headcount": 7
-     },
-     {
-      "ym": "202602",
-      "headcount": 5
-     },
-     {
-      "ym": "202511",
-      "headcount": 5
-     }
-    ],
-    "growth_3m": 0.75,
-    "growth_6m": 1.8,
-    "growth_12m": 1.8,
-    "up_months": 8,
-    "months_observed": 10,
-    "max_jump_share": 0.44,
-    "bill_per_head": 272869,
-    "bill_per_head_change_12m": 0.458,
-    "churn_12m": 0.46,
-    "hires_12m": 15,
-    "churn_months": 10,
-    "growth_3m_prev": 0.6,
-    "accel": true,
-    "cohort": {
-     "industry": "응용 소프트웨어 개발 및 공급업",
-     "band": "2년 이하",
-     "peers": 201,
-     "top_pct": 7.5
-    }
-   },
-   "nps_key": "419860|케이파",
-   "financials": {},
-   "score": 89,
-   "reasons": [
-    "업력 1.2년(추정) (+22)",
-    "고용 12개월 +180% (+30)",
-    "국민연금 가입자 14명",
-    "팀 14명 (얼리 스테이지 규모) (+8)",
-    "10개월 중 8개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "고용 가속: 최근 3개월 +75% (직전 3개월 +60%) (+5)",
-    "1인당 고지금액 12개월 +46% (+6)",
-    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
-   ],
-   "prev_grade": "D",
-   "prev_judged": "2026-12-22",
-   "change": "changed"
-  },
-  {
-   "key": "nps:589810:메타네이션",
-   "name": "메타네이션주식회사",
-   "name_norm": "메타네이션",
-   "sources": [
-    "nps"
-   ],
-   "bizno6": "589810",
-   "age_years": 4.5,
-   "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "전북특별자치도 전주시 덕진구 오공로",
+   "addr": "경기도 광주시 포은대로",
    "industry": "데이터베이스 및 온라인 정보 제공업",
    "induty_code": "724000",
    "nps": {
     "ym": "202611",
-    "headcount": 16,
-    "monthly_bill": 5388240,
+    "headcount": 12,
+    "monthly_bill": 3335280,
     "sites": 1,
-    "adopt": "20220701",
+    "adopt": "20250101",
     "industry": "데이터베이스 및 온라인 정보 제공업",
     "series": [
      {
       "ym": "202611",
-      "headcount": 16
-     },
-     {
-      "ym": "202610",
       "headcount": 12
      },
      {
+      "ym": "202610",
+      "headcount": 13
+     },
+     {
       "ym": "202609",
-      "headcount": 10
+      "headcount": 11
      },
      {
       "ym": "202608",
-      "headcount": 9
+      "headcount": 10
      },
      {
       "ym": "202607",
-      "headcount": 9
+      "headcount": 10
      },
      {
       "ym": "202606",
-      "headcount": 9
+      "headcount": 10
      },
      {
       "ym": "202605",
+      "headcount": 10
+     },
+     {
+      "ym": "202604",
+      "headcount": 10
+     },
+     {
+      "ym": "202603",
       "headcount": 8
+     },
+     {
+      "ym": "202602",
+      "headcount": 6
+     },
+     {
+      "ym": "202601",
+      "headcount": 10
+     },
+     {
+      "ym": "202512",
+      "headcount": 9
+     },
+     {
+      "ym": "202511",
+      "headcount": 6
+     }
+    ],
+    "growth_3m": 0.2,
+    "growth_6m": 0.2,
+    "growth_12m": 1.0,
+    "up_months": 10,
+    "months_observed": 12,
+    "max_jump_share": 0.5,
+    "bill_per_head": 277940,
+    "bill_per_head_change_12m": -0.152,
+    "churn_12m": 0.5,
+    "hires_12m": 11,
+    "churn_months": 12,
+    "growth_3m_prev": 0.0,
+    "accel": false,
+    "cohort": {
+     "industry": "데이터베이스 및 온라인 정보 제공업",
+     "band": "2년 이하",
+     "peers": 28,
+     "top_pct": 10.7
+    }
+   },
+   "nps_key": "697880|루트원",
+   "financials": {},
+   "score": 78,
+   "reasons": [
+    "업력 2.0년(추정) (+22)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 12명",
+    "팀 12명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 10개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+   ],
+   "prev_grade": "D",
+   "prev_judged": "2026-12-23",
+   "change": "changed"
+  },
+  {
+   "key": "nps:501813:크림봇",
+   "name": "주식회사 크림봇",
+   "name_norm": "크림봇",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "501813",
+   "age_years": 2.6,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "인천광역시 서해구 로봇랜드로",
+   "industry": "광고 대행업",
+   "induty_code": "743002",
+   "nps": {
+    "ym": "202611",
+    "headcount": 12,
+    "monthly_bill": 2779960,
+    "sites": 1,
+    "adopt": "20240601",
+    "industry": "광고 대행업",
+    "series": [
+     {
+      "ym": "202611",
+      "headcount": 12
+     },
+     {
+      "ym": "202610",
+      "headcount": 8
+     },
+     {
+      "ym": "202609",
+      "headcount": 7
+     },
+     {
+      "ym": "202608",
+      "headcount": 6
+     },
+     {
+      "ym": "202607",
+      "headcount": 6
+     },
+     {
+      "ym": "202606",
+      "headcount": 6
+     },
+     {
+      "ym": "202605",
+      "headcount": 6
      },
      {
       "ym": "202604",
@@ -408,14 +728,18 @@
      },
      {
       "ym": "202603",
-      "headcount": 5
+      "headcount": 6
      },
      {
       "ym": "202602",
-      "headcount": 5
+      "headcount": 6
      },
      {
       "ym": "202601",
+      "headcount": 5
+     },
+     {
+      "ym": "202512",
       "headcount": 5
      },
      {
@@ -423,67 +747,61 @@
       "headcount": 5
      }
     ],
-    "growth_3m": 0.778,
+    "growth_3m": 1.0,
     "growth_6m": 1.0,
-    "growth_12m": 2.2,
-    "up_months": 11,
-    "months_observed": 11,
-    "max_jump_share": 0.36,
-    "bill_per_head": 336765,
-    "bill_per_head_change_12m": 0.522,
-    "churn_12m": 0.47,
-    "hires_12m": 16,
-    "churn_months": 11,
-    "key_hire": {
-     "ym": "202606",
-     "implied_bill": 605140
-    },
-    "growth_3m_prev": 0.125,
+    "growth_12m": 1.4,
+    "up_months": 12,
+    "months_observed": 12,
+    "max_jump_share": 0.57,
+    "bill_per_head": 231663,
+    "bill_per_head_change_12m": 0.144,
+    "churn_12m": 0.3,
+    "hires_12m": 9,
+    "churn_months": 12,
+    "growth_3m_prev": 0.0,
     "accel": true,
     "cohort": {
-     "industry": "데이터베이스 및 온라인 정보 제공업",
+     "industry": "광고 대행업",
      "band": "2~5년",
-     "peers": 137,
-     "top_pct": 0.7
+     "peers": 437,
+     "top_pct": 1.6
     }
    },
-   "nps_key": "589810|메타네이션",
+   "nps_key": "501813|크림봇",
    "financials": {},
-   "score": 85,
+   "score": 77,
    "reasons": [
-    "업력 4.5년(추정) (+6)",
-    "고용 12개월 +220% (+30)",
-    "국민연금 가입자 16명",
-    "팀 16명 (얼리 스테이지 규모) (+8)",
-    "11개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "핵심 인력 합류 추정 2026.06 (신규 1인당 고지 61만원) (+6)",
-    "고용 가속: 최근 3개월 +78% (직전 3개월 +12%) (+5)",
-    "데이터베이스 및 온라인 정보 제공업·업력 2~5년 동료 137곳 중 고용 성장 상위 1% (+6)",
-    "1인당 고지금액 12개월 +52% (+6)",
-    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+    "업력 2.6년(추정) (+16)",
+    "고용 12개월 +140% (+30)",
+    "국민연금 가입자 12명",
+    "팀 12명 (얼리 스테이지 규모) (+8)",
+    "성장 중 이직 낮음: 12개월 상실 30% (평균 인원 대비) (+6)",
+    "고용 가속: 최근 3개월 +100% (직전 3개월 +0%) (+5)",
+    "광고 대행업·업력 2~5년 동료 437곳 중 고용 성장 상위 2% (+6)",
+    "1인당 고지금액 12개월 +14% (+6)"
    ],
    "change": "new"
   },
   {
-   "key": "nps:513819:에이앤피ap",
-   "name": "주식회사 에이앤피(A & P)",
-   "name_norm": "에이앤피ap",
+   "key": "nps:875870:비전교육아이엠쌤",
+   "name": "주식회사 비전교육아이엠쌤",
+   "name_norm": "비전교육아이엠쌤",
    "sources": [
     "nps"
    ],
-   "bizno6": "513819",
-   "age_years": 1.8,
+   "bizno6": "875870",
+   "age_years": 2.0,
    "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "경기도 평택시 서탄면 수월암5길",
-   "industry": "기타 반도체 소자 제조업",
-   "induty_code": "321000",
+   "addr": "경기도 화성시 동탄구 동탄중심상가1길",
+   "industry": "온라인 교육학원",
+   "induty_code": "809016",
    "nps": {
     "ym": "202611",
     "headcount": 11,
-    "monthly_bill": 3230040,
+    "monthly_bill": 1967140,
     "sites": 1,
-    "adopt": "20250301",
-    "industry": "기타 반도체 소자 제조업",
+    "adopt": "20250101",
+    "industry": "온라인 교육학원",
     "series": [
      {
       "ym": "202611",
@@ -491,11 +809,11 @@
      },
      {
       "ym": "202610",
-      "headcount": 9
+      "headcount": 11
      },
      {
       "ym": "202609",
-      "headcount": 7
+      "headcount": 6
      },
      {
       "ym": "202608",
@@ -507,7 +825,11 @@
      },
      {
       "ym": "202606",
-      "headcount": 6
+      "headcount": 7
+     },
+     {
+      "ym": "202605",
+      "headcount": 7
      },
      {
       "ym": "202604",
@@ -515,15 +837,15 @@
      },
      {
       "ym": "202603",
-      "headcount": 6
+      "headcount": 5
      },
      {
       "ym": "202602",
-      "headcount": 6
+      "headcount": 5
      },
      {
       "ym": "202601",
-      "headcount": 6
+      "headcount": 5
      },
      {
       "ym": "202512",
@@ -535,487 +857,53 @@
      }
     ],
     "growth_3m": 0.833,
-    "growth_6m_from_zero": true,
+    "growth_6m": 0.571,
     "growth_12m": 1.2,
     "up_months": 11,
-    "months_observed": 11,
-    "max_jump_share": 0.33,
-    "bill_per_head": 293640,
-    "bill_per_head_change_12m": -0.026,
-    "churn_12m": 0.59,
-    "hires_12m": 8,
-    "churn_months": 11,
-    "cohort": {
-     "industry": "기타 반도체 소자 제조업",
-     "band": "2년 이하",
-     "peers": 35,
-     "top_pct": 2.9
-    }
+    "months_observed": 12,
+    "max_jump_share": 0.83,
+    "bill_per_head": 178831,
+    "bill_per_head_change_12m": 0.461,
+    "churn_12m": 0.15,
+    "hires_12m": 7,
+    "churn_months": 12,
+    "growth_3m_prev": -0.143,
+    "accel": true
    },
-   "nps_key": "513819|에이앤피ap",
+   "nps_key": "875870|비전교육아이엠쌤",
    "financials": {},
-   "score": 84,
+   "score": 77,
    "reasons": [
-    "업력 1.8년(추정) (+22)",
+    "업력 2.0년(추정) (+22)",
     "고용 12개월 +120% (+30)",
     "국민연금 가입자 11명",
     "팀 11명 (얼리 스테이지 규모) (+8)",
-    "11개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "기타 반도체 소자 제조업·업력 2년 이하 동료 35곳 중 고용 성장 상위 3% (+6)",
-    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+    "성장 중 이직 낮음: 12개월 상실 15% (평균 인원 대비) (+6)",
+    "고용 가속: 최근 3개월 +83% (직전 3개월 -14%) (+5)",
+    "1인당 고지금액 12개월 +46% (+6)"
    ],
    "change": "new"
   },
   {
-   "key": "nps:820870:다올앤텍",
-   "name": "주식회사 다올앤텍",
-   "name_norm": "다올앤텍",
+   "key": "nps:148860:퓨처렉스",
+   "name": "퓨처렉스 주식회사",
+   "name_norm": "퓨처렉스",
    "sources": [
     "nps"
    ],
-   "bizno6": "820870",
-   "age_years": 3.0,
-   "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "경기도 평택시 평택1로20번길",
-   "industry": "그 외 기타 전자 부품 제조업",
-   "induty_code": "321001",
-   "nps": {
-    "ym": "202611",
-    "headcount": 10,
-    "monthly_bill": 1844400,
-    "sites": 1,
-    "adopt": "20240101",
-    "industry": "그 외 기타 전자 부품 제조업",
-    "series": [
-     {
-      "ym": "202611",
-      "headcount": 10
-     },
-     {
-      "ym": "202610",
-      "headcount": 8
-     },
-     {
-      "ym": "202609",
-      "headcount": 8
-     },
-     {
-      "ym": "202608",
-      "headcount": 8
-     },
-     {
-      "ym": "202607",
-      "headcount": 6
-     },
-     {
-      "ym": "202606",
-      "headcount": 6
-     },
-     {
-      "ym": "202605",
-      "headcount": 7
-     },
-     {
-      "ym": "202604",
-      "headcount": 7
-     },
-     {
-      "ym": "202603",
-      "headcount": 5
-     },
-     {
-      "ym": "202602",
-      "headcount": 7
-     },
-     {
-      "ym": "202601",
-      "headcount": 6
-     },
-     {
-      "ym": "202512",
-      "headcount": 6
-     },
-     {
-      "ym": "202511",
-      "headcount": 5
-     }
-    ],
-    "growth_3m": 0.25,
-    "growth_6m": 0.429,
-    "growth_12m": 1.0,
-    "up_months": 10,
-    "months_observed": 12,
-    "max_jump_share": 0.4,
-    "bill_per_head": 184440,
-    "bill_per_head_change_12m": 0.368,
-    "churn_12m": 0.43,
-    "hires_12m": 8,
-    "churn_months": 12,
-    "growth_3m_prev": 0.143,
-    "accel": false,
-    "cohort": {
-     "industry": "그 외 기타 전자 부품 제조업",
-     "band": "2~5년",
-     "peers": 146,
-     "top_pct": 3.4
-    }
-   },
-   "nps_key": "820870|다올앤텍",
-   "financials": {},
-   "score": 84,
-   "reasons": [
-    "업력 3.0년(추정) (+16)",
-    "고용 12개월 +100% (+30)",
-    "국민연금 가입자 10명",
-    "팀 10명 (얼리 스테이지 규모) (+8)",
-    "12개월 중 10개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "그 외 기타 전자 부품 제조업·업력 2~5년 동료 146곳 중 고용 성장 상위 3% (+6)",
-    "1인당 고지금액 12개월 +37% (+6)",
-    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
-   ],
-   "change": "new"
-  },
-  {
-   "key": "nps:597810:호영식품",
-   "name": "주식회사 호영식품",
-   "name_norm": "호영식품",
-   "sources": [
-    "nps"
-   ],
-   "bizno6": "597810",
-   "age_years": 2.3,
-   "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "경기도 파주시 운정로",
-   "industry": "떡류 제조업",
-   "induty_code": "154101",
-   "nps": {
-    "ym": "202611",
-    "headcount": 19,
-    "monthly_bill": 5484660,
-    "sites": 1,
-    "adopt": "20240901",
-    "industry": "떡류 제조업",
-    "series": [
-     {
-      "ym": "202611",
-      "headcount": 19
-     },
-     {
-      "ym": "202610",
-      "headcount": 19
-     },
-     {
-      "ym": "202609",
-      "headcount": 20
-     },
-     {
-      "ym": "202608",
-      "headcount": 17
-     },
-     {
-      "ym": "202607",
-      "headcount": 16
-     },
-     {
-      "ym": "202606",
-      "headcount": 15
-     },
-     {
-      "ym": "202605",
-      "headcount": 13
-     },
-     {
-      "ym": "202604",
-      "headcount": 12
-     },
-     {
-      "ym": "202603",
-      "headcount": 12
-     },
-     {
-      "ym": "202602",
-      "headcount": 11
-     },
-     {
-      "ym": "202601",
-      "headcount": 10
-     },
-     {
-      "ym": "202512",
-      "headcount": 10
-     },
-     {
-      "ym": "202511",
-      "headcount": 9
-     }
-    ],
-    "growth_3m": 0.118,
-    "growth_6m": 0.462,
-    "growth_12m": 1.111,
-    "up_months": 11,
-    "months_observed": 12,
-    "max_jump_share": 0.3,
-    "bill_per_head": 288666,
-    "bill_per_head_change_12m": 0.121,
-    "churn_12m": 0.41,
-    "hires_12m": 16,
-    "churn_months": 12,
-    "growth_3m_prev": 0.308,
-    "accel": false,
-    "cohort": {
-     "industry": "떡류 제조업",
-     "band": "2~5년",
-     "peers": 25,
-     "top_pct": 4.0
-    }
-   },
-   "nps_key": "597810|호영식품",
-   "financials": {},
-   "industry_momentum": {
-    "industry": "떡류 제조업",
-    "rank": 11,
-    "formation_yoy": 0.286,
-    "cohort_growth_12m": 0.221,
-    "young_firms": 47
-   },
-   "score": 84,
-   "reasons": [
-    "업력 2.3년(추정) (+16)",
-    "고용 12개월 +111% (+30)",
-    "국민연금 가입자 19명",
-    "팀 19명 (얼리 스테이지 규모) (+8)",
-    "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "떡류 제조업·업력 2~5년 동료 25곳 중 고용 성장 상위 4% (+6)",
-    "1인당 고지금액 12개월 +12% (+6)",
-    "업종 모멘텀 11위: 떡류 제조업 (젊은 법인 신설 +29%, 고용 +22%) (+8)"
-   ],
-   "prev_grade": "C",
-   "prev_judged": "2026-11-27",
-   "change": "changed"
-  },
-  {
-   "key": "nps:841860:코사",
-   "name": "주식회사 코사",
-   "name_norm": "코사",
-   "sources": [
-    "nps"
-   ],
-   "bizno6": "841860",
-   "age_years": 2.8,
-   "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "전북특별자치도 전주시 완산구 서원로",
-   "industry": "기타 교육지원 서비스업",
-   "induty_code": "930915",
-   "nps": {
-    "ym": "202611",
-    "headcount": 12,
-    "monthly_bill": 2965580,
-    "sites": 1,
-    "adopt": "20240301",
-    "industry": "기타 교육지원 서비스업",
-    "series": [
-     {
-      "ym": "202611",
-      "headcount": 12
-     },
-     {
-      "ym": "202610",
-      "headcount": 12
-     },
-     {
-      "ym": "202609",
-      "headcount": 9
-     },
-     {
-      "ym": "202608",
-      "headcount": 8
-     },
-     {
-      "ym": "202607",
-      "headcount": 8
-     },
-     {
-      "ym": "202606",
-      "headcount": 5
-     },
-     {
-      "ym": "202512",
-      "headcount": 5
-     },
-     {
-      "ym": "202511",
-      "headcount": 5
-     }
-    ],
-    "growth_3m": 0.5,
-    "growth_6m_from_zero": true,
-    "growth_12m": 1.4,
-    "up_months": 7,
-    "months_observed": 7,
-    "max_jump_share": 0.43,
-    "bill_per_head": 247132,
-    "bill_per_head_change_12m": 0.087,
-    "churn_12m": 0.24,
-    "hires_12m": 8,
-    "churn_months": 7,
-    "cohort": {
-     "industry": "기타 교육지원 서비스업",
-     "band": "2~5년",
-     "peers": 88,
-     "top_pct": 2.3
-    }
-   },
-   "nps_key": "841860|코사",
-   "financials": {},
-   "industry_momentum": {
-    "industry": "기타 교육지원 서비스업",
-    "rank": 10,
-    "formation_yoy": 0.5,
-    "cohort_growth_12m": 0.159,
-    "young_firms": 165
-   },
-   "score": 84,
-   "reasons": [
-    "업력 2.8년(추정) (+16)",
-    "고용 12개월 +140% (+30)",
-    "국민연금 가입자 12명",
-    "팀 12명 (얼리 스테이지 규모) (+8)",
-    "7개월 중 7개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "성장 중 이직 낮음: 12개월 상실 24% (평균 인원 대비) (+6)",
-    "기타 교육지원 서비스업·업력 2~5년 동료 88곳 중 고용 성장 상위 2% (+6)",
-    "업종 모멘텀 10위: 기타 교육지원 서비스업 (젊은 법인 신설 +50%, 고용 +16%) (+8)"
-   ],
-   "change": "new"
-  },
-  {
-   "key": "nps:158880:미진푸드",
-   "name": "주식회사 미진푸드",
-   "name_norm": "미진푸드",
-   "sources": [
-    "nps"
-   ],
-   "bizno6": "158880",
+   "bizno6": "148860",
    "age_years": 1.5,
    "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "인천광역시 남동구 앵고개로654번길",
-   "industry": "가금류 가공 및 저장 처리업",
-   "induty_code": "151102",
-   "nps": {
-    "ym": "202611",
-    "headcount": 10,
-    "monthly_bill": 2659200,
-    "sites": 1,
-    "adopt": "20250615",
-    "industry": "가금류 가공 및 저장 처리업",
-    "series": [
-     {
-      "ym": "202611",
-      "headcount": 10
-     },
-     {
-      "ym": "202610",
-      "headcount": 11
-     },
-     {
-      "ym": "202609",
-      "headcount": 11
-     },
-     {
-      "ym": "202608",
-      "headcount": 11
-     },
-     {
-      "ym": "202607",
-      "headcount": 11
-     },
-     {
-      "ym": "202606",
-      "headcount": 9
-     },
-     {
-      "ym": "202605",
-      "headcount": 9
-     },
-     {
-      "ym": "202604",
-      "headcount": 9
-     },
-     {
-      "ym": "202603",
-      "headcount": 7
-     },
-     {
-      "ym": "202602",
-      "headcount": 7
-     },
-     {
-      "ym": "202601",
-      "headcount": 6
-     },
-     {
-      "ym": "202512",
-      "headcount": 5
-     },
-     {
-      "ym": "202511",
-      "headcount": 5
-     }
-    ],
-    "growth_3m": -0.091,
-    "growth_6m": 0.111,
-    "growth_12m": 1.0,
-    "up_months": 11,
-    "months_observed": 12,
-    "max_jump_share": 0.4,
-    "bill_per_head": 265920,
-    "bill_per_head_change_12m": 0.041,
-    "churn_12m": 0.23,
-    "hires_12m": 7,
-    "churn_months": 12,
-    "growth_3m_prev": 0.222,
-    "accel": false
-   },
-   "nps_key": "158880|미진푸드",
-   "financials": {},
-   "industry_momentum": {
-    "industry": "가금류 가공 및 저장 처리업",
-    "rank": 7,
-    "formation_yoy": 0.286,
-    "cohort_growth_12m": 0.619,
-    "young_firms": 104
-   },
-   "score": 84,
-   "reasons": [
-    "업력 1.5년(추정) (+22)",
-    "고용 12개월 +100% (+30)",
-    "국민연금 가입자 10명",
-    "팀 10명 (얼리 스테이지 규모) (+8)",
-    "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "성장 중 이직 낮음: 12개월 상실 23% (평균 인원 대비) (+6)",
-    "업종 모멘텀 7위: 가금류 가공 및 저장 처리업 (젊은 법인 신설 +29%, 고용 +62%) (+8)"
-   ],
-   "change": "new"
-  },
-  {
-   "key": "nps:302870:제이스트",
-   "name": "주식회사 제이스트",
-   "name_norm": "제이스트",
-   "sources": [
-    "nps"
-   ],
-   "bizno6": "302870",
-   "age_years": 1.8,
-   "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "전남광주통합특별시 광산구 진곡산단중앙로",
-   "industry": "기타 전기 변환장치 제조업",
-   "induty_code": "311006",
+   "addr": "경상북도 경산시 경안로65길",
+   "industry": "그 외 기타 특수 목적용 기계 제조업",
+   "induty_code": "292907",
    "nps": {
     "ym": "202611",
     "headcount": 18,
-    "monthly_bill": 6937020,
+    "monthly_bill": 6213000,
     "sites": 1,
-    "adopt": "20250301",
-    "industry": "기타 전기 변환장치 제조업",
+    "adopt": "20250701",
+    "industry": "그 외 기타 특수 목적용 기계 제조업",
     "series": [
      {
       "ym": "202611",
@@ -1027,37 +915,37 @@
      },
      {
       "ym": "202609",
-      "headcount": 18
+      "headcount": 17
      },
      {
       "ym": "202608",
-      "headcount": 19
+      "headcount": 14
      },
      {
       "ym": "202607",
-      "headcount": 18
-     },
-     {
-      "ym": "202606",
-      "headcount": 16
-     },
-     {
-      "ym": "202605",
-      "headcount": 16
-     },
-     {
-      "ym": "202604",
       "headcount": 13
      },
      {
-      "ym": "202603",
-      "headcount": 11
-     },
-     {
-      "ym": "202602",
+      "ym": "202606",
       "headcount": 12
      },
      {
+      "ym": "202605",
+      "headcount": 12
+     },
+     {
+      "ym": "202604",
+      "headcount": 13
+     },
+     {
+      "ym": "202603",
+      "headcount": 10
+     },
+     {
+      "ym": "202602",
+      "headcount": 8
+     },
+     {
       "ym": "202601",
       "headcount": 7
      },
@@ -1070,481 +958,463 @@
       "headcount": 5
      }
     ],
-    "growth_3m": -0.053,
-    "growth_6m": 0.125,
+    "growth_3m": 0.286,
+    "growth_6m": 0.5,
     "growth_12m": 2.6,
-    "up_months": 10,
+    "up_months": 11,
     "months_observed": 12,
-    "max_jump_share": 0.38,
-    "bill_per_head": 385390,
-    "bill_per_head_change_12m": 0.278,
-    "churn_12m": 0.21,
-    "hires_12m": 16,
+    "max_jump_share": 0.23,
+    "bill_per_head": 345167,
+    "bill_per_head_change_12m": 0.101,
+    "churn_12m": 0.49,
+    "hires_12m": 17,
     "churn_months": 12,
-    "growth_3m_prev": 0.188,
+    "growth_3m_prev": 0.167,
     "accel": false
    },
-   "nps_key": "302870|제이스트",
+   "nps_key": "148860|퓨처렉스",
    "financials": {},
-   "score": 82,
+   "score": 76,
    "reasons": [
-    "업력 1.8년(추정) (+22)",
+    "업력 1.5년(추정) (+22)",
     "고용 12개월 +260% (+30)",
     "국민연금 가입자 18명",
     "팀 18명 (얼리 스테이지 규모) (+8)",
-    "12개월 중 10개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "성장 중 이직 낮음: 12개월 상실 21% (평균 인원 대비) (+6)",
-    "1인당 고지금액 12개월 +28% (+6)"
-   ],
-   "change": "new"
-  },
-  {
-   "key": "nps:615870:우경정보통신",
-   "name": "주식회사 우경정보통신",
-   "name_norm": "우경정보통신",
-   "sources": [
-    "nps"
-   ],
-   "bizno6": "615870",
-   "age_years": 1.4,
-   "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "경기도 용인시 기흥구 죽현로",
-   "industry": "전지 및 케이블 도매업",
-   "induty_code": "515074",
-   "nps": {
-    "ym": "202611",
-    "headcount": 14,
-    "monthly_bill": 3317160,
-    "sites": 1,
-    "adopt": "20250722",
-    "industry": "전지 및 케이블 도매업",
-    "series": [
-     {
-      "ym": "202611",
-      "headcount": 14
-     },
-     {
-      "ym": "202610",
-      "headcount": 14
-     },
-     {
-      "ym": "202609",
-      "headcount": 13
-     },
-     {
-      "ym": "202608",
-      "headcount": 13
-     },
-     {
-      "ym": "202607",
-      "headcount": 9
-     },
-     {
-      "ym": "202606",
-      "headcount": 9
-     },
-     {
-      "ym": "202605",
-      "headcount": 9
-     },
-     {
-      "ym": "202604",
-      "headcount": 9
-     },
-     {
-      "ym": "202603",
-      "headcount": 9
-     },
-     {
-      "ym": "202602",
-      "headcount": 8
-     },
-     {
-      "ym": "202601",
-      "headcount": 7
-     },
-     {
-      "ym": "202512",
-      "headcount": 5
-     },
-     {
-      "ym": "202511",
-      "headcount": 5
-     }
-    ],
-    "growth_3m": 0.077,
-    "growth_6m": 0.556,
-    "growth_12m": 1.8,
-    "up_months": 12,
-    "months_observed": 12,
-    "max_jump_share": 0.44,
-    "bill_per_head": 236940,
-    "bill_per_head_change_12m": 0.106,
-    "churn_12m": 0.2,
-    "hires_12m": 10,
-    "churn_months": 12,
-    "growth_3m_prev": 0.444,
-    "accel": false
-   },
-   "nps_key": "615870|우경정보통신",
-   "financials": {},
-   "score": 82,
-   "reasons": [
-    "업력 1.4년(추정) (+22)",
-    "고용 12개월 +180% (+30)",
-    "국민연금 가입자 14명",
-    "팀 14명 (얼리 스테이지 규모) (+8)",
-    "12개월 중 12개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "성장 중 이직 낮음: 12개월 상실 20% (평균 인원 대비) (+6)",
-    "1인당 고지금액 12개월 +11% (+6)"
-   ],
-   "change": "new"
-  },
-  {
-   "key": "nps:668880:윤슬커뮤니케이션즈",
-   "name": "주식회사 윤슬커뮤니케이션즈",
-   "name_norm": "윤슬커뮤니케이션즈",
-   "sources": [
-    "nps"
-   ],
-   "bizno6": "668880",
-   "age_years": 1.4,
-   "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "서울특별시 강남구 봉은사로",
-   "industry": "광고 대행업",
-   "induty_code": "743002",
-   "nps": {
-    "ym": "202611",
-    "headcount": 13,
-    "monthly_bill": 3374260,
-    "sites": 1,
-    "adopt": "20250801",
-    "industry": "광고 대행업",
-    "series": [
-     {
-      "ym": "202611",
-      "headcount": 13
-     },
-     {
-      "ym": "202610",
-      "headcount": 11
-     },
-     {
-      "ym": "202609",
-      "headcount": 11
-     },
-     {
-      "ym": "202608",
-      "headcount": 8
-     },
-     {
-      "ym": "202607",
-      "headcount": 6
-     },
-     {
-      "ym": "202606",
-      "headcount": 5
-     },
-     {
-      "ym": "202605",
-      "headcount": 7
-     },
-     {
-      "ym": "202604",
-      "headcount": 9
-     },
-     {
-      "ym": "202603",
-      "headcount": 9
-     },
-     {
-      "ym": "202602",
-      "headcount": 8
-     },
-     {
-      "ym": "202601",
-      "headcount": 6
-     },
-     {
-      "ym": "202512",
-      "headcount": 6
-     },
-     {
-      "ym": "202511",
-      "headcount": 6
-     }
-    ],
-    "growth_3m": 0.625,
-    "growth_6m": 0.857,
-    "growth_12m": 1.167,
-    "up_months": 10,
-    "months_observed": 12,
-    "max_jump_share": 0.43,
-    "bill_per_head": 259558,
-    "bill_per_head_change_12m": 0.451,
-    "churn_12m": 1.45,
-    "hires_12m": 18,
-    "churn_months": 12,
-    "growth_3m_prev": 0.143,
-    "accel": true,
-    "cohort": {
-     "industry": "광고 대행업",
-     "band": "2년 이하",
-     "peers": 82,
-     "top_pct": 4.9
-    }
-   },
-   "nps_key": "668880|윤슬커뮤니케이션즈",
-   "financials": {},
-   "score": 82,
-   "reasons": [
-    "업력 1.4년(추정) (+22)",
-    "고용 12개월 +117% (+30)",
-    "국민연금 가입자 13명",
-    "팀 13명 (얼리 스테이지 규모) (+8)",
-    "12개월 중 10개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "이직 높음: 12개월 상실 145% (평균 인원 대비, 회전문 의심) (-5)",
-    "고용 가속: 최근 3개월 +62% (직전 3개월 +14%) (+5)",
-    "광고 대행업·업력 2년 이하 동료 82곳 중 고용 성장 상위 5% (+6)",
-    "1인당 고지금액 12개월 +45% (+6)"
-   ],
-   "change": "new"
-  },
-  {
-   "key": "nps:291810:듀켐deuchemcoltd",
-   "name": "주식회사 듀켐 (Deu-Chem Co.  Ltd.)",
-   "name_norm": "듀켐deuchemcoltd",
-   "sources": [
-    "nps"
-   ],
-   "bizno6": "291810",
-   "age_years": 2.1,
-   "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "경기도 화성시 동탄구 동탄영천로",
-   "industry": "석유화학계 기초 화학 물질 제조업",
-   "induty_code": "241110",
-   "nps": {
-    "ym": "202611",
-    "headcount": 10,
-    "monthly_bill": 5074460,
-    "sites": 1,
-    "adopt": "20241101",
-    "industry": "석유화학계 기초 화학 물질 제조업",
-    "series": [
-     {
-      "ym": "202611",
-      "headcount": 10
-     },
-     {
-      "ym": "202610",
-      "headcount": 9
-     },
-     {
-      "ym": "202609",
-      "headcount": 9
-     },
-     {
-      "ym": "202608",
-      "headcount": 8
-     },
-     {
-      "ym": "202607",
-      "headcount": 8
-     },
-     {
-      "ym": "202606",
-      "headcount": 7
-     },
-     {
-      "ym": "202605",
-      "headcount": 7
-     },
-     {
-      "ym": "202604",
-      "headcount": 6
-     },
-     {
-      "ym": "202603",
-      "headcount": 5
-     },
-     {
-      "ym": "202602",
-      "headcount": 5
-     },
-     {
-      "ym": "202601",
-      "headcount": 5
-     },
-     {
-      "ym": "202512",
-      "headcount": 5
-     },
-     {
-      "ym": "202511",
-      "headcount": 5
-     }
-    ],
-    "growth_3m": 0.25,
-    "growth_6m": 0.429,
-    "growth_12m": 1.0,
-    "up_months": 12,
-    "months_observed": 12,
-    "max_jump_share": 0.2,
-    "bill_per_head": 507446,
-    "bill_per_head_change_12m": 0.09,
-    "churn_12m": 0.0,
-    "hires_12m": 5,
-    "churn_months": 12,
-    "key_hire": {
-     "ym": "202605",
-     "implied_bill": 767500
-    },
-    "growth_3m_prev": 0.143,
-    "accel": false
-   },
-   "nps_key": "291810|듀켐deuchemcoltd",
-   "financials": {},
-   "score": 82,
-   "reasons": [
-    "업력 2.1년(추정) (+16)",
-    "고용 12개월 +100% (+30)",
-    "국민연금 가입자 10명",
-    "팀 10명 (얼리 스테이지 규모) (+8)",
-    "12개월 중 12개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "성장 중 이직 낮음: 12개월 상실 0% (평균 인원 대비) (+6)",
-    "핵심 인력 합류 추정 2026.05 (신규 1인당 고지 77만원) (+6)",
-    "1인당 고지금액 51만원 (상위 15% 보수 수준) (+6)"
-   ],
-   "change": "new"
-  },
-  {
-   "key": "nps:552810:콘텐츠새로",
-   "name": "주식회사 콘텐츠새로",
-   "name_norm": "콘텐츠새로",
-   "sources": [
-    "nps"
-   ],
-   "bizno6": "552810",
-   "age_years": 2.9,
-   "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "서울특별시 중구 청계천로",
-   "industry": "광고 영화 및 비디오물 제작업",
-   "induty_code": "921501",
-   "nps": {
-    "ym": "202611",
-    "headcount": 10,
-    "monthly_bill": 2841520,
-    "sites": 1,
-    "adopt": "20240215",
-    "industry": "광고 영화 및 비디오물 제작업",
-    "series": [
-     {
-      "ym": "202611",
-      "headcount": 10
-     },
-     {
-      "ym": "202610",
-      "headcount": 9
-     },
-     {
-      "ym": "202609",
-      "headcount": 10
-     },
-     {
-      "ym": "202608",
-      "headcount": 9
-     },
-     {
-      "ym": "202607",
-      "headcount": 9
-     },
-     {
-      "ym": "202606",
-      "headcount": 9
-     },
-     {
-      "ym": "202605",
-      "headcount": 8
-     },
-     {
-      "ym": "202604",
-      "headcount": 7
-     },
-     {
-      "ym": "202603",
-      "headcount": 5
-     },
-     {
-      "ym": "202602",
-      "headcount": 5
-     },
-     {
-      "ym": "202601",
-      "headcount": 5
-     },
-     {
-      "ym": "202512",
-      "headcount": 5
-     },
-     {
-      "ym": "202511",
-      "headcount": 5
-     }
-    ],
-    "growth_3m": 0.111,
-    "growth_6m": 0.25,
-    "growth_12m": 1.0,
-    "up_months": 11,
-    "months_observed": 12,
-    "max_jump_share": 0.4,
-    "bill_per_head": 284152,
-    "bill_per_head_change_12m": 0.102,
-    "churn_12m": 0.13,
-    "hires_12m": 6,
-    "churn_months": 12,
-    "growth_3m_prev": 0.125,
-    "accel": false,
-    "cohort": {
-     "industry": "광고 영화 및 비디오물 제작업",
-     "band": "2~5년",
-     "peers": 69,
-     "top_pct": 2.9
-    }
-   },
-   "nps_key": "552810|콘텐츠새로",
-   "financials": {},
-   "score": 82,
-   "reasons": [
-    "업력 2.9년(추정) (+16)",
-    "고용 12개월 +100% (+30)",
-    "국민연금 가입자 10명",
-    "팀 10명 (얼리 스테이지 규모) (+8)",
     "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "성장 중 이직 낮음: 12개월 상실 13% (평균 인원 대비) (+6)",
-    "광고 영화 및 비디오물 제작업·업력 2~5년 동료 69곳 중 고용 성장 상위 3% (+6)",
     "1인당 고지금액 12개월 +10% (+6)"
    ],
    "change": "new"
   },
   {
-   "key": "nps:521810:참참바이오",
-   "name": "참참바이오 주식회사",
-   "name_norm": "참참바이오",
+   "key": "nps:787860:동남기업",
+   "name": "(주)동남기업",
+   "name_norm": "동남기업",
    "sources": [
     "nps"
    ],
-   "bizno6": "521810",
-   "age_years": 2.9,
+   "bizno6": "787860",
+   "age_years": 1.3,
    "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "경기도 화성시 동탄구 동탄광역환승로",
+   "addr": "울산광역시 울주군 온산읍 우봉강양로",
+   "industry": "선박 구성 부분품 제조업",
+   "induty_code": "351103",
+   "nps": {
+    "ym": "202611",
+    "headcount": 20,
+    "monthly_bill": 4487480,
+    "sites": 1,
+    "adopt": "20250901",
+    "industry": "선박 구성 부분품 제조업",
+    "series": [
+     {
+      "ym": "202611",
+      "headcount": 20
+     },
+     {
+      "ym": "202610",
+      "headcount": 19
+     },
+     {
+      "ym": "202609",
+      "headcount": 19
+     },
+     {
+      "ym": "202608",
+      "headcount": 19
+     },
+     {
+      "ym": "202607",
+      "headcount": 20
+     },
+     {
+      "ym": "202606",
+      "headcount": 21
+     },
+     {
+      "ym": "202605",
+      "headcount": 16
+     },
+     {
+      "ym": "202604",
+      "headcount": 14
+     },
+     {
+      "ym": "202603",
+      "headcount": 11
+     },
+     {
+      "ym": "202602",
+      "headcount": 11
+     },
+     {
+      "ym": "202601",
+      "headcount": 10
+     },
+     {
+      "ym": "202512",
+      "headcount": 10
+     },
+     {
+      "ym": "202511",
+      "headcount": 9
+     }
+    ],
+    "growth_3m": 0.053,
+    "growth_6m": 0.25,
+    "growth_12m": 1.222,
+    "up_months": 10,
+    "months_observed": 12,
+    "max_jump_share": 0.45,
+    "bill_per_head": 224374,
+    "bill_per_head_change_12m": 0.163,
+    "churn_12m": 0.38,
+    "hires_12m": 15,
+    "churn_months": 12,
+    "growth_3m_prev": 0.188,
+    "accel": false,
+    "cohort": {
+     "industry": "선박 구성 부분품 제조업",
+     "band": "2년 이하",
+     "peers": 63,
+     "top_pct": 6.3
+    }
+   },
+   "nps_key": "787860|동남기업",
+   "financials": {},
+   "score": 76,
+   "reasons": [
+    "업력 1.3년(추정) (+22)",
+    "고용 12개월 +122% (+30)",
+    "국민연금 가입자 20명",
+    "팀 20명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 10개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "1인당 고지금액 12개월 +16% (+6)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:853880:우리수지",
+   "name": "주식회사 우리수지",
+   "name_norm": "우리수지",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "853880",
+   "age_years": 1.7,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "경기도 화성시 효행구 정남면 문학로",
+   "industry": "기타 건축용 플라스틱 조립제품 제조업",
+   "induty_code": "252401",
+   "nps": {
+    "ym": "202611",
+    "headcount": 20,
+    "monthly_bill": 6167060,
+    "sites": 1,
+    "adopt": "20250401",
+    "industry": "기타 건축용 플라스틱 조립제품 제조업",
+    "series": [
+     {
+      "ym": "202611",
+      "headcount": 20
+     },
+     {
+      "ym": "202610",
+      "headcount": 17
+     },
+     {
+      "ym": "202609",
+      "headcount": 17
+     },
+     {
+      "ym": "202608",
+      "headcount": 16
+     },
+     {
+      "ym": "202607",
+      "headcount": 16
+     },
+     {
+      "ym": "202606",
+      "headcount": 16
+     },
+     {
+      "ym": "202605",
+      "headcount": 14
+     },
+     {
+      "ym": "202604",
+      "headcount": 12
+     },
+     {
+      "ym": "202603",
+      "headcount": 11
+     },
+     {
+      "ym": "202602",
+      "headcount": 10
+     },
+     {
+      "ym": "202601",
+      "headcount": 11
+     },
+     {
+      "ym": "202512",
+      "headcount": 11
+     },
+     {
+      "ym": "202511",
+      "headcount": 9
+     }
+    ],
+    "growth_3m": 0.25,
+    "growth_6m": 0.429,
+    "growth_12m": 1.222,
+    "up_months": 11,
+    "months_observed": 12,
+    "max_jump_share": 0.27,
+    "bill_per_head": 308353,
+    "bill_per_head_change_12m": 0.202,
+    "churn_12m": 0.42,
+    "hires_12m": 16,
+    "churn_months": 12,
+    "growth_3m_prev": 0.143,
+    "accel": false
+   },
+   "nps_key": "853880|우리수지",
+   "financials": {},
+   "score": 76,
+   "reasons": [
+    "업력 1.7년(추정) (+22)",
+    "고용 12개월 +122% (+30)",
+    "국민연금 가입자 20명",
+    "팀 20명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "1인당 고지금액 12개월 +20% (+6)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:154860:동아메디컬",
+   "name": "주식회사 동아메디컬",
+   "name_norm": "동아메디컬",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "154860",
+   "age_years": 1.6,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "서울특별시 강남구 강남대로158길",
+   "industry": "의약품 도매업",
+   "induty_code": "513311",
+   "nps": {
+    "ym": "202611",
+    "headcount": 18,
+    "monthly_bill": 5173280,
+    "sites": 1,
+    "adopt": "20250520",
+    "industry": "의약품 도매업",
+    "series": [
+     {
+      "ym": "202611",
+      "headcount": 18
+     },
+     {
+      "ym": "202610",
+      "headcount": 18
+     },
+     {
+      "ym": "202609",
+      "headcount": 18
+     },
+     {
+      "ym": "202608",
+      "headcount": 18
+     },
+     {
+      "ym": "202607",
+      "headcount": 18
+     },
+     {
+      "ym": "202606",
+      "headcount": 18
+     },
+     {
+      "ym": "202605",
+      "headcount": 17
+     },
+     {
+      "ym": "202604",
+      "headcount": 17
+     },
+     {
+      "ym": "202603",
+      "headcount": 15
+     },
+     {
+      "ym": "202602",
+      "headcount": 14
+     },
+     {
+      "ym": "202601",
+      "headcount": 10
+     },
+     {
+      "ym": "202512",
+      "headcount": 10
+     },
+     {
+      "ym": "202511",
+      "headcount": 8
+     }
+    ],
+    "growth_3m": 0.0,
+    "growth_6m": 0.059,
+    "growth_12m": 1.25,
+    "up_months": 12,
+    "months_observed": 12,
+    "max_jump_share": 0.4,
+    "bill_per_head": 287404,
+    "bill_per_head_change_12m": -0.003,
+    "churn_12m": 0.25,
+    "hires_12m": 15,
+    "churn_months": 12,
+    "growth_3m_prev": 0.059,
+    "accel": false
+   },
+   "nps_key": "154860|동아메디컬",
+   "financials": {},
+   "score": 76,
+   "reasons": [
+    "업력 1.6년(추정) (+22)",
+    "고용 12개월 +125% (+30)",
+    "국민연금 가입자 18명",
+    "팀 18명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 12개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "성장 중 이직 낮음: 12개월 상실 25% (평균 인원 대비) (+6)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:498810:케이웰니스강남",
+   "name": "케이웰니스강남주식회사",
+   "name_norm": "케이웰니스강남",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "498810",
+   "age_years": 2.8,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "서울특별시 강남구 테헤란로2길",
+   "industry": "기타 여행 보조 및 예약 서비스업",
+   "induty_code": "630601",
+   "nps": {
+    "ym": "202611",
+    "headcount": 20,
+    "monthly_bill": 5922340,
+    "sites": 1,
+    "adopt": "20240301",
+    "industry": "기타 여행 보조 및 예약 서비스업",
+    "series": [
+     {
+      "ym": "202611",
+      "headcount": 20
+     },
+     {
+      "ym": "202610",
+      "headcount": 19
+     },
+     {
+      "ym": "202609",
+      "headcount": 18
+     },
+     {
+      "ym": "202608",
+      "headcount": 18
+     },
+     {
+      "ym": "202607",
+      "headcount": 16
+     },
+     {
+      "ym": "202606",
+      "headcount": 16
+     },
+     {
+      "ym": "202605",
+      "headcount": 14
+     },
+     {
+      "ym": "202604",
+      "headcount": 14
+     },
+     {
+      "ym": "202603",
+      "headcount": 11
+     },
+     {
+      "ym": "202602",
+      "headcount": 11
+     },
+     {
+      "ym": "202601",
+      "headcount": 11
+     },
+     {
+      "ym": "202512",
+      "headcount": 11
+     },
+     {
+      "ym": "202511",
+      "headcount": 10
+     }
+    ],
+    "growth_3m": 0.111,
+    "growth_6m": 0.429,
+    "growth_12m": 1.0,
+    "up_months": 12,
+    "months_observed": 12,
+    "max_jump_share": 0.3,
+    "bill_per_head": 296117,
+    "bill_per_head_change_12m": 0.328,
+    "churn_12m": 0.07,
+    "hires_12m": 11,
+    "churn_months": 12,
+    "growth_3m_prev": 0.286,
+    "accel": false
+   },
+   "nps_key": "498810|케이웰니스강남",
+   "financials": {},
+   "score": 76,
+   "reasons": [
+    "업력 2.8년(추정) (+16)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 20명",
+    "팀 20명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 12개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "성장 중 이직 낮음: 12개월 상실 7% (평균 인원 대비) (+6)",
+    "1인당 고지금액 12개월 +33% (+6)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:233811:시안인터내셔널",
+   "name": "주식회사 시안인터내셔널",
+   "name_norm": "시안인터내셔널",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "233811",
+   "age_years": 1.8,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "경기도 파주시 회동길",
    "industry": "전자상거래 소매업",
    "induty_code": "525101",
    "nps": {
     "ym": "202611",
     "headcount": 17,
-    "monthly_bill": 5839720,
+    "monthly_bill": 4713660,
     "sites": 1,
-    "adopt": "20240118",
+    "adopt": "20250310",
     "industry": "전자상거래 소매업",
     "series": [
      {
@@ -1553,31 +1423,31 @@
      },
      {
       "ym": "202610",
-      "headcount": 12
+      "headcount": 16
      },
      {
       "ym": "202609",
-      "headcount": 11
+      "headcount": 15
      },
      {
       "ym": "202608",
-      "headcount": 9
+      "headcount": 14
      },
      {
       "ym": "202607",
-      "headcount": 9
+      "headcount": 14
      },
      {
       "ym": "202606",
-      "headcount": 9
+      "headcount": 13
      },
      {
       "ym": "202605",
-      "headcount": 7
+      "headcount": 11
      },
      {
       "ym": "202604",
-      "headcount": 7
+      "headcount": 11
      },
      {
       "ym": "202603",
@@ -1585,11 +1455,11 @@
      },
      {
       "ym": "202602",
-      "headcount": 7
+      "headcount": 8
      },
      {
       "ym": "202601",
-      "headcount": 5
+      "headcount": 8
      },
      {
       "ym": "202512",
@@ -1597,70 +1467,66 @@
      },
      {
       "ym": "202511",
-      "headcount": 5
+      "headcount": 8
      }
     ],
-    "growth_3m": 0.889,
-    "growth_6m": 1.429,
-    "growth_12m": 2.4,
-    "up_months": 10,
+    "growth_3m": 0.214,
+    "growth_6m": 0.545,
+    "growth_12m": 1.125,
+    "up_months": 11,
     "months_observed": 12,
-    "max_jump_share": 0.42,
-    "bill_per_head": 343513,
-    "bill_per_head_change_12m": 0.224,
-    "churn_12m": 0.78,
-    "hires_12m": 19,
+    "max_jump_share": 0.33,
+    "bill_per_head": 277274,
+    "bill_per_head_change_12m": 0.138,
+    "churn_12m": 0.51,
+    "hires_12m": 13,
     "churn_months": 12,
-    "growth_3m_prev": 0.286,
-    "accel": true,
+    "growth_3m_prev": 0.273,
+    "accel": false,
     "cohort": {
      "industry": "전자상거래 소매업",
-     "band": "2~5년",
-     "peers": 595,
-     "top_pct": 0.5
+     "band": "2년 이하",
+     "peers": 109,
+     "top_pct": 11.0
     }
    },
-   "nps_key": "521810|참참바이오",
+   "nps_key": "233811|시안인터내셔널",
    "financials": {},
-   "score": 81,
+   "score": 76,
    "reasons": [
-    "업력 2.9년(추정) (+16)",
-    "고용 12개월 +240% (+30)",
+    "업력 1.8년(추정) (+22)",
+    "고용 12개월 +112% (+30)",
     "국민연금 가입자 17명",
     "팀 17명 (얼리 스테이지 규모) (+8)",
-    "12개월 중 10개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "고용 가속: 최근 3개월 +89% (직전 3개월 +29%) (+5)",
-    "전자상거래 소매업·업력 2~5년 동료 595곳 중 고용 성장 상위 0% (+6)",
-    "1인당 고지금액 12개월 +22% (+6)"
+    "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "1인당 고지금액 12개월 +14% (+6)"
    ],
-   "prev_grade": "C",
-   "prev_judged": "2026-12-18",
-   "change": "changed"
+   "change": "new"
   },
   {
-   "key": "nps:894860:주영이엔지",
-   "name": "주영이엔지",
-   "name_norm": "주영이엔지",
+   "key": "nps:508880:이음시스",
+   "name": "주식회사 이음시스",
+   "name_norm": "이음시스",
    "sources": [
     "nps"
    ],
-   "bizno6": "894860",
-   "age_years": 2.6,
+   "bizno6": "508880",
+   "age_years": 1.3,
    "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "전남광주통합특별시 영암군 삼호읍 대불산단6로",
-   "industry": "선박 구성 부분품 제조업",
-   "induty_code": "351103",
+   "addr": "경기도 성남시 중원구 사기막골로",
+   "industry": "분사기 및 소화기 제조업",
+   "induty_code": "291909",
    "nps": {
     "ym": "202611",
-    "headcount": 18,
-    "monthly_bill": 4290820,
+    "headcount": 15,
+    "monthly_bill": 4876660,
     "sites": 1,
-    "adopt": "20240517",
-    "industry": "선박 구성 부분품 제조업",
+    "adopt": "20250922",
+    "industry": "분사기 및 소화기 제조업",
     "series": [
      {
       "ym": "202611",
-      "headcount": 18
+      "headcount": 15
      },
      {
       "ym": "202610",
@@ -1668,216 +1534,100 @@
      },
      {
       "ym": "202609",
-      "headcount": 14
+      "headcount": 15
      },
      {
       "ym": "202608",
-      "headcount": 10
+      "headcount": 15
      },
      {
       "ym": "202607",
-      "headcount": 10
+      "headcount": 15
      },
      {
       "ym": "202606",
-      "headcount": 10
+      "headcount": 15
      },
      {
       "ym": "202605",
-      "headcount": 10
+      "headcount": 15
      },
      {
       "ym": "202604",
-      "headcount": 9
+      "headcount": 15
      },
      {
       "ym": "202603",
-      "headcount": 9
+      "headcount": 15
      },
      {
       "ym": "202602",
-      "headcount": 9
+      "headcount": 12
      },
      {
       "ym": "202601",
-      "headcount": 8
-     },
-     {
-      "ym": "202512",
-      "headcount": 8
-     },
-     {
-      "ym": "202511",
-      "headcount": 8
-     }
-    ],
-    "growth_3m": 0.8,
-    "growth_6m": 0.8,
-    "growth_12m": 1.25,
-    "up_months": 12,
-    "months_observed": 12,
-    "max_jump_share": 0.4,
-    "bill_per_head": 238379,
-    "bill_per_head_change_12m": -0.007,
-    "churn_12m": 0.18,
-    "hires_12m": 12,
-    "churn_months": 12,
-    "growth_3m_prev": 0.0,
-    "accel": true,
-    "cohort": {
-     "industry": "선박 구성 부분품 제조업",
-     "band": "2~5년",
-     "peers": 278,
-     "top_pct": 2.9
-    }
-   },
-   "nps_key": "894860|주영이엔지",
-   "financials": {},
-   "score": 81,
-   "reasons": [
-    "업력 2.6년(추정) (+16)",
-    "고용 12개월 +125% (+30)",
-    "국민연금 가입자 18명",
-    "팀 18명 (얼리 스테이지 규모) (+8)",
-    "12개월 중 12개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "성장 중 이직 낮음: 12개월 상실 18% (평균 인원 대비) (+6)",
-    "고용 가속: 최근 3개월 +80% (직전 3개월 +0%) (+5)",
-    "선박 구성 부분품 제조업·업력 2~5년 동료 278곳 중 고용 성장 상위 3% (+6)"
-   ],
-   "change": "new"
-  },
-  {
-   "key": "nps:540860:에스에이치해양기계",
-   "name": "에스에이치해양기계(유)",
-   "name_norm": "에스에이치해양기계",
-   "sources": [
-    "nps"
-   ],
-   "bizno6": "540860",
-   "age_years": 1.2,
-   "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "전남광주통합특별시 영암군 삼호읍 대불로",
-   "industry": "선박 구성 부분품 제조업",
-   "induty_code": "351103",
-   "nps": {
-    "ym": "202611",
-    "headcount": 16,
-    "monthly_bill": 5381540,
-    "sites": 1,
-    "adopt": "20251027",
-    "industry": "선박 구성 부분품 제조업",
-    "series": [
-     {
-      "ym": "202611",
-      "headcount": 16
-     },
-     {
-      "ym": "202610",
-      "headcount": 16
-     },
-     {
-      "ym": "202609",
-      "headcount": 13
-     },
-     {
-      "ym": "202608",
-      "headcount": 12
-     },
-     {
-      "ym": "202607",
-      "headcount": 12
-     },
-     {
-      "ym": "202606",
-      "headcount": 12
-     },
-     {
-      "ym": "202605",
-      "headcount": 11
-     },
-     {
-      "ym": "202604",
       "headcount": 10
      },
      {
-      "ym": "202603",
+      "ym": "202512",
+      "headcount": 9
+     },
+     {
+      "ym": "202511",
       "headcount": 7
-     },
-     {
-      "ym": "202602",
-      "headcount": 8
-     },
-     {
-      "ym": "202601",
-      "headcount": 8
-     },
-     {
-      "ym": "202512",
-      "headcount": 8
-     },
-     {
-      "ym": "202511",
-      "headcount": 8
      }
     ],
-    "growth_3m": 0.333,
-    "growth_6m": 0.455,
-    "growth_12m": 1.0,
-    "up_months": 11,
+    "growth_3m": 0.0,
+    "growth_6m": 0.0,
+    "growth_12m": 1.143,
+    "up_months": 12,
     "months_observed": 12,
     "max_jump_share": 0.38,
-    "bill_per_head": 336346,
-    "bill_per_head_change_12m": -0.074,
-    "churn_12m": 0.18,
-    "hires_12m": 10,
+    "bill_per_head": 325111,
+    "bill_per_head_change_12m": -0.104,
+    "churn_12m": 0.22,
+    "hires_12m": 11,
     "churn_months": 12,
-    "growth_3m_prev": 0.091,
-    "accel": true,
-    "cohort": {
-     "industry": "선박 구성 부분품 제조업",
-     "band": "2년 이하",
-     "peers": 63,
-     "top_pct": 7.9
-    }
+    "growth_3m_prev": 0.0,
+    "accel": false
    },
-   "nps_key": "540860|에스에이치해양기계",
+   "nps_key": "508880|이음시스",
    "financials": {},
-   "score": 81,
+   "score": 76,
    "reasons": [
-    "업력 1.2년(추정) (+22)",
-    "고용 12개월 +100% (+30)",
-    "국민연금 가입자 16명",
-    "팀 16명 (얼리 스테이지 규모) (+8)",
-    "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "성장 중 이직 낮음: 12개월 상실 18% (평균 인원 대비) (+6)",
-    "고용 가속: 최근 3개월 +33% (직전 3개월 +9%) (+5)"
+    "업력 1.3년(추정) (+22)",
+    "고용 12개월 +114% (+30)",
+    "국민연금 가입자 15명",
+    "팀 15명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 12개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "성장 중 이직 낮음: 12개월 상실 22% (평균 인원 대비) (+6)"
    ],
    "change": "new"
   },
   {
-   "key": "nps:776880:하도케이루트",
-   "name": "주식회사 하도케이루트",
-   "name_norm": "하도케이루트",
+   "key": "nps:211827:위안장애인보호작업장",
+   "name": "위안장애인보호작업장",
+   "name_norm": "위안장애인보호작업장",
    "sources": [
     "nps"
    ],
-   "bizno6": "776880",
-   "age_years": 2.4,
+   "bizno6": "211827",
+   "age_years": 1.9,
    "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "서울특별시 동작구 동작대로",
-   "industry": "운동 및 경기용품 도매업",
-   "induty_code": "513941",
+   "addr": "경기도 오산시 은여울로",
+   "industry": "커피 전문점",
+   "induty_code": "552303",
    "nps": {
     "ym": "202611",
-    "headcount": 14,
-    "monthly_bill": 3161260,
+    "headcount": 13,
+    "monthly_bill": 1738700,
     "sites": 1,
-    "adopt": "20240805",
-    "industry": "운동 및 경기용품 도매업",
+    "adopt": "20250211",
+    "industry": "커피 전문점",
     "series": [
      {
       "ym": "202611",
-      "headcount": 14
+      "headcount": 13
      },
      {
       "ym": "202610",
@@ -1885,140 +1635,31 @@
      },
      {
       "ym": "202609",
-      "headcount": 12
+      "headcount": 13
      },
      {
       "ym": "202608",
-      "headcount": 11
+      "headcount": 13
      },
      {
       "ym": "202607",
-      "headcount": 12
-     },
-     {
-      "ym": "202606",
-      "headcount": 12
-     },
-     {
-      "ym": "202605",
-      "headcount": 12
-     },
-     {
-      "ym": "202604",
       "headcount": 11
      },
      {
-      "ym": "202603",
-      "headcount": 9
-     },
-     {
-      "ym": "202602",
+      "ym": "202606",
       "headcount": 10
      },
      {
-      "ym": "202601",
-      "headcount": 8
-     },
-     {
-      "ym": "202512",
-      "headcount": 8
-     },
-     {
-      "ym": "202511",
-      "headcount": 7
-     }
-    ],
-    "growth_3m": 0.273,
-    "growth_6m": 0.167,
-    "growth_12m": 1.0,
-    "up_months": 10,
-    "months_observed": 12,
-    "max_jump_share": 0.29,
-    "bill_per_head": 225804,
-    "bill_per_head_change_12m": 0.108,
-    "churn_12m": 0.55,
-    "hires_12m": 12,
-    "churn_months": 12,
-    "growth_3m_prev": -0.083,
-    "accel": true,
-    "cohort": {
-     "industry": "운동 및 경기용품 도매업",
-     "band": "2~5년",
-     "peers": 36,
-     "top_pct": 2.8
-    }
-   },
-   "nps_key": "776880|하도케이루트",
-   "financials": {},
-   "score": 81,
-   "reasons": [
-    "업력 2.4년(추정) (+16)",
-    "고용 12개월 +100% (+30)",
-    "국민연금 가입자 14명",
-    "팀 14명 (얼리 스테이지 규모) (+8)",
-    "12개월 중 10개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "고용 가속: 최근 3개월 +27% (직전 3개월 -8%) (+5)",
-    "운동 및 경기용품 도매업·업력 2~5년 동료 36곳 중 고용 성장 상위 3% (+6)",
-    "1인당 고지금액 12개월 +11% (+6)"
-   ],
-   "change": "new"
-  },
-  {
-   "key": "nps:554870:오쓰리콜렉티브",
-   "name": "주식회사 오쓰리콜렉티브",
-   "name_norm": "오쓰리콜렉티브",
-   "sources": [
-    "nps"
-   ],
-   "bizno6": "554870",
-   "age_years": 1.3,
-   "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "서울특별시 성동구 서울숲7길",
-   "industry": "매니저업",
-   "induty_code": "749911",
-   "nps": {
-    "ym": "202611",
-    "headcount": 11,
-    "monthly_bill": 4220580,
-    "sites": 1,
-    "adopt": "20250901",
-    "industry": "매니저업",
-    "series": [
-     {
-      "ym": "202611",
+      "ym": "202605",
       "headcount": 11
      },
      {
-      "ym": "202610",
-      "headcount": 9
-     },
-     {
-      "ym": "202609",
-      "headcount": 9
-     },
-     {
-      "ym": "202608",
-      "headcount": 8
-     },
-     {
-      "ym": "202607",
-      "headcount": 7
-     },
-     {
-      "ym": "202606",
-      "headcount": 7
-     },
-     {
-      "ym": "202605",
-      "headcount": 7
-     },
-     {
       "ym": "202604",
-      "headcount": 7
+      "headcount": 11
      },
      {
       "ym": "202603",
-      "headcount": 6
+      "headcount": 7
      },
      {
       "ym": "202602",
@@ -2037,66 +1678,178 @@
       "headcount": 5
      }
     ],
-    "growth_3m": 0.375,
-    "growth_6m": 0.571,
-    "growth_12m": 1.2,
-    "up_months": 12,
+    "growth_3m": 0.0,
+    "growth_6m": 0.182,
+    "growth_12m": 1.6,
+    "up_months": 11,
     "months_observed": 12,
-    "max_jump_share": 0.33,
-    "bill_per_head": 383689,
-    "bill_per_head_change_12m": -0.079,
-    "churn_12m": 0.27,
-    "hires_12m": 7,
+    "max_jump_share": 0.5,
+    "bill_per_head": 133746,
+    "bill_per_head_change_12m": -0.273,
+    "churn_12m": 0.5,
+    "hires_12m": 11,
     "churn_months": 12,
-    "growth_3m_prev": 0.143,
-    "accel": true
+    "growth_3m_prev": 0.182,
+    "accel": false,
+    "cohort": {
+     "industry": "커피 전문점",
+     "band": "2년 이하",
+     "peers": 37,
+     "top_pct": 2.7
+    }
    },
-   "nps_key": "554870|오쓰리콜렉티브",
+   "nps_key": "211827|위안장애인보호작업장",
    "financials": {},
-   "score": 81,
+   "score": 76,
    "reasons": [
-    "업력 1.3년(추정) (+22)",
-    "고용 12개월 +120% (+30)",
-    "국민연금 가입자 11명",
-    "팀 11명 (얼리 스테이지 규모) (+8)",
-    "12개월 중 12개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "성장 중 이직 낮음: 12개월 상실 27% (평균 인원 대비) (+6)",
-    "고용 가속: 최근 3개월 +38% (직전 3개월 +14%) (+5)"
+    "업력 1.9년(추정) (+22)",
+    "고용 12개월 +160% (+30)",
+    "국민연금 가입자 13명",
+    "팀 13명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "커피 전문점·업력 2년 이하 동료 37곳 중 고용 성장 상위 3% (+6)"
    ],
    "change": "new"
   },
   {
-   "key": "nps:158870:웨이브다인wavedyneinc",
-   "name": "주식회사 웨이브다인(WaveDyne Inc.)",
-   "name_norm": "웨이브다인wavedyneinc",
+   "key": "nps:325870:라이즌",
+   "name": "주식회사 라이즌",
+   "name_norm": "라이즌",
    "sources": [
     "nps"
    ],
-   "bizno6": "158870",
-   "age_years": 2.8,
+   "bizno6": "325870",
+   "age_years": 1.8,
    "age_basis": "국민연금 적용일(대리지표)",
-   "addr": "대전광역시 유성구 엑스포로446번길",
+   "addr": "서울특별시 강남구 언주로121길",
    "industry": "응용 소프트웨어 개발 및 공급업",
    "induty_code": "722000",
    "nps": {
     "ym": "202611",
-    "headcount": 18,
-    "monthly_bill": 7154100,
+    "headcount": 16,
+    "monthly_bill": 5780100,
     "sites": 1,
-    "adopt": "20240326",
+    "adopt": "20250301",
     "industry": "응용 소프트웨어 개발 및 공급업",
     "series": [
      {
       "ym": "202611",
-      "headcount": 18
+      "headcount": 16
      },
      {
       "ym": "202610",
-      "headcount": 18
+      "headcount": 15
      },
      {
       "ym": "202609",
-      "headcount": 17
+      "headcount": 15
+     },
+     {
+      "ym": "202608",
+      "headcount": 15
+     },
+     {
+      "ym": "202607",
+      "headcount": 14
+     },
+     {
+      "ym": "202606",
+      "headcount": 16
+     },
+     {
+      "ym": "202605",
+      "headcount": 11
+     },
+     {
+      "ym": "202604",
+      "headcount": 11
+     },
+     {
+      "ym": "202603",
+      "headcount": 11
+     },
+     {
+      "ym": "202602",
+      "headcount": 10
+     },
+     {
+      "ym": "202601",
+      "headcount": 7
+     },
+     {
+      "ym": "202512",
+      "headcount": 8
+     },
+     {
+      "ym": "202511",
+      "headcount": 8
+     }
+    ],
+    "growth_3m": 0.067,
+    "growth_6m": 0.455,
+    "growth_12m": 1.0,
+    "up_months": 10,
+    "months_observed": 12,
+    "max_jump_share": 0.62,
+    "bill_per_head": 361256,
+    "bill_per_head_change_12m": 0.133,
+    "churn_12m": 0.72,
+    "hires_12m": 18,
+    "churn_months": 12,
+    "growth_3m_prev": 0.364,
+    "accel": false,
+    "cohort": {
+     "industry": "응용 소프트웨어 개발 및 공급업",
+     "band": "2년 이하",
+     "peers": 201,
+     "top_pct": 17.4
+    }
+   },
+   "nps_key": "325870|라이즌",
+   "financials": {},
+   "score": 74,
+   "reasons": [
+    "업력 1.8년(추정) (+22)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 16명",
+    "팀 16명 (얼리 스테이지 규모) (+8)",
+    "1인당 고지금액 12개월 +13% (+6)",
+    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:229860:미르",
+   "name": "주식회사미르",
+   "name_norm": "미르",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "229860",
+   "age_years": 3.3,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "경기도 화성시 동탄구 원고매로",
+   "industry": "산업 처리공정 제어장비 제조업",
+   "induty_code": "331300",
+   "nps": {
+    "ym": "202611",
+    "headcount": 14,
+    "monthly_bill": 4371200,
+    "sites": 1,
+    "adopt": "20230901",
+    "industry": "산업 처리공정 제어장비 제조업",
+    "series": [
+     {
+      "ym": "202611",
+      "headcount": 14
+     },
+     {
+      "ym": "202610",
+      "headcount": 14
+     },
+     {
+      "ym": "202609",
+      "headcount": 14
      },
      {
       "ym": "202608",
@@ -2104,11 +1857,229 @@
      },
      {
       "ym": "202607",
+      "headcount": 13
+     },
+     {
+      "ym": "202606",
+      "headcount": 11
+     },
+     {
+      "ym": "202605",
+      "headcount": 10
+     },
+     {
+      "ym": "202604",
+      "headcount": 11
+     },
+     {
+      "ym": "202603",
+      "headcount": 10
+     },
+     {
+      "ym": "202602",
+      "headcount": 10
+     },
+     {
+      "ym": "202601",
+      "headcount": 9
+     },
+     {
+      "ym": "202512",
+      "headcount": 8
+     },
+     {
+      "ym": "202511",
+      "headcount": 7
+     }
+    ],
+    "growth_3m": 0.0,
+    "growth_6m": 0.4,
+    "growth_12m": 1.0,
+    "up_months": 11,
+    "months_observed": 12,
+    "max_jump_share": 0.29,
+    "bill_per_head": 312229,
+    "bill_per_head_change_12m": -0.183,
+    "churn_12m": 0.26,
+    "hires_12m": 10,
+    "churn_months": 12,
+    "growth_3m_prev": 0.4,
+    "accel": false,
+    "cohort": {
+     "industry": "산업 처리공정 제어장비 제조업",
+     "band": "2~5년",
+     "peers": 69,
+     "top_pct": 2.9
+    }
+   },
+   "nps_key": "229860|미르",
+   "financials": {},
+   "score": 74,
+   "reasons": [
+    "업력 3.3년(추정) (+6)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 14명",
+    "팀 14명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "성장 중 이직 낮음: 12개월 상실 26% (평균 인원 대비) (+6)",
+    "산업 처리공정 제어장비 제조업·업력 2~5년 동료 69곳 중 고용 성장 상위 3% (+6)",
+    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:516870:새비로보틱스savvyroboticscorp",
+   "name": "주식회사새비로보틱스(SAVVYROBOTICSCorp.)",
+   "name_norm": "새비로보틱스savvyroboticscorp",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "516870",
+   "age_years": 4.0,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "인천광역시 연수구 송도미래로",
+   "industry": "산업용 로봇 제조업",
+   "induty_code": "292901",
+   "nps": {
+    "ym": "202611",
+    "headcount": 12,
+    "monthly_bill": 5520200,
+    "sites": 1,
+    "adopt": "20221230",
+    "industry": "산업용 로봇 제조업",
+    "series": [
+     {
+      "ym": "202611",
+      "headcount": 12
+     },
+     {
+      "ym": "202610",
+      "headcount": 14
+     },
+     {
+      "ym": "202609",
+      "headcount": 12
+     },
+     {
+      "ym": "202608",
+      "headcount": 12
+     },
+     {
+      "ym": "202607",
       "headcount": 11
      },
      {
       "ym": "202606",
-      "headcount": 9
+      "headcount": 11
+     },
+     {
+      "ym": "202605",
+      "headcount": 11
+     },
+     {
+      "ym": "202604",
+      "headcount": 10
+     },
+     {
+      "ym": "202603",
+      "headcount": 10
+     },
+     {
+      "ym": "202602",
+      "headcount": 10
+     },
+     {
+      "ym": "202601",
+      "headcount": 7
+     },
+     {
+      "ym": "202512",
+      "headcount": 5
+     },
+     {
+      "ym": "202511",
+      "headcount": 5
+     }
+    ],
+    "growth_3m": 0.0,
+    "growth_6m": 0.091,
+    "growth_12m": 1.4,
+    "up_months": 11,
+    "months_observed": 12,
+    "max_jump_share": 0.43,
+    "bill_per_head": 460017,
+    "bill_per_head_change_12m": -0.052,
+    "churn_12m": 0.29,
+    "hires_12m": 10,
+    "churn_months": 12,
+    "growth_3m_prev": 0.091,
+    "accel": false,
+    "cohort": {
+     "industry": "산업용 로봇 제조업",
+     "band": "2~5년",
+     "peers": 68,
+     "top_pct": 5.9
+    }
+   },
+   "nps_key": "516870|새비로보틱스savvyroboticscorp",
+   "financials": {},
+   "score": 74,
+   "reasons": [
+    "업력 4.0년(추정) (+6)",
+    "고용 12개월 +140% (+30)",
+    "국민연금 가입자 12명",
+    "팀 12명 (얼리 스테이지 규모) (+8)",
+    "12개월 중 11개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
+    "성장 중 이직 낮음: 12개월 상실 29% (평균 인원 대비) (+6)",
+    "1인당 고지금액 46만원 (상위 15% 보수 수준) (+6)",
+    "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
+   ],
+   "change": "new"
+  },
+  {
+   "key": "nps:296880:위시스트wessistcoltd",
+   "name": "주식회사위시스트(WessistCo. Ltd.)",
+   "name_norm": "위시스트wessistcoltd",
+   "sources": [
+    "nps"
+   ],
+   "bizno6": "296880",
+   "age_years": 3.2,
+   "age_basis": "국민연금 적용일(대리지표)",
+   "addr": "서울특별시 관악구 남부순환로",
+   "industry": "응용 소프트웨어 개발 및 공급업",
+   "induty_code": "722000",
+   "nps": {
+    "ym": "202611",
+    "headcount": 10,
+    "monthly_bill": 3446920,
+    "sites": 1,
+    "adopt": "20231016",
+    "industry": "응용 소프트웨어 개발 및 공급업",
+    "series": [
+     {
+      "ym": "202611",
+      "headcount": 10
+     },
+     {
+      "ym": "202610",
+      "headcount": 11
+     },
+     {
+      "ym": "202609",
+      "headcount": 10
+     },
+     {
+      "ym": "202608",
+      "headcount": 10
+     },
+     {
+      "ym": "202607",
+      "headcount": 8
+     },
+     {
+      "ym": "202606",
+      "headcount": 7
      },
      {
       "ym": "202605",
@@ -2120,57 +2091,56 @@
      },
      {
       "ym": "202603",
-      "headcount": 6
+      "headcount": 7
      },
      {
       "ym": "202602",
-      "headcount": 7
+      "headcount": 6
      },
      {
       "ym": "202601",
-      "headcount": 7
+      "headcount": 5
      },
      {
       "ym": "202512",
-      "headcount": 7
+      "headcount": 5
      },
      {
       "ym": "202511",
-      "headcount": 8
+      "headcount": 5
      }
     ],
-    "growth_3m": 0.286,
-    "growth_6m": 1.25,
-    "growth_12m": 1.25,
+    "growth_3m": 0.0,
+    "growth_6m": 0.25,
+    "growth_12m": 1.0,
     "up_months": 10,
     "months_observed": 12,
-    "max_jump_share": 0.3,
-    "bill_per_head": 397450,
-    "bill_per_head_change_12m": 0.685,
-    "churn_12m": 1.38,
-    "hires_12m": 23,
+    "max_jump_share": 0.4,
+    "bill_per_head": 344692,
+    "bill_per_head_change_12m": 0.614,
+    "churn_12m": 0.51,
+    "hires_12m": 9,
     "churn_months": 12,
-    "growth_3m_prev": 0.75,
+    "growth_3m_prev": 0.25,
     "accel": false,
     "cohort": {
      "industry": "응용 소프트웨어 개발 및 공급업",
      "band": "2~5년",
      "peers": 1149,
-     "top_pct": 2.0
+     "top_pct": 4.0
     }
    },
-   "nps_key": "158870|웨이브다인wavedyneinc",
+   "nps_key": "296880|위시스트wessistcoltd",
    "financials": {},
-   "score": 79,
+   "score": 74,
    "reasons": [
-    "업력 2.8년(추정) (+16)",
-    "고용 12개월 +125% (+30)",
-    "국민연금 가입자 18명",
-    "팀 18명 (얼리 스테이지 규모) (+8)",
+    "업력 3.2년(추정) (+6)",
+    "고용 12개월 +100% (+30)",
+    "국민연금 가입자 10명",
+    "팀 10명 (얼리 스테이지 규모) (+8)",
     "12개월 중 10개월 증가·유지 (꾸준히 쌓인 성장) (+10)",
-    "이직 높음: 12개월 상실 138% (평균 인원 대비, 회전문 의심) (-5)",
-    "응용 소프트웨어 개발 및 공급업·업력 2~5년 동료 1149곳 중 고용 성장 상위 2% (+6)",
-    "1인당 고지금액 12개월 +68% (+6)",
+    "응용 소프트웨어 개발 및 공급업·업력 2~5년 동료 1149곳 중 고용 성장 상위 4% (+6)",
+    "1인당 고지금액 12개월 +61% (+6)",
     "테제 업종: 기술 기반 초기 스타트업 (SW·AI·반도체·로봇·바이오·의료기기) (+8)"
    ],
    "change": "new"
@@ -2193,7 +2163,7 @@
    "key": "nps:709870:와트니",
    "name": "주식회사 와트니",
    "score": 102,
-   "change": "changed"
+   "change": "same"
   },
   {
    "key": "nps:439870:액슬레이터axlratorcoltd",
@@ -2331,7 +2301,7 @@
    "key": "nps:828870:온이츠에이아이",
    "name": "주식회사 온이츠에이아이",
    "score": 90,
-   "change": "changed"
+   "change": "same"
   },
   {
    "key": "nps:349870:네오에이아이클라우드",
@@ -2373,7 +2343,7 @@
    "key": "nps:419860:케이파",
    "name": "주식회사 케이파",
    "score": 89,
-   "change": "changed"
+   "change": "rejected"
   },
   {
    "key": "nps:765860:디시오",
@@ -2469,7 +2439,7 @@
    "key": "nps:589810:메타네이션",
    "name": "메타네이션주식회사",
    "score": 85,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:604814:에이아이씨엔티",
@@ -2553,7 +2523,7 @@
    "key": "nps:597810:호영식품",
    "name": "주식회사 호영식품",
    "score": 84,
-   "change": "changed"
+   "change": "rejected"
   },
   {
    "key": "nps:639870:오픈패스로보틱스",
@@ -2589,25 +2559,25 @@
    "key": "nps:841860:코사",
    "name": "주식회사 코사",
    "score": 84,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:513819:에이앤피ap",
    "name": "주식회사 에이앤피(A & P)",
    "score": 84,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:158880:미진푸드",
    "name": "주식회사 미진푸드",
    "score": 84,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:820870:다올앤텍",
    "name": "주식회사 다올앤텍",
    "score": 84,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:871870:클라우스로보틱스",
@@ -2631,7 +2601,7 @@
    "key": "nps:302870:제이스트",
    "name": "주식회사 제이스트",
    "score": 82,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:793810:삼우에프디건축사사무소",
@@ -2655,7 +2625,7 @@
    "key": "nps:615870:우경정보통신",
    "name": "주식회사 우경정보통신",
    "score": 82,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:691810:헬로프렌즈",
@@ -2691,7 +2661,7 @@
    "key": "nps:668880:윤슬커뮤니케이션즈",
    "name": "주식회사 윤슬커뮤니케이션즈",
    "score": 82,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:779870:레이아웃스튜디오layoutstudiocoltd",
@@ -2739,19 +2709,19 @@
    "key": "nps:291810:듀켐deuchemcoltd",
    "name": "주식회사 듀켐 (Deu-Chem Co.  Ltd.)",
    "score": 82,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:552810:콘텐츠새로",
    "name": "주식회사 콘텐츠새로",
    "score": 82,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:521810:참참바이오",
    "name": "참참바이오 주식회사",
    "score": 81,
-   "change": "changed"
+   "change": "rejected"
   },
   {
    "key": "nps:650860:케이엠티솔루션",
@@ -2763,7 +2733,7 @@
    "key": "nps:894860:주영이엔지",
    "name": "주영이엔지",
    "score": 81,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:817860:제이에스에듀",
@@ -2775,7 +2745,7 @@
    "key": "nps:540860:에스에이치해양기계",
    "name": "에스에이치해양기계(유)",
    "score": 81,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:383810:라온발달장애인주간활동센터",
@@ -2787,13 +2757,13 @@
    "key": "nps:776880:하도케이루트",
    "name": "주식회사 하도케이루트",
    "score": 81,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:554870:오쓰리콜렉티브",
    "name": "주식회사 오쓰리콜렉티브",
    "score": 81,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:751860:엠에이치랩",
@@ -2823,7 +2793,7 @@
    "key": "nps:304870:이닛컴퍼니",
    "name": "이닛컴퍼니주식회사",
    "score": 80,
-   "change": "changed"
+   "change": "same"
   },
   {
    "key": "dart:01914205",
@@ -2871,7 +2841,7 @@
    "key": "nps:158870:웨이브다인wavedyneinc",
    "name": "주식회사 웨이브다인(WaveDyne Inc.)",
    "score": 79,
-   "change": "new"
+   "change": "rejected"
   },
   {
    "key": "nps:706810:티엠씨솔루션즈",
@@ -3807,7 +3777,7 @@
    "key": "nps:883880:플러피팔레트",
    "name": "주식회사 플러피팔레트",
    "score": 71,
-   "change": "changed"
+   "change": "same"
   },
   {
    "key": "nps:638860:텔유어월드tellyourworldinc",
@@ -7928,12 +7898,6 @@
   {
    "key": "nps:624810:코보틱스",
    "name": "주식회사 코보틱스",
-   "score": 46,
-   "change": "new"
-  },
-  {
-   "key": "dart:01901380",
-   "name": "주식회사 에스아이씨엔티",
    "score": 46,
    "change": "new"
   },
