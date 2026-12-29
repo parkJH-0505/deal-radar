@@ -7903,5 +7903,33 @@
   ],
   "bill_per_head": 367525,
   "_asof": "2026-12-25"
+ },
+ "food:20250203326": {
+  "match": {
+   "seq": 7036057,
+   "name": "주식회사 청담푸드",
+   "bizno6": "334880",
+   "ym": "202611",
+   "match_score": 1.0
+  },
+  "headcount": 5,
+  "monthly_bill": 947420,
+  "industry": "기타 비알코올 음료 제조업",
+  "adopted": "20251202",
+  "addr": "부산광역시 강서구 평강로385번길",
+  "series": [
+   {
+    "ym": "202611",
+    "headcount": 5
+   },
+   {
+    "ym": "202610",
+    "headcount": 5,
+    "acq": 0,
+    "lost": 0
+   }
+  ],
+  "bill_per_head": 189484,
+  "_asof": "2026-12-29"
  }
 }
