@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T07:35:59+09:00",
+ "generated_at": "2026-12-30T07:54:35+09:00",
  "counts": {
   "dart": 506,
   "localdata_signals": 0,
@@ -10,12 +10,12 @@
   "backlog_unreviewed": 546
  },
  "notes": [
-  "DART 증분: 2026-12-25~2026-12-29, 감사보고서 40건",
-  "DART 후보(설립 5년 이하·첫 외감): 506곳, 감사보고서 신규 파싱 1건",
-  "인허가 식품제조가공업 수집 실패: https://apis.data.go.kr/1741000/food_manufacturing_processors/info -> ConnectTimeout: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000/food_manufacturing_processors/info?serviceKey=***&pageNo=1&numOfRows=100&returnType=json&cond%5BDAT_UPDT_PNT%3A%3AGTE%5D=2026-12-26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f296e736f90>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
-  "식품안전나라 품목제조보고 수집 실패: http://openapi.foodsafetykorea.go.kr/api/7c81556da0024e99bd85/I1250/json/1/1000/PRMS_DT=20260703 -> ConnectTimeout: HTTPConnectionPool(host='openapi.foodsafetykorea.go.kr', port=80): Max retries exceeded with url: /api/7c81556da0024e99bd85/I1250/json/1/1000/PRMS_DT=20260703 (Caused by ConnectTimeoutError(<HTTPConnection(host='openapi.foodsafetykorea.go.kr', port=80) at 0x7f2978aafad0>, 'Connection to openapi.foodsafetykorea.go.kr timed out. (connect timeout=120)'))",
+  "DART 증분: 2026-12-26~2026-12-29, 감사보고서 40건",
+  "DART 후보(설립 5년 이하·첫 외감): 506곳, 감사보고서 신규 파싱 0건",
+  "인허가 식품제조가공업 수집 실패: https://apis.data.go.kr/1741000/food_manufacturing_processors/info -> ConnectTimeout: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1741000/food_manufacturing_processors/info?serviceKey=***&pageNo=1&numOfRows=100&returnType=json&cond%5BDAT_UPDT_PNT%3A%3AGTE%5D=2026-12-26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f9bb997ef60>, 'Connection to apis.data.go.kr timed out. (connect timeout=60)'))",
+  "식품안전나라 품목제조보고 수집 실패: http://openapi.foodsafetykorea.go.kr/api/7c81556da0024e99bd85/I1250/json/1/1000/PRMS_DT=20260703 -> ConnectTimeout: HTTPConnectionPool(host='openapi.foodsafetykorea.go.kr', port=80): Max retries exceeded with url: /api/7c81556da0024e99bd85/I1250/json/1/1000/PRMS_DT=20260703 (Caused by ConnectTimeoutError(<HTTPConnection(host='openapi.foodsafetykorea.go.kr', port=80) at 0x7f9bc245baa0>, 'Connection to openapi.foodsafetykorea.go.kr timed out. (connect timeout=120)'))",
   "식품안전나라 단독 후보 0곳",
-  "국민연금 월간 파일 목록 조회 실패: HTTPSConnectionPool(host='www.data.go.kr', port=443): Max retries exceeded with url: /data/15083277/fileData.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.data.go.kr', port=443) at 0x7f2978aaf170>, 'Connection to www.data.go.kr timed out. (connect timeout=60)'))",
+  "국민연금 월간 파일 목록 조회 실패: HTTPSConnectionPool(host='www.data.go.kr', port=443): Max retries exceeded with url: /data/15083277/fileData.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.data.go.kr', port=443) at 0x7f9bc245b1d0>, 'Connection to www.data.go.kr timed out. (connect timeout=60)'))",
   "국민연금 패널 202509~202611 (15개월), 고용 급성장 후보 5360곳 (전문직·돌봄·교습 175곳 제외, 기술 기반 776곳 중 5~9명 소규모 팀 0곳)",
   "법인 전환 감지: 최근 24개월 전환 184곳, 신규 후보 1곳",
   "업종 모멘텀 202611: 상위 15개 업종, 해당 후보 181곳 (1위 전자코일  변성기 및 기타 전자 유도자 제조업)",
