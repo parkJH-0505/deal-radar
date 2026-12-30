@@ -156,6 +156,7 @@ B 이상 회사의 업종은 `data/industry/<업종명>.md` 노트를 만들거�
 
 ## 4-1. 슬랙 등록 (#07-deal-sourcing, B 이상)
 outbox를 커밋·푸시해 시트 동기화가 끝나면(시트에 행이 들어간 뒤) 바로 보낸다. 시트와 슬랙이 같이 업데이트되는 것이 목적이다.
+- **보내지 않는 회사**: `data/slack/posts.json`의 `no_post`에 회사명(또는 키)이 있으면 A·B여도 슬랙에 새 글·스레드 답글을 보내지 않는다. 시트·판단 로그·노트 기록은 평소대로 한다. 회사명은 '주식회사'·괄호 표기를 뺀 이름이 포함되는지로 맞춘다.
 - **보내는 때**: ① 후보 탭에 A·B로 새로 들어간 회사(`posts`에 없는 회사) ② B→A로 올라간 회사는 새 글 대신 기존 스레드에 `🟢 A로 올림: 이유 한 줄`을 `reply_broadcast=true`로 ③ A에서 내려간 회사는 기존 스레드에 `🛰 등급 조정 A→B: 이유 한 줄`(broadcast 없음). 숫자만 바뀐 날은 보내지 않는다.
 - **행 링크**: 동기화 후 `git pull`, `data/feedback/sheet_snapshot.json`의 후보 순서에서 그 회사의 위치 i(0부터) → 시트 행 = i+2. 링크 `https://docs.google.com/spreadsheets/d/1vPTO0HS4ugVo04y2yQRmXMdxof8tx00qClo0ZB-UXGk/edit#gid=1156616553&range=A{행}`.
 - **형식** (사용자가 확인한 형식 2026-12-03, 담백하게. 수식어 라벨 없음). 숫자에는 연도, 추정은 (추정):
